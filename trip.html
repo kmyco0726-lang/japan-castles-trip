@@ -997,18 +997,15 @@
       border-radius: var(--radius-md);
       padding: 10px 12px;
       margin-bottom: 8px;
-      cursor: pointer;
-      user-select: none;
-      transition: transform 0.1s, background 0.15s, border-color 0.15s;
+      cursor: default;
+      user-select: text;
+      -webkit-user-select: text;
+      transition: background 0.15s, border-color 0.15s;
     }
 
     .check-item:hover {
       background: #fdfefe;
       border-color: #94a3b8;
-    }
-
-    .check-item:active {
-      transform: scale(0.99);
     }
 
     .check-box-custom {
@@ -1024,7 +1021,83 @@
       margin-top: 2px;
       font-weight: 900;
       font-size: 0.85rem;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
       transition: background 0.15s;
+    }
+
+    .en-station-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .en-station-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #eff6ff;
+      color: #1e40af;
+      border: 1px solid #93c5fd;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      transition: background 0.15s, transform 0.1s;
+    }
+
+    .en-station-chip:hover {
+      background: #dbeafe;
+      border-color: #3b82f6;
+    }
+
+    .en-station-chip.copied {
+      background: #dcfce7 !important;
+      color: #166534 !important;
+      border-color: #4ade80 !important;
+    }
+
+    .ticket-link-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .ticket-buy-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #fef9c3;
+      color: #854d0e;
+      border: 1px solid #facc15;
+      border-radius: 6px;
+      padding: 3px 9px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .ticket-buy-link:hover {
+      background: #fef08a;
+      border-color: #eab308;
+    }
+
+    [data-theme="dark"] .ticket-buy-link {
+      background: #422006;
+      color: #fde047;
+      border-color: #a16207;
+    }
+
+    [data-theme="dark"] .en-station-chip {
+      background: #1e3a5f;
+      color: #bfdbfe;
+      border-color: #3b82f6;
     }
 
     .check-item.done .check-box-custom {
@@ -1107,6 +1180,9 @@
       padding: 7px 10px;
       color: #475569;
       line-height: 1.5;
+      user-select: text;
+      -webkit-user-select: text;
+      cursor: text;
     }
 
     .check-meta-line {
@@ -1655,7 +1731,7 @@
         <div class="ticket-footer">
           <span class="pill-info">🧳 含來回 20kg 託運 ＋ 10kg 手提</span>
           <span class="pill-info">🚌 岡山機場巴士 30分 (1,000円) 直達岡山站西口</span>
-          <span class="pill-info">🎫 岡山站開通 JR 山陽&山陰 7日券</span>
+          <span class="pill-info">🎫 JR 山陽&山陰 7日券（✅已預訂｜岡山站領票備結帳信用卡＋認證4碼：生日）</span>
         </div>
       </div>
     </section>
@@ -1804,17 +1880,17 @@
       },
       {
         "time": "16:30~17:30",
-        "item": "VIA INN 岡山 (岡山站直結)",
+        "item": "VIA INN 岡山 Check-in (岡山站直結) ＆ 🎫 岡山站領取已預訂 JR Pass",
         "mode": "飯店入住",
         "cost": "-",
-        "details": "出站直通飯店辦理 Check-in，卸下行李",
+        "details": "出站直通飯店辦理 Check-in，卸下行李。\n🎫【JR 山陽&山陰地區 7 日周遊券領票（✅ 已預訂）】：建議今晚順道於「JR 岡山站」綠色窗口（みどりの窓口）或綠色自動售票機（みどりの券売機）領取實體磁卡（啟用日設為 Day 3 1/14），並可順便免費劃好 D3～D9 指定席車票！\n⚠️ 領取車票必備：① 原「結帳信用卡」正本 ②「認證編號（4碼）」：生日 ③ 護照正本",
         "images": [
           {
             "url": "timetables/d1_okayama_airport_to_chiyagyu_kuya_3.jpg",
             "caption": "JR岡山站直結 VIA INN / さんすて西館 5F 樓層指南"
           }
         ],
-        "title": "VIA INN 岡山 (岡山站直結)"
+        "title": "VIA INN 岡山 Check-in (岡山站直結) ＆ 🎫 岡山站領取已預訂 JR Pass"
       },
       {
         "time": "18:00~19:30",
@@ -4955,11 +5031,22 @@ const HOTELS_DATA = [
         "id": "t1",
         "text": "JR 山陽&山陰地區 7 日鐵路周遊券 (JR Sanyo-San'in Area Pass)",
         "checked": true,
-        "badge": "主力核心Pass",
+        "badge": "✅ 已預訂・主力Pass",
         "badgeType": "pass",
-        "location": "JR 官網 (JR-WEST ONLINE) 或 Klook / KKday 預訂 MCO 電子憑證，於「JR 岡山站」綠色窗口或綠色自動售票機兌換實體磁卡",
+        "location": "✅ 已完成預訂！於「JR 岡山站」綠色窗口（みどりの窓口）或綠色自動售票機（みどりの券売機）領取實體磁卡",
         "price": "大人 ¥23,000 (海外優惠價 / 連續 7 日券)",
-        "content": "涵蓋 D3~D9 全程。包含山陽新幹線(新大阪~博多全線指定席/自由席)、智頭急行特急スーパーいなば、JR 特急列車(やくも、スーパーおき、スーパーまつかぜ、はまかぜ、きのさき等)、京都丹後鐵道全線、中國 JR 巴士(秋吉線、防長線)。享普通車指定席無限次免費劃位！"
+        "content": "涵蓋 D3~D9 全程。包含山陽新幹線(新大阪~博多全線指定席/自由席)、智頭急行特急スーパーいなば、JR 特急列車(やくも、スーパーおき、スーパーまつかぜ、はまかぜ、きのさき等)、京都丹後鐵道全線、中國 JR 巴士(秋吉線、防長線)。享普通車指定席無限次免費劃位！",
+        "pickup": "領取車票必備：① 原「結帳信用卡」正本 ②「認證編號（4碼）」：生日 ③ 護照正本",
+        "buyLinks": [
+          {
+            "label": "JR-WEST 官網訂票＆線上劃位",
+            "url": "https://www.westjr.co.jp/global/tc/ticket/overview/"
+          },
+          {
+            "label": "山陽&山陰 7日券官方介紹",
+            "url": "https://www.westjr.co.jp/global/tc/ticket/pass/sanyo_sanin/"
+          }
+        ]
       },
       {
         "id": "t2",
@@ -4969,7 +5056,21 @@ const HOTELS_DATA = [
         "badgeType": "pass",
         "location": "🌐 可事先於網路購買（KKday / Klook / 日本旅遊平台預訂電子憑證），當日於「天橋立站內觀光案內所 / 丹海巴士售票窗口」出示 QR Code 兌換實體券（亦可現場購買）",
         "price": "大人 ¥3,000 ~ ¥3,500 (依方案版本，連續 2 日有效)",
-        "content": "涵蓋 D4 伊根舟屋全行程：包含丹海路線巴士全線(天橋立駅⇄伊根舟屋來回公車)、伊根灣遊覽船(出海餵海鷗賞舟屋)、天橋立觀光船、傘松公園登山纜車/單人吊椅來回券。網路預先購買免現場排隊填單，且免逐次掏零錢！"
+        "content": "涵蓋 D4 伊根舟屋全行程：包含丹海路線巴士全線(天橋立駅⇄伊根舟屋來回公車)、伊根灣遊覽船(出海餵海鷗賞舟屋)、天橋立觀光船、傘松公園登山纜車/單人吊椅來回券。網路預先購買免現場排隊填單，且免逐次掏零錢！",
+        "buyLinks": [
+          {
+            "label": "丹海巴士官網 (繁中)",
+            "url": "https://www.tankai.jp/tw/"
+          },
+          {
+            "label": "Klook 線上預訂",
+            "url": "https://www.klook.com/zh-TW/search/result/?query=%E4%B8%B9%E5%BE%8C%E5%A4%A9%E6%A9%8B%E7%AB%8B%E4%BC%8A%E6%A0%B9"
+          },
+          {
+            "label": "KKday 線上預訂",
+            "url": "https://www.kkday.com/zh-tw/product/productlist?keyword=%E4%B8%B9%E5%BE%8C%E5%A4%A9%E6%A9%8B%E7%AB%8B%E4%BC%8A%E6%A0%B9"
+          }
+        ]
       },
       {
         "id": "t3_kintaikyo",
@@ -4978,8 +5079,14 @@ const HOTELS_DATA = [
         "badge": "D10 岩國必買套票",
         "badgeType": "pass",
         "location": "錦帶橋橋頭售票窗口 (錦帯橋料金所) 現場購買",
-        "price": "大人 ¥970 (原價合計 ¥1,160，現省 ¥190)",
-        "content": "涵蓋 D10 岩國核心行程：包含錦帶橋來回入橋券(原價 ¥310)＋岩國城空中纜車來回票(原價 ¥560)＋岩國城天守閣門票(原價 ¥270)。一票到底免分次排隊買票！"
+        "price": "大人 ¥1,550 (最新公式料金；原價合計 ¥1,750，現省 ¥200)",
+        "content": "涵蓋 D10 岩國核心行程：包含錦帶橋來回入橋券(原價 ¥310)＋岩國城空中纜車來回票(原價 ¥560)＋岩國城天守閣門票(原價 ¥270)。一票到底免分次排隊買票！",
+        "buyLinks": [
+          {
+            "label": "錦帶橋官網（套票＆票價查詢｜現場購票）",
+            "url": "https://kintaikyo.iwakuni-city.net/"
+          }
+        ]
       },
       {
         "id": "t4",
@@ -4989,7 +5096,21 @@ const HOTELS_DATA = [
         "badgeType": "pass",
         "location": "廣島站新幹線口巴士案內所、車內司機處、或手機 MOBIRY 購買",
         "price": "めいぷる〜ぷ 1日乗車券 ¥600 (廣電路面電車一日券 ¥700)",
-        "content": "涵蓋 D11 廣島市內全天巡禮：串聯廣島站、廣島城(護國神社)、原爆圓頂、和平紀念公園與紙屋町本通商圈。"
+        "content": "涵蓋 D11 廣島市內全天巡禮：串聯廣島站、廣島城(護國神社)、原爆圓頂、和平紀念公園與紙屋町本通商圈。",
+        "buyLinks": [
+          {
+            "label": "MOBIRY TRAVEL 手機數位票券購票",
+            "url": "https://www.mobirytravel.jp/"
+          },
+          {
+            "label": "中國JR巴士 めいぷる〜ぷ 官網",
+            "url": "https://www.chugoku-jrbus.co.jp/teikan/meipurupu/"
+          },
+          {
+            "label": "廣島電鐵官網（一日券）",
+            "url": "https://www.hiroden.co.jp/"
+          }
+        ]
       },
       {
         "id": "t6",
@@ -4999,109 +5120,295 @@ const HOTELS_DATA = [
         "badgeType": "pass",
         "location": "出發前直接在 iPhone「錢包」加入日本交通卡並綁定信用卡加值；或於 JR 岡山站自動售票機購買實體 ICOCA",
         "price": "建議出發前加值 ¥5,000 ~ ¥8,000 (實體卡含押金 ¥500)",
-        "content": "涵蓋 D1~D2、D10~D14 非 Pass 天數：用於吉備線、津山線、山陽本線普通車、宮島渡輪、便利商店與市區投幣販賣機，感應進出站超極速。"
+        "content": "涵蓋 D1~D2、D10~D14 非 Pass 天數：用於吉備線、津山線、山陽本線普通車、宮島渡輪、便利商店與市區投幣販賣機，感應進出站超極速。",
+        "buyLinks": [
+          {
+            "label": "JR西日本 ICOCA 官方指南",
+            "url": "https://www.westjr.co.jp/global/tc/howto/icoca/"
+          },
+          {
+            "label": "Apple Wallet 加入日本交通卡教學",
+            "url": "https://support.apple.com/zh-tw/108772"
+          }
+        ]
       }
     ]
   },
   {
-    "category": "🚄 需先劃位的 JR 車票紀錄 (依上傳時刻表圖片逐段判定)",
+    "category": "🚄 需先劃位的 JR 車票紀錄 (已同步最新 14 天實際行程)",
     "icon": "train",
     "items": [
       {
-        "id": "jr_d2_3",
-        "text": "【🔴 必須先劃位】Day 2 (1/13) 特急スーパーいなば 11 號 (岡山 18:47 ➔ 鳥取 20:34)",
+        "id": "jr_d5_yakumo9",
+        "text": "【🔴 必須先劃位 (Pass免費)】Day 5 (1/16) 特急やくも 9 號 (安來 13:34 ➔ 松江 13:48)",
         "checked": false,
         "badge": "🔴 全車指定席",
         "badgeType": "danger",
-        "details": "依上傳圖片判定：JR 特急スーパーいなば（Super Inaba）自 2024/3/16 起已改為【全車指定席】（無自由席車廂）！此日尚未啟用 JR Pass，必須事先於 JR 綠色售票機或窗口自費購買「乘車券＋指定席特急券（合計 5,270 円）」完成劃位再上車。"
+        "enStations": [
+          {
+            "zh": "安來",
+            "en": "Yasugi"
+          },
+          {
+            "zh": "松江",
+            "en": "Matsue"
+          },
+          {
+            "zh": "列車",
+            "en": "YAKUMO 9"
+          }
+        ],
+        "details": "新型 273 系「JR 特急やくも（Yakumo）」全面為【全車指定席】（無自由席）！持 JR Pass 7日券必須事先免費劃位再上車。（備註：同日早上米子➔安來與傍晚松江➔米子若搭普通車或特急スーパーおき免劃位；僅選搭特急やくも時須劃位）"
       },
       {
-        "id": "jr_d3_1",
-        "text": "【🔴 必須先劃位】Day 3 (1/14) 特急はまかぜ 4 號 (鳥取 12:56 ➔ 城崎溫泉 14:11)",
+        "id": "jr_d6_yakumo3",
+        "text": "【🔴 必須先劃位 (Pass免費)】Day 6 (1/17) 特急やくも 3 號 (米子 10:25 ➔ 出雲市 11:12)",
         "checked": false,
         "badge": "🔴 全車指定席",
         "badgeType": "danger",
-        "details": "依上傳圖片判定：JR 特急はまかぜ（Hamakaze）為【全車指定席】（無自由席）。持 JR Pass 7日券（Day 3 啟用首日）必須事先於綠色售票機或窗口免費劃位領取指定席券，未劃位不可上車！"
+        "enStations": [
+          {
+            "zh": "米子",
+            "en": "Yonago"
+          },
+          {
+            "zh": "出雲市",
+            "en": "Izumoshi"
+          },
+          {
+            "zh": "列車",
+            "en": "YAKUMO 3"
+          }
+        ],
+        "details": "Day 6 前往出雲大社搭乘「JR 特急やくも 3 號（出雲市行）」，為【全車指定席】（無自由席），車程 47 分鐘。持 JR Pass 7日券必須事先免費劃位領取指定席券！"
       },
       {
-        "id": "jr_d4_1",
-        "text": "【🔴 必須先劃位】Day 4 (1/15) 城崎溫泉 09:31 ➔ 豐岡 ➔ 天橋立 10:42 (若搭特急きのさき 1 號 + 丹後リレー 1 號)",
+        "id": "jr_d13_yakumo7",
+        "text": "【🔴 必須先劃位 (自費)】Day 13 (1/24) 特急やくも 7 號 (岡山 10:13 ➔ 備中高梁 10:47)",
         "checked": false,
-        "badge": "🔴 特急須劃位",
+        "badge": "🔴 全車指定席(自費)",
         "badgeType": "danger",
-        "details": "依上傳圖片兩套方案判定：\n• 若搭「09:31 特急きのさき 1 號 ➔ 豐岡轉 09:53 京都丹後鐵道特急たんごリレー 1 號」：兩段特急皆為指定席，持 JR Pass 必須先劃位。\n• 若搭「08:48 JR山陰本線普通 ➔ 豐岡轉 09:05 京都丹後鐵道普通車（10:25 抵天橋立）」：兩段皆為普通車自由席，🟢 免劃位直接出示 Pass 搭乘。"
+        "enStations": [
+          {
+            "zh": "福山",
+            "en": "Fukuyama"
+          },
+          {
+            "zh": "岡山",
+            "en": "Okayama"
+          },
+          {
+            "zh": "備中高梁",
+            "en": "Bitchu-Takahashi"
+          },
+          {
+            "zh": "列車",
+            "en": "YAKUMO 7"
+          }
+        ],
+        "details": "Day 13 實際行程為福山➔岡山➔備中高梁：\n• 前段 09:41 福山 ➔ 09:57 岡山（JR山陽新幹線 のぞみ 12 號）：🟢 買自由席（1,760 円）免劃位。\n• 後段 10:13 岡山（2番線發）➔ 10:47 備中高梁（JR 特急やくも 7 號・出雲市行）：🔴 為【全車指定席】（無自由席）！此日非 Pass 天數，須自費購買指定席特急券（1,290 円）＋乘車券劃位上車。"
       },
       {
-        "id": "jr_d4_2",
-        "text": "【🔴 必須先劃位】Day 4 (1/15) 晚間跨區移動：福知山 ➔ 城崎溫泉 (特急きのさき 11 號) ＆ 鳥取 ➔ 米子 (特急スーパーおき 5 號)",
+        "id": "jr_d4_matsukaze13",
+        "text": "【🟡 建議先劃位 (Pass免費)】Day 4 (1/15) 特急スーパーまつかぜ 13 號 (鳥取 20:50 ➔ 米子 21:54)",
         "checked": false,
-        "badge": "🔴 特急須劃位",
-        "badgeType": "danger",
-        "details": "依上傳圖片判定（天橋立 16:36 ➔ 米子 21:54 四段轉乘）：\n① 16:36 天橋立➔17:26 福知山（丹後鐵道普通車）：🟢 免劃位。\n② 17:35 福知山➔18:40 城崎溫泉（JR特急きのさき 11 號）：🔴 全車指定席，必須持 Pass 先劃位！\n③ 19:03 城崎溫泉➔19:41 浜坂➔20:32 鳥取（JR山陰本線普通車）：🟢 免劃位。\n④ 20:51 鳥取➔21:54 米子（JR特急スーパーおき 5 號，1號車指定席）：🟡 強烈建議持 Pass 免費劃指定席（僅 2 節車廂）。"
-      },
-      {
-        "id": "jr_d5_2",
-        "text": "【🔴 必須先劃位】Day 5 (1/16) 特急やくも 13 號 或 15 號 (安來 13:52/14:52 ➔ 松江 14:09/15:08)",
-        "checked": false,
-        "badge": "🔴 全車指定席",
-        "badgeType": "danger",
-        "details": "依上傳圖片判定：新型 273 系「JR 特急やくも（Yakumo）」已全面改為【全車指定席】（無自由席車廂）！持 JR Pass 必須先劃位。若改搭同圖片內之「14:21 安來 ➔ 14:43 松江 JR山陰本線普通車」則為 🟢 普通車免劃位。"
-      },
-      {
-        "id": "jr_d6_2",
-        "text": "【🟡 建議先劃位】Day 6 (1/17) 特急スーパーまつかぜ 7 號 (出雲市 13:26 ➔ 大田市 13:52)",
-        "checked": false,
-        "badge": "🟡 設有指定席",
+        "badge": "🟡 建議Pass劃位",
         "badgeType": "suggest",
-        "details": "依上傳圖片判定：13:26 出雲市發車「JR 特急スーパーまつかぜ 7 號（益田行）」為特急列車（1號車指定席、2號車自由席）。持 JR Pass 建議先免費劃指定席確保座位；趕時間亦可直接坐 2 號車自由席免劃位。（備案 12:41 普通車則免劃位）"
+        "enStations": [
+          {
+            "zh": "鳥取",
+            "en": "Tottori"
+          },
+          {
+            "zh": "米子",
+            "en": "Yonago"
+          },
+          {
+            "zh": "列車",
+            "en": "SUPER MATSUKAZE 13"
+          }
+        ],
+        "details": "Day 4 晚間自天橋立返米子（15:21 天橋立➔16:36 豐岡➔17:29 濱坂➔20:02 鳥取，前段皆普通車免劃位），末段「20:50 鳥取 ➔ 21:54 米子」為特急スーパーまつかぜ 13 號（僅 2 節車廂，設自由席與指定席），強烈建議持 JR Pass 免費劃指定席（亦可坐自由席）。\n※ 註：當日早上 07:06 城崎溫泉➔豐岡➔天橋立為普通車免劃位；若改搭 07:13「特急はまかぜ 2 號（Kinosakionsen ➔ Toyooka）」則為全車指定席須先劃位。"
       },
       {
-        "id": "jr_d8_2",
+        "id": "jr_d6_oki5",
+        "text": "【🟡 建議先劃位 (Pass免費)】Day 6 (1/17) 特急スーパーおき 5 號 (出雲市 15:48 ➔ 益田 17:36)",
+        "checked": false,
+        "badge": "🟡 建議Pass劃位",
+        "badgeType": "suggest",
+        "enStations": [
+          {
+            "zh": "出雲市",
+            "en": "Izumoshi"
+          },
+          {
+            "zh": "益田",
+            "en": "Masuda"
+          },
+          {
+            "zh": "列車",
+            "en": "SUPER OKI 5"
+          }
+        ],
+        "details": "Day 6 下午自出雲市直達益田（車程近 2 小時免換車），「JR 特急スーパーおき 5 號（新山口行）」僅 2 節車廂（1號車指定席、2號車自由席），強烈建議持 JR Pass 免費劃指定席確保長途舒適座位！（備案：17:16 特急スーパーまつかぜ 7 號）"
+      },
+      {
+        "id": "jr_d9_nozomi34",
+        "text": "【🟡 建議先劃位 (Pass免費)】Day 9 (1/20) 山陽新幹線 のぞみ 34 號 (新山口 14:11 ➔ 廣島 14:42)",
+        "checked": false,
+        "badge": "🟡 Pass免費劃位",
+        "badgeType": "suggest",
+        "enStations": [
+          {
+            "zh": "新山口",
+            "en": "Shin-Yamaguchi"
+          },
+          {
+            "zh": "廣島",
+            "en": "Hiroshima"
+          },
+          {
+            "zh": "列車",
+            "en": "NOZOMI 34"
+          }
+        ],
+        "details": "Day 9（JR Pass 最後適用日）山口 13:33➔新山口 13:59（普通車免劃位）➔「14:11 新山口 ➔ 14:42 廣島（山陽新幹線 のぞみ 34 號）」➔ 15:00 廣島➔15:49 岩國（普通車免劃位）。JR 山陽&山陰 7 日 Pass 可免費搭のぞみ號，建議先免費劃指定席（或直接搭 1~2 號車自由席）。"
+      },
+      {
+        "id": "jr_d8_kodama956",
         "text": "【🟢 自由席免劃位 / 可免費劃位】Day 8 (1/19) 山陽新幹線 こだま 956 號 (新下關 14:17 ➔ 新山口 14:39)",
         "checked": false,
         "badge": "🟢 自由席可直搭",
         "badgeType": "info",
-        "details": "依上傳圖片判定（長門古市 12:09 ➔ 新山口 14:39/14:55 ➔ 防府 15:11）：前 3 段（長門古市➔小串➔幡生➔新下關）及第 5 段（新山口➔防府）皆為 JR 普通列車免劃位；第 4 段「14:17 新下關 ➔ 14:39 新山口」為【JR 山陽新幹線 こだま 956 號】，設有自由席（990円），持 JR Pass 可直接進自由席車廂免劃位搭乘，亦可於售票機免費劃指定席。"
+        "enStations": [
+          {
+            "zh": "新下關",
+            "en": "Shin-Shimonoseki"
+          },
+          {
+            "zh": "新山口",
+            "en": "Shin-Yamaguchi"
+          },
+          {
+            "zh": "列車",
+            "en": "KODAMA 956"
+          }
+        ],
+        "details": "Day 8 長門古市➔小串➔幡生➔新下關與新山口➔防府往返皆為普通車免劃位；中段「14:17 新下關 ➔ 14:39 新山口（山陽新幹線 こだま 956 號）」設自由席，持 JR Pass 可直接搭自由席免劃位，亦可免費劃指定席。"
       },
       {
-        "id": "jr_d9_1",
-        "text": "【🟡 建議持 Pass 免費劃位 / 可搭自由席】Day 9 (1/20) 山陽新幹線 のぞみ 34 號 (新山口 14:11 ➔ 廣島 14:42)",
-        "checked": false,
-        "badge": "🟡 Pass免費劃位",
-        "badgeType": "suggest",
-        "details": "依上傳圖片判定（山口 13:33 ➔ 新山口 13:59/14:11 ➔ 廣島 14:42/15:00 ➔ 岩國 15:49）：前段山口線與後段山陽本線皆為普通車免劃位；中段「14:11 新山口 ➔ 14:42 廣島」為【JR 山陽新幹線 のぞみ 34 號】，持 JR 山陽&山陰 7 日 Pass 可免費劃指定席（或直接搭 1~2 號車自由席）。"
-      },
-      {
-        "id": "jr_d12_1",
-        "text": "【🟢 自由席免劃位(自費)】Day 12 (1/23) 山陽新幹線 のぞみ 28 號 (廣島 13:18 ➔ 福山 13:41)",
+        "id": "jr_d12_nozomi28",
+        "text": "【🟢 自由席免劃位 (自費)】Day 12 (1/23) 山陽新幹線 のぞみ 28 號 (廣島 13:18 ➔ 福山 13:41)",
         "checked": false,
         "badge": "🟢 自由席可直搭",
         "badgeType": "info",
-        "details": "依上傳圖片判定：13:18 廣島 14番線發 ➔ 13:41 福山 2番線著「JR 山陽新幹線 のぞみ 28 號（東京行）」，圖片顯示為「自由席 2,530 円＋乘車券 1,980 円＝合計 4,510 円」。のぞみ號第 1~2 號車為自由席，買自由席票免劃位直接上車！（⚠️ 若帶長寬高合計超過 160cm 特大行李，則需買指定席劃特大荷物席）"
+        "enStations": [
+          {
+            "zh": "廣島",
+            "en": "Hiroshima"
+          },
+          {
+            "zh": "福山",
+            "en": "Fukuyama"
+          },
+          {
+            "zh": "列車",
+            "en": "NOZOMI 28"
+          }
+        ],
+        "details": "Day 12 非 Pass 天數，13:18 廣島 ➔ 13:41 福山「JR 山陽新幹線 のぞみ 28 號（東京行）」，乘車券 1,980 円＋自由席 2,530 円＝合計 4,510 円。第 1~2 號車為自由席，買自由席票免劃位直接上車！（⚠️ 若帶長寬高合計超過 160cm 特大行李，須改買指定席劃特大荷物席）"
       },
       {
-        "id": "jr_d13_1",
-        "text": "【🔴 必須先劃位(自費)】Day 13 (1/24) 特急やくも 5 號 (倉敷 09:24 ➔ 備中高梁 09:49)",
-        "checked": false,
-        "badge": "🔴 全車指定席",
-        "badgeType": "danger",
-        "details": "依上傳圖片判定（福山 08:29 ➔ 倉敷 ➔ 備中高梁 09:49，備案 09:31 福山發轉 特急やくも 7 號）：\n• 第一段 08:29 福山➔09:12 倉敷（JR山陽本線普通車）：🟢 免劃位。\n• 第二段 09:24 倉敷➔09:49 備中高梁「JR 特急やくも 5 號」：🔴 為【全車指定席】（無自由席）！非 Pass 天數，必須於售票機或窗口購買「乘車券 1,340 円＋指定席券 1,490 円＝2,830 円」完成劃位上車。"
-      },
-      {
-        "id": "jr_d13_2",
-        "text": "【🟢 12:48普通車免劃位 / 🔴 13:10特急須劃位】Day 13 (1/24) 備中高梁 ➔ 岡山放行李 (12:48➔13:43) ➔ 備前一宮 (14:22➔14:33)",
-        "checked": false,
-        "badge": "🟢 依班次判定",
-        "badgeType": "info",
-        "details": "依上傳圖片判定：\n• 第一段「備中高梁 ➔ 岡山」：搭 ルート1「12:48 備中高梁 ➔ 13:43 岡山（860円）」為伯備線普通車，🟢 免劃位直接刷 IC 卡（若改搭 ルート2 13:10➔13:46 特急やくも 2,150円 則為 🔴 全車指定席須先劃位）。\n• 第二段「岡山 ➔ 備前一宮」：回岡山飯店放行李後，搭「14:22 岡山 ➔ 14:33 備前一宮（210円）」為吉備線普通車，🟢 免劃位直接刷 IC 卡。"
-      },
-      {
-        "id": "jr_all_local",
-        "text": "【🟢 全數免劃位（普通/快速列車自由入座）】其餘所有上傳圖片之 JR 在來線區間一覽",
+        "id": "jr_d2_tsuyama_tottori",
+        "text": "【🟢 免劃位 (普通車)｜僅備案特急須劃位】Day 2 (1/13) 岡山 ➔ 津山 ➔ 智頭 ➔ 鳥取",
         "checked": true,
         "badge": "🟢 普通車免劃位",
         "badgeType": "info",
-        "details": "以下依上傳時刻表圖片判定，100% 皆為 JR 普通或快速列車（無指定席車廂），刷 IC 卡或持 JR Pass 直接進站自由入座，完全不必劃位：\n• D2：07:45 岡山➔08:24 總社(吉備線普通)、11:51 總社➔12:12 岡山(吉備線普通)、12:57 岡山➔14:06 津山(津山線快速ことぶき)\n• D5：09:07/09:32 米子➔安來(山陰本線普通)、16:18/16:21 松江➔米子(山陰本線普通)\n• D6：17:47 大田市➔19:11 益田➔20:00 津和野(山陰本線+山口線普通)\n• D7：12:29 津和野➔13:27 益田➔14:39 東萩(山口線+山陰本線普通)\n• D8：07:55 東萩➔08:33/09:45 長門市➔09:57 長門古市(山陰本線普通)、14:55 新山口➔15:11 防府(山陽本線普通)、17:19 防府➔17:35 新山口(山陽本線普通)\n• D9：13:33 山口➔13:59 新山口(山口線普通)、15:00 廣島➔15:49 岩國(山陽本線普通)\n• D10：11:57 岩國➔12:19 宮島口(山陽本線普通)、15:03 宮島口➔15:30 廣島(山陽本線普通)\n• D13：12:48 備中高梁➔13:43 岡山(伯備線普通)、14:22 岡山➔14:33 備前一宮(吉備線普通)、15:34 備前一宮➔15:37 吉備津(吉備線普通)、16:47 吉備津➔17:05 岡山(吉備線普通)"
+        "enStations": [
+          {
+            "zh": "岡山",
+            "en": "Okayama"
+          },
+          {
+            "zh": "津山",
+            "en": "Tsuyama"
+          },
+          {
+            "zh": "智頭",
+            "en": "Chizu"
+          },
+          {
+            "zh": "鳥取",
+            "en": "Tottori"
+          }
+        ],
+        "details": "依實際 Day 2 行程（非 Pass 天數）：\n• 岡山 13:05 ➔ 津山 14:14（JR 津山線快速ことぶき，¥1,170）：🟢 全車自由席免劃位。\n• 津山 16:38 ➔ 智頭 ➔ 鳥取 19:07（或 15:13➔18:12 JR 因美線普通車，¥1,520）：🟢 全車自由席免劃位！\n※ 僅若提早搭 15:13 並於【智頭站 (Chizu)】改轉「特急スーパーいなば (SUPER INABA)」（¥3,010）才屬全車指定席須先購票劃位。"
+      },
+      {
+        "id": "jr_all_local",
+        "text": "【🟢 全數免劃位（普通/快速列車自由入座）】其餘所有 JR 在來線區間與站名一覽",
+        "checked": true,
+        "badge": "🟢 普通車免劃位",
+        "badgeType": "info",
+        "enStations": [
+          {
+            "zh": "總社",
+            "en": "Soja"
+          },
+          {
+            "zh": "城崎溫泉",
+            "en": "Kinosakionsen"
+          },
+          {
+            "zh": "豐岡",
+            "en": "Toyooka"
+          },
+          {
+            "zh": "濱坂",
+            "en": "Hamasaka"
+          },
+          {
+            "zh": "津和野",
+            "en": "Tsuwano"
+          },
+          {
+            "zh": "東萩",
+            "en": "Higashi-Hagi"
+          },
+          {
+            "zh": "長門市",
+            "en": "Nagatoshi"
+          },
+          {
+            "zh": "長門古市",
+            "en": "Nagato-Furuichi"
+          },
+          {
+            "zh": "防府",
+            "en": "Hofu"
+          },
+          {
+            "zh": "山口",
+            "en": "Yamaguchi"
+          },
+          {
+            "zh": "岩國",
+            "en": "Iwakuni"
+          },
+          {
+            "zh": "宮島口",
+            "en": "Miyajimaguchi"
+          },
+          {
+            "zh": "備前一宮",
+            "en": "Bizen-Ichinomiya"
+          },
+          {
+            "zh": "吉備津",
+            "en": "Kibitsu"
+          }
+        ],
+        "details": "以下皆為 JR 普通或快速列車（無指定席車廂），刷 IC 卡或持 JR Pass 直接進站自由入座，完全不必劃位：\n• D2：岡山⇄總社（吉備線/伯備線普通）、岡山➔津山（津山線快速）、津山➔智頭➔鳥取（因美線普通）\n• D3：13:33 鳥取➔14:19 濱坂➔15:28 城崎溫泉（山陰本線普通，Pass免費）\n• D4：07:06 城崎溫泉➔豐岡➔天橋立（普通車）、15:21 天橋立➔豐岡➔濱坂➔鳥取（普通車）\n• D5：米子⇄安來、松江➔米子（普通車/特急スーパーおき自由席）\n• D7：07:34 益田➔津和野、12:29 津和野➔益田➔東萩（山口線＋山陰本線普通）\n• D8：07:55 東萩➔長門市➔長門古市、長門古市➔新下關、新山口⇄防府（普通車）\n• D10：岩國⇄宮島口➔廣島（山陽本線普通）\n• D13：13:45 備中高梁➔14:43 岡山（伯備線普通）\n• D14：06:44 岡山➔備前一宮、07:45 備前一宮➔吉備津、09:29/09:56 吉備津➔岡山（桃太郎線普通）"
       }
     ]
   },
@@ -5126,8 +5433,11 @@ const HOTELS_DATA = [
       },
       {
         "id": "c4",
-        "text": "JR 山陽&山陰地區 7 日周遊券 兌換憑證 (MCO)",
-        "checked": true
+        "text": "JR 山陽&山陰地區 7 日周遊券（已預訂・領票必備證件）",
+        "checked": true,
+        "badge": "✅ 已預訂",
+        "badgeType": "pass",
+        "pickup": "領取車票需要「結帳信用卡」正本 ＋「認證編號（4碼）」：生日 ＋ 護照正本（於 JR 岡山站綠色售票機或窗口領取）"
       },
       {
         "id": "c5",
@@ -6668,9 +6978,9 @@ const HOTELS_DATA = [
         try {
           const parsed = JSON.parse(saved);
           // 同步最新交通套票與 JR 劃位明細分類
-          ['ticket', 'train'].forEach(iconKey => {
+          ['ticket', 'train', 'passport'].forEach(iconKey => {
             const defCat = CHECKLIST_DEFAULT.find(c => c.icon === iconKey);
-            const savedIdx = parsed.findIndex(c => c.icon === iconKey || (iconKey === 'train' && c.category && c.category.includes('需先劃位的 JR')) || (iconKey === 'ticket' && c.category && c.category.includes('建議購入交通套票')));
+            const savedIdx = parsed.findIndex(c => c.icon === iconKey || (iconKey === 'train' && c.category && c.category.includes('需先劃位的 JR')) || (iconKey === 'ticket' && c.category && c.category.includes('建議購入交通套票')) || (iconKey === 'passport' && c.category && c.category.includes('重要證件與票券')));
             if (defCat && savedIdx !== -1) {
               const checkedMap = new Map((parsed[savedIdx].items || []).map(it => [it.id, !!it.checked]));
               const customItems = (parsed[savedIdx].items || []).filter(it => String(it.id || '').startsWith('custom_'));
@@ -6711,7 +7021,8 @@ const HOTELS_DATA = [
       updateChecklistProgress();
     }
 
-    function toggleTodo(catIdx, itemIdx) {
+    function toggleTodo(catIdx, itemIdx, forceToggle) {
+      if (!forceToggle && window.getSelection && window.getSelection().toString().trim().length > 0) return;
       if (!userTodos || !userTodos[catIdx] || !userTodos[catIdx].items || !userTodos[catIdx].items[itemIdx]) {
         console.warn('toggleTodo: index out of bounds', catIdx, itemIdx);
         return;
@@ -6719,6 +7030,43 @@ const HOTELS_DATA = [
       userTodos[catIdx].items[itemIdx].checked = !userTodos[catIdx].items[itemIdx].checked;
       saveChecklist();
       renderChecklist();
+    }
+
+    function copyStationEn(text, btnEl) {
+      const doneFeedback = () => {
+        if (!btnEl) return;
+        const origHtml = btnEl.dataset.origHtml || btnEl.innerHTML;
+        btnEl.dataset.origHtml = origHtml;
+        btnEl.classList.add('copied');
+        btnEl.innerHTML = '✅ 已複製 ' + escapeHtml(text);
+        setTimeout(() => {
+          btnEl.classList.remove('copied');
+          btnEl.innerHTML = origHtml;
+        }, 1200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(doneFeedback).catch(() => {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          doneFeedback();
+        });
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        doneFeedback();
+      }
     }
 
     function addCustomTodo() {
@@ -6748,15 +7096,15 @@ const HOTELS_DATA = [
         </div>
         <div>
           ${cat.items.map((it, iIdx) => {
-            const hasMeta = it.location || it.price || it.content || it.details;
+            const hasMeta = it.location || it.price || it.content || it.details || it.pickup || (it.enStations && it.enStations.length) || (it.buyLinks && it.buyLinks.length);
             let badgeClass = 'badge-info';
             if (it.badgeType === 'must' || it.badgeType === 'danger' || (it.badge && (it.badge.includes('必須') || it.badge.includes('🔴')))) badgeClass = 'badge-must';
             else if (it.badgeType === 'suggest' || (it.badge && (it.badge.includes('建議') || it.badge.includes('🟡')))) badgeClass = 'badge-suggest';
             else if (it.badgeType === 'pass' || (it.badge && (it.badge.includes('Pass') || it.badge.includes('必備') || it.badge.includes('推薦')))) badgeClass = 'badge-pass';
 
             return `
-            <div class="check-item ${it.checked ? 'done' : ''}" onclick="toggleTodo(${cIdx}, ${iIdx})">
-              <div class="check-box-custom">
+            <div class="check-item ${it.checked ? 'done' : ''}" onclick="toggleTodo(${cIdx}, ${iIdx}, false)">
+              <div class="check-box-custom" onclick="event.stopPropagation(); toggleTodo(${cIdx}, ${iIdx}, true)" title="點擊切換完成狀態">
                 ${it.checked ? '✓' : ''}
               </div>
               <div class="check-content-wrap">
@@ -6766,9 +7114,12 @@ const HOTELS_DATA = [
                 </div>
                 ${hasMeta ? `
                   <div class="check-meta-box" onclick="event.stopPropagation()">
+                    ${it.pickup ? `<div class="check-meta-line" style="background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:6px 8px; margin-bottom:4px;"><span class="check-meta-label" style="color:#dc2626;">🎫 領票須知：</span><span class="check-meta-val" style="color:#991b1b; font-weight:800;">${escapeHtml(it.pickup)}</span></div>` : ''}
                     ${it.location ? `<div class="check-meta-line"><span class="check-meta-label">📍 購入地點：</span><span class="check-meta-val">${escapeHtml(it.location)}</span></div>` : ''}
                     ${it.price ? `<div class="check-meta-line"><span class="check-meta-label">💰 套票價錢：</span><span class="check-meta-val">${escapeHtml(it.price)}</span></div>` : ''}
                     ${it.content ? `<div class="check-meta-line"><span class="check-meta-label">📋 套票內容：</span><span class="check-meta-val">${escapeHtml(it.content)}</span></div>` : ''}
+                    ${(it.buyLinks && it.buyLinks.length) ? `<div class="check-meta-line" style="flex-direction:column; gap:3px; margin-top:5px;"><span class="check-meta-label" style="color:#a16207;">🔗 官方／線上購票連結：</span><div class="ticket-link-wrap">${it.buyLinks.map(lk => `<a href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer" class="ticket-buy-link" onclick="event.stopPropagation()"><span>🛒</span><span>${escapeHtml(lk.label)}</span><span>↗</span></a>`).join('')}</div></div>` : ''}
+                    ${(it.enStations && it.enStations.length) ? `<div class="check-meta-line" style="flex-direction:column; gap:3px; margin-bottom:6px;"><span class="check-meta-label" style="color:#1d4ed8;">🔤 官網英文站名（點一下直接複製）：</span><div class="en-station-wrap">${it.enStations.map(st => `<button type="button" class="en-station-chip" onclick="event.stopPropagation(); copyStationEn('${escapeHtml(st.en)}', this)" title="點擊複製英文：${escapeHtml(st.en)}"><span>📋</span><span>${escapeHtml(st.zh)}</span><strong>${escapeHtml(st.en)}</strong></button>`).join('')}</div></div>` : ''}
                     ${it.details ? `<div class="check-meta-line"><span class="check-meta-label">ℹ️ 劃位說明：</span><span class="check-meta-val">${escapeHtml(it.details)}</span></div>` : ''}
                   </div>
                 ` : ''}
