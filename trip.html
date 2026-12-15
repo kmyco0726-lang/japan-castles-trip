@@ -590,6 +590,45 @@
 
     .cost-pass { background: var(--wakatake-light); color: #047857; }
     .cost-self { background: #fef2f2; color: #dc2626; }
+    .cost-kkday { background: #cffafe; color: #0e7490; border: 1px solid #06b6d4; font-weight: 800; }
+    .ticket-src-kkday {
+      display: inline-block;
+      background: #0891b2;
+      color: #ffffff;
+      padding: 1px 8px;
+      border-radius: 6px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      margin-right: 4px;
+    }
+    .ticket-src-kkday-text {
+      color: #0e7490;
+      font-weight: 700;
+    }
+    .ticket-src-jrwest {
+      display: inline-block;
+      background: #1d4ed8;
+      color: #ffffff;
+      padding: 1px 8px;
+      border-radius: 6px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      margin-right: 4px;
+    }
+    .ticket-src-jrwest-text {
+      color: #1e40af;
+      font-weight: 700;
+    }
+    .ticket-src-klook {
+      display: inline-block;
+      background: #ea580c;
+      color: #ffffff;
+      padding: 1px 8px;
+      border-radius: 6px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      margin-right: 4px;
+    }
 
     /* JR 劃位狀態專屬標籤 */
     .jr-seat-box {
@@ -1094,6 +1133,196 @@
       border-color: #a16207;
     }
 
+    /* 🚕 大字體互動計程車指差溝通卡彈窗 (高對比白底深字，給日本司機看最清楚) */
+    .taxi-modal-box {
+      background: #fffdf7;
+      color: #0f172a;
+      border: 3px solid #0f172a;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 680px;
+      max-height: 92vh;
+      overflow-y: auto;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .taxi-modal-top {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+
+    .taxi-modal-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .taxi-badge-yellow {
+      background: #facc15;
+      color: #0f172a;
+      font-weight: 900;
+      font-size: 0.9rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .taxi-modal-title {
+      font-size: 1.05rem;
+      font-weight: 900;
+      line-height: 1.3;
+    }
+
+    .taxi-time-bar {
+      background: #fef3c7;
+      border-bottom: 2px solid #f59e0b;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      color: #78350f;
+    }
+
+    .taxi-time-label {
+      font-size: 0.85rem;
+      font-weight: 900;
+    }
+
+    .taxi-time-input {
+      font-size: 1.05rem;
+      font-weight: 900;
+      padding: 4px 10px;
+      border: 2px solid #d97706;
+      border-radius: 8px;
+      background: #ffffff;
+      color: #0f172a;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .taxi-time-step-btn {
+      background: #ffffff;
+      color: #92400e;
+      border: 1.5px solid #d97706;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .taxi-time-step-btn:hover {
+      background: #fde68a;
+    }
+
+    .taxi-card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .taxi-sec-box {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2.5px solid #cbd5e1;
+      background: #ffffff;
+    }
+
+    .taxi-sec-head {
+      padding: 7px 14px;
+      font-size: 0.95rem;
+      font-weight: 900;
+      color: #ffffff;
+    }
+
+    .taxi-sec-content {
+      padding: 14px 16px;
+    }
+
+    .taxi-jp-huge {
+      font-size: clamp(1.45rem, 5.2vw, 2.05rem);
+      font-weight: 900;
+      line-height: 1.45;
+      color: #0f172a;
+      letter-spacing: 0.02em;
+    }
+
+    .taxi-jp-time-highlight {
+      display: inline-block;
+      background: #fee2e2;
+      color: #b91c1c;
+      border: 2px solid #ef4444;
+      border-radius: 8px;
+      padding: 0 10px;
+      margin: 2px 4px 2px 0;
+      font-size: clamp(1.65rem, 6vw, 2.3rem);
+      font-weight: 900;
+    }
+
+    .taxi-jp-sub {
+      font-size: clamp(1.05rem, 3.6vw, 1.3rem);
+      font-weight: 800;
+      line-height: 1.5;
+      color: #1e293b;
+      margin-top: 8px;
+    }
+
+    .taxi-jp-warn {
+      font-size: clamp(1.1rem, 3.8vw, 1.38rem);
+      font-weight: 900;
+      line-height: 1.5;
+      color: #b91c1c;
+      margin-top: 6px;
+    }
+
+    .taxi-zh-ref {
+      background: #f1f5f9;
+      border: 1px dashed #94a3b8;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      color: #334155;
+      line-height: 1.55;
+    }
+
+    .taxi-reply-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+    }
+
+    .taxi-reply-btn {
+      border-radius: 12px;
+      padding: 14px 10px;
+      font-size: 1.1rem;
+      font-weight: 900;
+      cursor: pointer;
+      border: 3px solid transparent;
+      text-align: center;
+      line-height: 1.35;
+      transition: transform 0.1s, box-shadow 0.15s;
+    }
+
+    .taxi-reply-btn.ok { background: #dcfce7; color: #166534; border-color: #16a34a; }
+    .taxi-reply-btn.warn { background: #ffedd5; color: #9a3412; border-color: #ea580c; }
+    .taxi-reply-btn.no { background: #fee2e2; color: #991b1b; border-color: #dc2626; }
+    .taxi-reply-btn.selected {
+      transform: scale(1.03);
+      box-shadow: 0 0 0 4px rgba(15, 23, 42, 0.25);
+    }
+
     [data-theme="dark"] .en-station-chip {
       background: #1e3a5f;
       color: #bfdbfe;
@@ -1437,6 +1666,17 @@
       border-color: #059669;
     }
 
+    [data-theme="dark"] .cost-kkday {
+      background: #164e63;
+      color: #67e8f9;
+      border-color: #22d3ee;
+    }
+    [data-theme="dark"] .ticket-src-kkday-text {
+      color: #67e8f9;
+    }
+    [data-theme="dark"] .ticket-src-jrwest-text {
+      color: #93c5fd;
+    }
     [data-theme="dark"] .cost-self {
       background: #450a0a;
       color: #fca5a5;
@@ -1823,6 +2063,27 @@
 
   </div>
 
+  <!-- 🚕 大字體互動計程車指差溝通卡彈窗 (可即時修改回程/下車時間) -->
+  <div class="modal-overlay" id="taxiCardModal">
+    <div class="taxi-modal-box">
+      <div class="taxi-modal-top">
+        <div class="taxi-modal-title-wrap">
+          <span class="taxi-badge-yellow">TAXI</span>
+          <span class="taxi-modal-title" id="taxiModalTitle">計程車指差溝通卡</span>
+        </div>
+        <button class="btn-close" onclick="closeTaxiCard()" style="background:#ef4444; color:#fff; border-color:#fff;">✕</button>
+      </div>
+      <div class="taxi-time-bar">
+        <span class="taxi-time-label" id="taxiTimeLabel">⏰ 回程／下車時間：</span>
+        <input type="time" id="taxiTimeInput" class="taxi-time-input" onchange="onTaxiTimeChange(this.value)">
+        <button type="button" class="taxi-time-step-btn" onclick="shiftTaxiTime(-15)">-15分</button>
+        <button type="button" class="taxi-time-step-btn" onclick="shiftTaxiTime(15)">+15分</button>
+        <button type="button" class="taxi-time-step-btn" onclick="resetTaxiTime()">↺ 恢復預設</button>
+      </div>
+      <div class="taxi-card-body" id="taxiCardBody"></div>
+    </div>
+  </div>
+
   <!-- 圖片 Lightbox 彈窗 -->
   <div class="modal-overlay" id="photoModal">
     <div class="modal-content">
@@ -1846,7 +2107,7 @@
   {
     "dayNumber": 1,
     "date": "2027-01-12",
-    "shortTitle": "D1:岡山桃太郎機場.鉄板焼 備彩.AEON Mall Okayama.岡山",
+    "shortTitle": "D1:岡山桃太郎機場.TEPPAN・KU-YA.AEON Mall Okayama.岡山",
     "title": "Day 1：抵達岡山・機場 ➔ 住宿 ➔ 和牛 ➔ 逛街",
     "baseStation": "岡山桃太郎機場 / 岡山駅",
     "lodging": "VIA INN 岡山",
@@ -1893,16 +2154,17 @@
         "title": "VIA INN 岡山 Check-in (岡山站直結) ＆ 🎫 岡山站領取已預訂 JR Pass"
       },
       {
-        "time": "18:00~19:30",
-        "item": "🍽️ 岡山站前・鉄板焼 備彩 (千屋牛和牛晚宴) ＆ 表町商圈",
+        "time": "18:30~20:00",
+        "item": "🍽️ 岡山晚餐・TEPPAN・KU-YA (✅ 已預約 18:30・未付款｜千屋牛鐵板燒)",
         "mode": "當地美食",
-        "cost": "自費",
-        "details": "必吃名物：🥩 岡山千屋牛（日本最古老蔓牛血統，推薦格蘭比亞「鉄板焼 備彩」品嚐頂級黑毛和牛鐵板燒。） ｜ 🍑 岡山果實甜點（岡山白桃霜淇淋、晴王麝香葡萄夾心餅乾與新鮮水果塔。） ｜ 🍤 岡山庶民名物（岡山名物蝦仁黑炒飯（えびめし）、散壽司（ばらずし）。）\n💡 賞味叮嚀：抵達首夜推薦直奔岡山千屋牛鐵板燒享受頂級和牛晚宴，餐後漫步 AEON Mall 採買。",
+        "cost": "自費\n(✅已預約・未付款)",
+        "details": "✅【餐廳已預約・未付款】：2027年01月12日（火）18:30｜岡山 鉄板焼き [TEPPAN・KU-YA ～テッパンクウヤ～]（現場結帳付款）。\n必吃名物：🥩 岡山千屋牛（日本最古老蔓牛血統，享用現煎千屋牛排、瀨戶內海產與招牌「創作章魚燒」。） ｜ 🍑 岡山果實甜點（岡山白桃霜淇淋、晴王麝香葡萄夾心餅乾與新鮮水果塔。）\n• 📍 地址：岡山県岡山市北区野田屋町1-1-17（JR 岡山站東口沿桃太郎大通步行約 10~11 分／西川綠道公園站步行 4 分）\n• ⏰ 營業時間：18:00 ～ 22:00（L.O. 21:00｜建議 18:15 前從 VIA INN 岡山出發步行前往）\n• 🔗 預約頁面：樂天ぐるなび https://r.gnavi.co.jp/8vmm2pk70000/ ｜ HotPepper https://www.hotpepper.jp/strJ000849962/",
         "images": [],
-        "title": "🍽️ 岡山站前・鉄板焼 備彩 (千屋牛和牛晚宴) ＆ 表町商圈"
+        "title": "🍽️ 岡山晚餐・TEPPAN・KU-YA (✅ 已預約 18:30・未付款｜千屋牛鐵板燒)",
+        "mapQuery": "TEPPAN KU-YA 岡山県岡山市北区野田屋町1-1-17"
       },
       {
-        "time": "19:30~21:00",
+        "time": "20:00~21:00",
         "item": "AEON Mall Okayama (西日本最大級)",
         "mode": "逛街採買",
         "cost": "-",
@@ -1999,183 +2261,170 @@
     "isPass": false,
     "steps": [
       {
-            "time": "07:10~07:55",
-            "item": "VIA INN 岡山 退房＆黑貓宅急便寄送大行李至新山口 ➔ 岡山駅搭車前往總社駅",
-            "mode": "電車",
-            "cost": "¥420\n(⚠️ 需自費)",
-            "jrSeat": "🟢 免劃位（JR 吉備線普通車・全車自由入座，刷 IC 卡乘車）",
-            "jrSeatType": "free",
-            "details": "清晨於 VIA INN 岡山辦理退房，並在飯店櫃檯使用黑貓宅急便（ヤマト運輸）將大件行李直寄第 8 天新山口住宿飯店【コンフォートホテル新山口】，免除山陰 6 天大縱走攜帶大件行李之苦（僅攜帶隨身後背包或登機箱輕裝遊覽）。\n📝【黑貓宅急便 伝票填寫要點 (務必選「発払・元払い」寄件時付款)】：\n・お届け先（收件）：〒754-0043 山口県山口市小郡明治2丁目7-21／TEL: 083-973-7711／コンフォートホテル新山口 (フロント気付)／宿泊者：PAN PIN-FANG（宿泊日: 2027年1月19日 Check-in・付記預約編號）\n・お届け希望日：指定 2027年1月19日（午前中）\n・品名：衣類・日用品・スーツケース（※ 嚴禁放入行動電源/備用鋰電池/高壓噴霧罐/打火機）\n・預估運費：約 ¥2,500～¥2,700/件 (160規格)，櫃檯秤量後現場付款。\n完成寄件後前往岡山站 10 番線搭乘 07:25 發車之 JR 吉備線普通車前往總社站。",
-            "images": [
-                  {
-                        "url": "timetables/yamato_slip_d2_okayama_to_shinyamaguchi.png",
-                        "caption": "🧳【黑貓宅急便填寫範例＆指差卡】岡山 VIA INN ➔ 新山口 Comfort Hotel 行李直寄"
-                  },
-                  {
-                        "url": "timetables/d2_okayama_to_soja_0725.jpg",
-                        "caption": "岡山 07:25 ➔ 總社 07:55 (JR伯備線 新見行)"
-                  },
-                  {
-                        "url": "timetables/d2_okayama_hotel_to_kinojo_1.jpg",
-                        "caption": "岡山駅 ➔ 總社駅 (JR吉備線) 07:25 / 07:33 / 07:49 時刻表"
-                  }
-            ],
-            "title": "VIA INN 岡山 退房＆黑貓宅急便寄送大行李至新山口 ➔ 岡山駅搭車前往總社駅"
+        "time": "07:10~07:55",
+        "item": "VIA INN 岡山 退房＆黑貓宅急便寄送大行李至新山口 ➔ 岡山駅搭車前往總社駅",
+        "mode": "電車",
+        "cost": "¥420\n(⚠️ 需自費)",
+        "jrSeat": "🟢 免劃位（JR 吉備線普通車・全車自由入座，刷 IC 卡乘車）",
+        "jrSeatType": "free",
+        "details": "清晨於 VIA INN 岡山辦理退房，並在飯店櫃檯使用黑貓宅急便（ヤマト運輸）將大件行李直寄第 8 天新山口住宿飯店【コンフォートホテル新山口】，免除山陰 6 天大縱走攜帶大件行李之苦（僅攜帶隨身後背包或登機箱輕裝遊覽）。\n📝【黑貓宅急便 伝票填寫要點 (務必選「発払・元払い」寄件時付款)】：\n・お届け先（收件）：〒754-0043 山口県山口市小郡明治2丁目7-21／TEL: 083-973-7711／コンフォートホテル新山口 (フロント気付)／宿泊者：PAN PIN-FANG（宿泊日: 2027年1月19日 Check-in・付記預約編號）\n・お届け希望日：指定 2027年1月19日（午前中）\n・品名：衣類・日用品・スーツケース（※ 嚴禁放入行動電源/備用鋰電池/高壓噴霧罐/打火機）\n・預估運費：約 ¥2,500～¥2,700/件 (160規格)，櫃檯秤量後現場付款。\n完成寄件後前往岡山站 10 番線搭乘 07:25 發車之 JR 吉備線普通車前往總社站。",
+        "images": [
+          {
+            "url": "timetables/yamato_slip_d2_okayama_to_shinyamaguchi.png",
+            "caption": "🧳【黑貓宅急便填寫範例＆指差卡】岡山 VIA INN ➔ 新山口 Comfort Hotel 行李直寄"
+          },
+          {
+            "url": "timetables/d2_okayama_to_soja_0725.jpg",
+            "caption": "岡山 07:25 ➔ 總社 07:55 (JR伯備線 新見行)"
+          },
+          {
+            "url": "timetables/d2_okayama_hotel_to_kinojo_1.jpg",
+            "caption": "岡山駅 ➔ 總社駅 (JR吉備線) 07:25 / 07:33 / 07:49 時刻表"
+          }
+        ],
+        "title": "VIA INN 岡山 退房＆黑貓宅急便寄送大行李至新山口 ➔ 岡山駅搭車前往總社駅"
       },
       {
-            "time": "08:15~08:45",
-            "item": "總社駅 ➔ 鬼城山遊客中心 (鬼之城 預約計程車去程每人分攤)",
-            "mode": "預約計程車",
-            "cost": "¥3,500\n(⚠️ 需自費)",
-            "details": "整車來回約 7,000 円，兩人分攤每人 3,500 円，下車時先約定司機接送下山時間",
-            "images": [
-                  {
-                        "url": "timetables/taxi_return_kinojo.png",
-                        "caption": "🚕【指差確認圖卡・字體放大】鬼之城山頂計程車預約回程(10:30)＆上車地點確認"
-                  }
-            ],
-            "title": "總社駅 ➔ 鬼城山遊客中心 (鬼之城 預約計程車去程每人分攤)"
+        "time": "08:15~08:45",
+        "item": "總社駅 ➔ 鬼城山遊客中心 (鬼之城 預約計程車去程每人分攤)",
+        "mode": "預約計程車",
+        "cost": "¥3,500\n(⚠️ 需自費)",
+        "details": "整車來回約 7,000 円，兩人分攤每人 3,500 円，下車時先約定司機接送下山時間",
+        "images": [
+          {
+            "url": "timetables/taxi_return_kinojo.png",
+            "caption": "🚕【指差確認圖卡・字體放大】鬼之城山頂計程車預約回程(10:30)＆上車地點確認"
+          }
+        ],
+        "title": "總社駅 ➔ 鬼城山遊客中心 (鬼之城 預約計程車去程每人分攤)"
       },
       {
-            "time": "08:45~10:30",
-            "item": "鬼ノ城",
-            "mode": "百名城參訪",
-            "cost": "-",
-            "details": "🏯 百名城印章：鬼城山ビジターセンター (9:00～17:00)\n⏰ 開放時間：09:00 - 17:00 (休：週一休息 (休館時至「総社市埋蔵文化財学習の館」蓋章 9:00～16:00))\n🚶 接駁提示：ＪＲ伯備線(桃太郎線)「総社駅」からタクシー約30分 (山頂無定期公車，建議回程預約)",
-            "images": [],
-            "title": "鬼ノ城"
+        "time": "08:45~10:30",
+        "item": "鬼ノ城",
+        "mode": "百名城參訪",
+        "cost": "-",
+        "details": "🏯 百名城印章：鬼城山ビジターセンター (9:00～17:00)\n⏰ 開放時間：09:00 - 17:00 (休：週一休息 (休館時至「総社市埋蔵文化財学習の館」蓋章 9:00～16:00))\n🚶 接駁提示：ＪＲ伯備線(桃太郎線)「総社駅」からタクシー約30分 (山頂無定期公車，建議回程預約)",
+        "images": [],
+        "title": "鬼ノ城"
       },
       {
-            "time": "10:30~11:33",
-            "item": "鬼ノ城 ➔ 總社駅 ➔ 岡山駅 (預約計程車下山 ➔ JR 吉備線/伯備線普通車回岡山)",
-            "mode": "電車",
-            "cost": "¥420\n(⚠️ 需自費)",
-            "jrSeat": "🟢 免劃位（JR 吉備線／伯備線普通車・全車自由入座，刷 IC 卡乘車）",
-            "jrSeatType": "free",
-            "details": "非 Pass 天數・山頂搭乘約定計程車（10:30）下山返回總社站（約 25 分，10:55 抵達），搭乘 11:04→11:33 JR 伯備線普通車（或備案 11:13→11:51 桃太郎線、11:32→12:00 伯備線）直達岡山站（3番線着，¥420），出站準備享用午餐",
-            "images": [
-                  {
-                        "url": "timetables/d2_soja_to_okayama_1104.jpg",
-                        "caption": "總社 11:04 ➔ 岡山 11:33 (JR伯備線 3番線)"
-                  },
-                  {
-                        "url": "timetables/d2_soja_to_okayama_1113.jpg",
-                        "caption": "總社 11:13 ➔ 岡山 11:51 (JR桃太郎線 岡山行)"
-                  },
-                  {
-                        "url": "timetables/d2_kinojo_to_chiyagyu_bisai_1.jpg",
-                        "caption": "總社駅 ➔ 岡山駅 (JR伯備線/吉備線 11:03 / 11:13 / 11:32) 回程時刻表"
-                  },
-                  {
-                        "url": "timetables/d2_soja_to_tsuyama_1132.jpg",
-                        "caption": "【備案】總社 11:32 ➔ 岡山 ➔ 津山 13:46"
-                  }
-            ],
-            "title": "鬼ノ城 ➔ 總社駅 ➔ 岡山駅 (預約計程車下山 ➔ JR 吉備線/伯備線普通車回岡山)"
+        "time": "10:30~11:33",
+        "item": "鬼ノ城 ➔ 總社駅 ➔ 岡山駅 (預約計程車下山 ➔ JR 吉備線/伯備線普通車回岡山)",
+        "mode": "電車",
+        "cost": "¥420\n(⚠️ 需自費)",
+        "jrSeat": "🟢 免劃位（JR 吉備線／伯備線普通車・全車自由入座，刷 IC 卡乘車）",
+        "jrSeatType": "free",
+        "details": "非 Pass 天數・山頂搭乘約定計程車（10:30）下山返回總社站（約 25 分，10:55 抵達），搭乘 11:04→11:33 JR 伯備線普通車（或備案 11:13→11:51 桃太郎線、11:32→12:00 伯備線）直達岡山站（3番線着，¥420），出站準備享用午餐",
+        "images": [
+          {
+            "url": "timetables/d2_soja_to_okayama_1104.jpg",
+            "caption": "總社 11:04 ➔ 岡山 11:33 (JR伯備線 3番線)"
+          },
+          {
+            "url": "timetables/d2_soja_to_okayama_1113.jpg",
+            "caption": "總社 11:13 ➔ 岡山 11:51 (JR桃太郎線 岡山行)"
+          },
+          {
+            "url": "timetables/d2_kinojo_to_chiyagyu_bisai_1.jpg",
+            "caption": "總社駅 ➔ 岡山駅 (JR伯備線/吉備線 11:03 / 11:13 / 11:32) 回程時刻表"
+          },
+          {
+            "url": "timetables/d2_soja_to_tsuyama_1132.jpg",
+            "caption": "【備案】總社 11:32 ➔ 岡山 ➔ 津山 13:46"
+          }
+        ],
+        "title": "鬼ノ城 ➔ 總社駅 ➔ 岡山駅 (預約計程車下山 ➔ JR 吉備線/伯備線普通車回岡山)"
       },
       {
-            "time": "11:45~13:00",
-            "item": "🍽️ 岡山午餐・お好み焼き 花門S (岡山御好燒/牡蠣燒)",
-            "mode": "當地美食",
-            "cost": "自費",
-            "details": "必吃名物：🦪 岡山日生牡蠣燒（カキオコ・冬季限定產地直送肥美牡蠣，份量十足）、🥢 岡山御好燒/摩登燒、🍜 津山風牛內臟炒烏龍（ホルモンうどん） ｜ 🍲 鳥取牛骨拉麵（鳥取牛骨ラーメン・晚間抵達鳥取站前品嚐在地靈魂名產）。\n💡 賞味叮嚀：中午返抵岡山站東口，步行約 3 分鐘至岡山在地老字號「花門S」(東口本町)，品嚐熱騰騰岡山在地鐵板御好燒與冬季牡蠣燒；晚間抵達鳥取品嚐牛骨拉麵。",
-            "images": [],
-            "title": "🍽️ 岡山午餐・お好み焼き 花門S (岡山御好燒/牡蠣燒)"
+        "time": "11:45~13:00",
+        "item": "🍽️ 岡山午餐・お好み焼き 花門S (岡山御好燒/牡蠣燒)",
+        "mode": "當地美食",
+        "cost": "自費",
+        "details": "必吃名物：🦪 岡山日生牡蠣燒（カキオコ・冬季限定產地直送肥美牡蠣，份量十足）、🥢 岡山御好燒/摩登燒、🍜 津山風牛內臟炒烏龍（ホルモンうどん） ｜ 🍲 鳥取牛骨拉麵（鳥取牛骨ラーメン・晚間抵達鳥取站前品嚐在地靈魂名產）。\n💡 賞味叮嚀：中午返抵岡山站東口，步行約 3 分鐘至岡山在地老字號「花門S」(東口本町)，品嚐熱騰騰岡山在地鐵板御好燒與冬季牡蠣燒；晚間抵達鳥取品嚐牛骨拉麵。",
+        "images": [],
+        "title": "🍽️ 岡山午餐・お好み焼き 花門S (岡山御好燒/牡蠣燒)"
       },
       {
-            "time": "13:05~14:14",
-            "item": "岡山駅 ➔ 津山駅 (JR 津山線 快速ことぶき / 普通車 往津山城)",
-            "mode": "電車",
-            "cost": "¥1,170\n(⚠️ 需自費)",
-            "jrSeat": "🟢 免劃位（JR 津山線快速ことぶき／普通車・全車自由入座，刷 IC 卡乘車）",
-            "jrSeatType": "free",
-            "details": "非 Pass 天數・依圖片於岡山站搭乘 JR 津山線快速ことぶき（13:05→14:14）；備用車次可搭乘普通車（14:06→15:32，9番線發車）或快速ことぶき（15:08→16:17），全車自由席免劃位（¥1,170）",
-            "images": [
-                  {
-                        "url": "timetables/d2_okayama_to_tsuyama_1305.jpg",
-                        "caption": "岡山 13:05 ➔ 津山 14:14 (JR快速ことぶき 9番線)"
-                  },
-                  {
-                        "url": "timetables/d2_okayama_to_tsuyama_1406.jpg",
-                        "caption": "【備用車次】岡山 14:06 ➔ 津山 15:32 (JR津山線 9番線)"
-                  },
-                  {
-                        "url": "timetables/d2_chiyagyu_bisai_to_tsuyama_1.jpg",
-                        "caption": "岡山駅 ➔ 津山駅 (JR津山線) 綜合時刻表"
-                  }
-            ],
-            "title": "岡山駅 ➔ 津山駅 (JR 津山線 快速ことぶき / 普通車 往津山城)"
+        "time": "13:05~14:14",
+        "item": "岡山駅 ➔ 津山駅 (JR 津山線 快速ことぶき / 普通車 往津山城)",
+        "mode": "電車",
+        "cost": "¥1,170\n(⚠️ 需自費)",
+        "jrSeat": "🟢 免劃位（JR 津山線快速ことぶき／普通車・全車自由入座，刷 IC 卡乘車）",
+        "jrSeatType": "free",
+        "details": "非 Pass 天數・依圖片於岡山站搭乘 JR 津山線快速ことぶき（13:05→14:14）；備用車次可搭乘普通車（14:06→15:32，9番線發車）或快速ことぶき（15:08→16:17），全車自由席免劃位（¥1,170）",
+        "images": [
+          {
+            "url": "timetables/d2_okayama_to_tsuyama_1305.jpg",
+            "caption": "岡山 13:05 ➔ 津山 14:14 (JR快速ことぶき 9番線)"
+          },
+          {
+            "url": "timetables/d2_okayama_to_tsuyama_1406.jpg",
+            "caption": "【備用車次】岡山 14:06 ➔ 津山 15:32 (JR津山線 9番線)"
+          },
+          {
+            "url": "timetables/d2_chiyagyu_bisai_to_tsuyama_1.jpg",
+            "caption": "岡山駅 ➔ 津山駅 (JR津山線) 綜合時刻表"
+          }
+        ],
+        "title": "岡山駅 ➔ 津山駅 (JR 津山線 快速ことぶき / 普通車 往津山城)"
       },
       {
-            "time": "14:15~14:30",
-            "item": "津山駅 ➔ 津山城 (鶴山公園 市內公車ごんごバス)",
-            "mode": "路線公車",
-            "cost": "¥200\n(⚠️ 需自費)",
-            "details": "津山市內公車單程 200 円 (亦可徒步約10分)",
-            "images": [],
-            "title": "津山駅 ➔ 津山城 (鶴山公園 市內公車ごんごバス)"
+        "time": "14:15~14:30",
+        "item": "津山駅 ➔ 津山城 (鶴山公園 市內公車ごんごバス)",
+        "mode": "路線公車",
+        "cost": "¥200\n(⚠️ 需自費)",
+        "details": "津山市內公車單程 200 円 (亦可徒步約10分)",
+        "images": [],
+        "title": "津山駅 ➔ 津山城 (鶴山公園 市內公車ごんごバス)"
       },
       {
-            "time": "14:30~16:30",
-            "item": "津山城",
-            "mode": "百名城參訪",
-            "cost": "-",
-            "details": "🏯 百名城印章：津山城備中櫓受付 (8:40～17:00)\n⏰ 開放時間：08:40 - 17:00 (休：無休 (12/29-12/31休))\n🚶 接駁提示：JR 姫新線・津山線「津山駅」徒步10分，或搭「ごんごバス」左迴線至「観光センター前」下車",
-            "images": [],
-            "title": "津山城"
+        "time": "14:30~16:30",
+        "item": "津山城",
+        "mode": "百名城參訪",
+        "cost": "-",
+        "details": "🏯 百名城印章：津山城備中櫓受付 (8:40～17:00)\n⏰ 開放時間：08:40 - 17:00 (休：無休 (12/29-12/31休))\n🚶 接駁提示：JR 姫新線・津山線「津山駅」徒步10分，或搭「ごんごバス」左迴線至「観光センター前」下車",
+        "images": [],
+        "title": "津山城"
       },
       {
-            "time": "16:38~19:07",
-            "item": "津山駅 ➔ 智頭駅 ➔ 鳥取駅 (JR 因美線 普通車／或於智頭轉特急スーパーいなば)",
-            "mode": "電車",
-            "cost": "¥1,520\n(⚠️ 需自費)",
-            "jrSeat": "🟢 搭 16:38→19:07 或 15:13→18:12 因美線普通車（¥1,520）：全車自由席・免劃位｜🔴 若改搭 15:13→17:33 於智頭轉乘「特急スーパーいなば」（¥3,010）：該特急為全車指定席・必須先劃位",
-            "jrSeatType": "mixed",
-            "details": "非 Pass 天數・依圖片時刻表：搭乘 16:38→19:07（或 15:13→18:12）JR 因美線普通車於智頭站同月台轉乘普通車抵鳥取站，全車自由席免劃位（¥1,520）；若提早搭 15:13→17:33 並於智頭站轉乘「特急スーパーいなば」（¥3,010），該特急為全車指定席必須先購票劃位",
-            "images": [
-                  {
-                        "url": "timetables/d2_tsuyama_to_tottori_1513.jpg",
-                        "caption": "津山 15:13 ➔ 智頭 ➔ 鳥取 17:33 (特急スーパーはくと9號)"
-                  },
-                  {
-                        "url": "timetables/d2_tsuyama_to_tottori_hotel_1.jpg",
-                        "caption": "津山駅 ➔ 鳥取駅 (JR因美線) 15:13 / 16:38 時刻表"
-                  },
-                  {
-                        "url": "timetables/d2_tsuyama_to_tottori_1638.jpg",
-                        "caption": "【備用車次】津山 16:38 ➔ 智頭 ➔ 鳥取 19:07 (JR因美線+智頭急行普通車)"
-                  }
-            ],
-            "title": "津山駅 ➔ 智頭駅 ➔ 鳥取駅 (JR 因美線 普通車／或於智頭轉特急スーパーいなば)"
+        "time": "16:38~19:07",
+        "item": "津山駅 ➔ 智頭駅 ➔ 鳥取駅 (JR 因美線 16:38發 ➔ 智頭急行普通車 19:07抵)",
+        "mode": "電車",
+        "cost": "¥1,520\n(⚠️ 需自費)",
+        "jrSeat": "🟢 免劃位（16:38 津山➔17:50 智頭 JR因美線普通 ＋ 18:18 智頭➔19:07 鳥取 智頭急行普通車・全車自由入座，¥1,520）",
+        "jrSeatType": "free",
+        "details": "非 Pass 天數・依最新時刻表圖片搭乘：\n• ルート1（推薦・¥1,520）：16:38 津山駅發車【JR 因美線 当駅始発 智頭行】➔ 17:50 抵智頭駅，轉乘 18:18【智頭急行 鳥取行（普通車）】➔ 19:07 抵達鳥取駅（全車自由席免劃位，車程 2小時29分）。\n• 備用班次：ルート2 17:28→19:38（¥4,210，含特急）、ルート3 18:06→20:38（¥1,520，普通車）。",
+        "images": [
+          {
+            "url": "timetables/d2_tsuyama_to_tottori_1638_detail.jpg",
+            "caption": "津山 16:38 ➔ 智頭 (17:50着/18:18發) ➔ 鳥取 19:07 (JR因美線＋智頭急行・¥1,520)"
+          },
+          {
+            "url": "timetables/d2_tsuyama_to_tottori_1630_list.jpg",
+            "caption": "津山 ➔ 鳥取 時刻表班次清單 (16:38 / 17:28 / 18:06)"
+          }
+        ],
+        "title": "津山駅 ➔ 智頭駅 ➔ 鳥取駅 (JR 因美線 16:38發 ➔ 智頭急行普通車 19:07抵)"
       },
       {
-            "time": "18:15~18:35",
-            "item": "APA飯店 鳥取車站前 (住宿 Check-in 卸下大件行李)",
-            "mode": "住宿 Check-in",
-            "cost": "-",
-            "details": "出鳥取站南口徒步 2 分鐘直達飯店辦理入住手續，放置大件行李稍作休息，隨後漫步出發享用和牛鐵板燒晚宴",
-            "images": [],
-            "title": "APA飯店 鳥取車站前 (住宿 Check-in 卸下大件行李)"
+        "time": "19:10~19:30",
+        "item": "APA飯店 鳥取車站前 (住宿 Check-in 卸下大件行李)",
+        "mode": "住宿 Check-in",
+        "cost": "-",
+        "details": "19:07 抵達鳥取站後，出南口徒步 2 分鐘直達飯店辦理 Check-in 卸下行李，稍作整裝後漫步出發享用和牛鐵板燒晚宴",
+        "images": [],
+        "title": "APA飯店 鳥取車站前 (住宿 Check-in 卸下大件行李)"
       },
       {
-            "time": "18:40~18:55",
-            "item": "🍓 散策買名菓：(有)甘味屋 鳥取店 (冬季限定・草莓大福名店)",
-            "mode": "當地名菓 / 外帶",
-            "cost": "自費品嚐",
-            "details": "【🍓 鳥取在地名菓：(有)甘味屋 鳥取店（かんみや）】：\n• 📍 地點：鳥取縣鳥取市末廣溫泉町 128（鳥取本通商店街內，從鳥取站北口步行約 5 分鐘）。\n• ⏰ 營業時間：10:00 ～ 19:00（⚠️ 晚間 19:00 準時打烊，晚餐前務必先前往購買！）。\n• 📞 電話：0857-36-1515 ｜ 定休日：不定休。\n• 🍓 必買冬季招牌「草莓大福（いちご大福）」：12月～5月季節限定！柔嫩細緻的求肥麻糬包覆清雅白豆沙餡，咬開整顆當季大草莓多汁鮮甜爆漿，為鳥取老字號和菓子第一招牌！\n💡 完美順路動線：甘味屋與預約的晚宴餐廳「鉄板焼 蕾 つぼみ（末廣溫泉町 753）」同在末廣溫泉町街道上，兩店步行僅約 2 分鐘（約 180 公尺）！18:45 前買好草莓大福，從容散步至「蕾」剛好銜接 19:00 和牛晚宴，草莓大福帶回飯店當作完美飯後甜點！",
-            "images": [],
-            "title": "🍓 散策買名菓：(有)甘味屋 鳥取店 (冬季限定・草莓大福名店)"
-      },
-      {
-            "time": "19:00~21:00",
-            "item": "🍽️ 鳥取晚餐・鉄板焼 蕾 つぼみ (鳥取東伯和牛/大山土雞)",
-            "mode": "當地美食",
-            "cost": "自費\n(預約制套餐)",
-            "details": "必吃名物：🥩 鳥取東伯和牛頂級鐵板燒料理（選用在地東伯和牛，油花細緻香氣濃郁）、🍗 鳥取名物大山土雞（大山どり鐵板現煎料理） ｜ 🍲 鳥取牛骨拉麵（深夜宵夜首選）。\n💡 賞味叮嚀：位於鳥取市末廣溫泉町（JR 鳥取站北口出站步行約 6 分鐘，かわとビル 2F），採預約制主廚鐵板料理，晚間於飯店卸下行李後漫步前往享用奢華鳥取和牛晚宴！",
-            "images": [],
-            "title": "🍽️ 鳥取晚餐・鉄板焼 蕾 つぼみ (鳥取東伯和牛/大山土雞)"
+        "time": "19:30~21:30",
+        "item": "🍽️ 鳥取晚餐・鉄板焼 蕾 つぼみ (鳥取東伯和牛/大山土雞)",
+        "mode": "當地美食",
+        "cost": "自費\n(⏳Klook代訂中)",
+        "details": "⏳【Klook 代訂已送單】：已交由 Klook (145375) 代訂 2027/01/13 (水) 19:30（席のみ予約・詢問單點鳥取県産黒毛和牛ヒレ），待確認回覆。\n必吃名物：🥩 鳥取東伯和牛頂級鐵板燒料理（選用在地東伯和牛，油花細緻香氣濃郁）、🍗 鳥取名物大山土雞（大山どり鐵板現煎料理） ｜ 🍲 鳥取牛骨拉麵（深夜宵夜首選）。\n💡 賞味叮嚀：位於鳥取市末廣溫泉町（JR 鳥取站北口出站步行約 6 分鐘，かわとビル 2F），採預約制主廚鐵板料理。配合津山 16:38➔19:07 抵鳥取班次，建議預約 19:30 或 20:00 入座享用奢華鳥取和牛晚宴！（甘味屋草莓大福已改至 Day 3 中午順路購買）",
+        "images": [],
+        "title": "🍽️ 鳥取晚餐・鉄板焼 蕾 つぼみ (鳥取東伯和牛/大山土雞)"
       }
-],
+    ],
     "transitAttachments": {
       "chiyagyu_bisai_to_tsuyama": {
         "notes": "13:05/14:06/15:08 一小時一班",
@@ -2253,16 +2502,12 @@
         "notes": "",
         "images": [
           {
-            "url": "timetables/d2_tsuyama_to_tottori_1513.jpg",
-            "caption": "津山 15:13 ➔ 智頭 ➔ 鳥取 17:33 (特急スーパーはくと9號)"
+            "url": "timetables/d2_tsuyama_to_tottori_1638_detail.jpg",
+            "caption": "津山 16:38 ➔ 智頭 (17:50着/18:18發) ➔ 鳥取 19:07 (JR因美線＋智頭急行・¥1,520)"
           },
           {
-            "url": "timetables/d2_tsuyama_to_tottori_hotel_1.jpg",
-            "caption": "津山駅 ➔ 鳥取駅 (JR因美線) 15:13 / 16:38 時刻表"
-          },
-          {
-            "url": "timetables/d2_tsuyama_to_tottori_1638.jpg",
-            "caption": "【備用車次】津山 16:38 ➔ 智頭 ➔ 鳥取 19:07 (JR因美線+智頭急行普通車)"
+            "url": "timetables/d2_tsuyama_to_tottori_1630_list.jpg",
+            "caption": "津山 ➔ 鳥取 時刻表班次清單 (16:38 / 17:28 / 18:06)"
           }
         ],
         "link": ""
@@ -2351,9 +2596,13 @@
         "spotId": "tottori_hotel",
         "title": "APA飯店 退房・寄放行李 ➔ 前往鳥取市國際觀光客案內所 (JR鳥取站北口)",
         "customTitle": "APA飯店 退房・寄放行李 ➔ 前往鳥取市國際觀光客案內所 (JR鳥取站北口)",
-        "details": "• 08:30~08:55 享用飯店早餐、辦理退房手續，大件行李可先寄放飯店櫃檯或鳥取站置物櫃。\n• 08:55 步行至 JR 鳥取站北口東側「鳥取市國際觀光客案內所（遊客中心）」櫃檯。\n• 09:00 登記辦理「外國人觀光計程車 3 小時（路線 2）」專案（特惠價 3,000~4,000 円/車）。\n• 官方詳細簡章 PDF：https://www.city.tottori.lg.jp/uploaded/attachment/46393.pdf\n• 🚕【上車後與司機討論停留時間】：請直接將手機畫面出示給司機看：\n\n【🚕 運転手さんへのご提示用メモ（各スポットの希望滞在時間）】\n運転手さん、本日はどうぞよろしくお願いいたします。\n外国人観光タクシー（3時間・2番コース）をお願いしております。\n\n各スポットでの希望滞在時間は以下の通りです。道路状況に合わせてご調整いただけますと幸いです：\n① 白兎神社：約 30 分\n② 鳥取砂丘：約 40 分\n③ 鳥取城跡：約 45 分",
+        "details": "• 08:30~08:45 享用飯店早餐、辦理退房，大件行李寄放飯店櫃檯或放計程車後車廂。\n• 08:50 先進入 JR 鳥取站北口東側「鳥取市國際觀光客案內所（08:30 開門）」排第一組，09:00 準時受理「外國人觀光計程車 3 小時（路線 2）」專案（特惠價 4,000 円/車，約 09:05 出發）。\n• 官方詳細簡章 PDF：https://www.city.tottori.lg.jp/uploaded/attachment/46394.pdf\n🚕【已定案停留時間（點擊下方指差卡出示司機・可修改下車時間）】：① 白兔神社 約 20 分 ➔ ② 鳥取砂丘 約 35 分 ➔ ③ 鳥取城跡 約 45 分 ➔ 12:00 前直接於「たくみ割烹店（鳥取市栄町652）」門口下車！",
         "notes": "09:00 前至鳥取站北口國際觀光客案內所登記觀光計程車路線 2，上車後向司機出示日文停留時間小卡。",
         "images": [
+          {
+            "url": "timetables/taxi_card_tottori.png",
+            "caption": "🚕【大字互動指差卡・可改下車時間】鳥取 3 小時觀光計程車（白兔20分 / 砂丘35分 / 城跡45分 ➔ 12:00 たくみ割烹店）"
+          },
           {
             "url": "timetables/1793858543374.jpg",
             "caption": "鳥取市外國人觀光計程車 3小時路線圖 (白兔神社・砂丘・城跡)"
@@ -2365,52 +2614,62 @@
         "img": "timetables/1793858543374.jpg"
       },
       {
-        "time": "09:00~09:55",
+        "time": "09:05~09:45",
         "spotId": "hakuto_jinja",
-        "title": "白兔神社・白兔海岸 (3小時觀光計程車・景點停留 30 分鐘)",
+        "title": "白兔神社・白兔海岸 (3小時觀光計程車・景點停留 約 20 分鐘)",
         "customTitle": "白兔神社・白兔海岸 (3小時觀光計程車・景點停留 30 分鐘)",
         "details": "• 09:00 自鳥取站準時乘計程車出發，行經山陰沿海公路，約 09:25 抵達白兔神社。\n• 【⛩️ 景點停留約 30 分鐘 (09:25~09:55)】：\n  - 參拜因幡之白兔結緣名社，沿著白兔石雕參道拾級而上。\n  - 必訪求良緣「白兔結緣石（結び石）」，傳說投至鳥居頂或置於白兔雕像身上能招來良緣與吉運。\n  - 漫步御手洗池（白兔清洗傷口之不乾靈水），並於白兔海岸遠眺淤岐之島與日本海波濤。\n• 09:55 準時上車出發前往鳥取砂丘。\n\n🚌【原定巴士資訊留存備用】：\n• 日之丸巴士【41】白兔海岸線（鳥取駅前 ➔ 白兔神社前，約 39 分，車資 460 円）：\n  去程平日班次：08:15→08:54、10:00→10:39；回程平日班次：09:20→09:52、11:05→11:37。\n  官方時刻表：https://hinomarubus.co.jp/wp/wp-content/uploads/2022/03/41%E5%B9%B3%E6%97%A5.pdf",
         "notes": "白兔神社停留 30 分鐘，參拜求結緣石與御手洗池。原定公車【41】白兔海岸線留存備案。",
         "images": [],
-        "item": "白兔神社・白兔海岸 (3小時觀光計程車・景點停留 30 分鐘)",
+        "item": "白兔神社・白兔海岸 (3小時觀光計程車・景點停留 約 20 分鐘)",
         "mode": "觀光計程車",
         "cost": "特惠自費\n(⚠️ 3,000~4,000円)"
       },
       {
-        "time": "09:55~11:00",
+        "time": "09:45~10:45",
         "spotId": "tottori_sakyu",
-        "title": "冬季鳥取砂丘・馬之背 (3小時觀光計程車・景點停留 40 分鐘)",
+        "title": "冬季鳥取砂丘・馬之背 (3小時觀光計程車・景點停留 約 35 分鐘)",
         "customTitle": "冬季鳥取砂丘・馬之背 (3小時觀光計程車・景點停留 40 分鐘)",
         "details": "• 09:55 自白兔神社搭計程車出發，沿國道 9 號約 10:20 抵達鳥取砂丘（砂丘會館停車場）。\n• 【🏜️ 景點停留約 40 分鐘 (10:20~11:00)】：\n  - 直奔砂丘入口，攀登壯麗的「馬之背（馬の背）」沙丘陵線。\n  - 站上砂丘頂端鳥瞰壯闊日本海與冬日雪白砂紋交織的壯觀景色。\n  - 於砂丘會館品嚐鳥取二十世紀梨霜淇淋或選購名產梨餅。\n• 11:00 準時返回計程車，前往鳥取城跡。\n\n🚌【原定巴士資訊留存備用】：\n• 日之丸巴士【39】鳥取砂丘線（鳥取駅前 0 號月台 ➔ 砂丘會館，車程約 22 分，車資 390 円）：\n  去程西町站：09:47 ➔ 10:00 抵砂丘會館；回程砂丘會館：11:20 ➔ 11:42 抵鳥取駅。\n  官方時刻表：https://hinomarubus.co.jp/timetable_route/4185/",
         "notes": "鳥取砂丘停留 40 分鐘，登頂馬之背俯瞰冬日日本海。原公車【39】鳥取砂丘線留存備用。",
         "images": [],
-        "item": "冬季鳥取砂丘・馬之背 (3小時觀光計程車・景點停留 40 分鐘)",
+        "item": "冬季鳥取砂丘・馬之背 (3小時觀光計程車・景點停留 約 35 分鐘)",
         "mode": "觀光計程車",
         "cost": "特惠自費\n(⚠️ 3,000~4,000円)"
       },
       {
-        "time": "11:00~12:00",
+        "time": "10:45~11:55",
         "spotId": "tottori",
-        "title": "鳥取城跡・久松公園 (3小時觀光計程車・景點停留 45 分鐘)",
+        "title": "鳥取城跡・久松公園 (3小時觀光計程車・景點停留 約 45 分鐘 ➔ 直達たくみ割烹店)",
         "customTitle": "鳥取城跡・久松公園 (3小時觀光計程車・景點停留 45 分鐘)",
-        "details": "• 11:00 自鳥取砂丘出發，計程車車程約 15 分鐘，約 11:15 抵達鳥取城跡・仁風閣前。\n• 【🏯 景點停留約 45 分鐘 (11:15~12:00)】：\n  - 蓋百名城章：前往「鳥取縣立博物館」服務台（09:00~17:00 開放）或仁風閣詢問處蓋「日本100名城」紀念章。\n  - 巡禮日本唯一的圓形石垣「天球丸（巻石垣）」與太鼓御門石垣。\n  - 漫步久松公園護城河畔，感受豐臣秀吉名留戰國歷史的鳥取城斷糧戰遺跡。\n• 12:00 觀光計程車行程圓滿結束！請司機直接送至「たくみ割烹店」門口（或鳥取站前）下車。\n\n🚌【原定巴士資訊留存備用】：\n• 原定公車：日之丸巴士【44-47 湖山池線】鳥取駅 07:35 ➔ 西町 07:42 (170 円)；或 100 円公車くる梨「綠線」鳥取駅發車約 9 分直達「仁風閣・県立博物館」。\n  官方時刻表：https://hinomarubus.co.jp/timetable_route/2661/",
+        "details": "⏳【Klook 代訂已送單】：已交由 Klook (145375) 代訂 2027/01/14 (木) 12:00（觀光計程車直達門口下車），待確認回覆。\n• 11:00 自鳥取砂丘出發，計程車車程約 15 分鐘，約 11:15 抵達鳥取城跡・仁風閣前。\n• 【🏯 景點停留約 45 分鐘 (11:15~12:00)】：\n  - 蓋百名城章：前往「鳥取縣立博物館」服務台（09:00~17:00 開放）或仁風閣詢問處蓋「日本100名城」紀念章。\n  - 巡禮日本唯一的圓形石垣「天球丸（巻石垣）」與太鼓御門石垣。\n  - 漫步久松公園護城河畔，感受豐臣秀吉名留戰國歷史的鳥取城斷糧戰遺跡。\n• 12:00 觀光計程車行程圓滿結束！請司機直接送至「たくみ割烹店」門口（或鳥取站前）下車。\n\n🚌【原定巴士資訊留存備用】：\n• 原定公車：日之丸巴士【44-47 湖山池線】鳥取駅 07:35 ➔ 西町 07:42 (170 円)；或 100 円公車くる梨「綠線」鳥取駅發車約 9 分直達「仁風閣・県立博物館」。\n  官方時刻表：https://hinomarubus.co.jp/timetable_route/2661/",
         "notes": "鳥取城跡停留 45 分鐘，縣立博物館蓋百名城章與巡禮天球丸石垣。原西町/綠線公車留存備用。",
         "images": [],
-        "item": "鳥取城跡・久松公園 (3小時觀光計程車・景點停留 45 分鐘)",
+        "item": "鳥取城跡・久松公園 (3小時觀光計程車・景點停留 約 45 分鐘 ➔ 直達たくみ割烹店)",
         "mode": "觀光計程車",
-        "cost": "特惠自費\n(⚠️ 3,000~4,000円)"
+        "cost": "自費\n(⏳Klook代訂中)"
       },
       {
-        "time": "12:05~13:20",
+        "time": "12:00~13:05",
         "spotId": "tottori_takumi",
         "title": "午餐：たくみ割烹店 (日本牛肉涮涮鍋元祖・極品鳥取東伯和牛牛肉鍋)",
         "customTitle": "午餐：たくみ割烹店 (日本牛肉涮涮鍋元祖・極品鳥取東伯和牛牛肉鍋)",
-        "details": "• 計程車抵達榮町「たくみ割烹店」（出鳥取站步行僅 4 分鐘）。\n• 必吃名物：🍲 鳥取和牛元祖牛肉涮涮鍋（鳥取民藝名店「たくみ割烹店」・日本牛肉涮涮鍋發祥店，極品和牛油花均勻、入口即化）。\n• 用餐完畢後步行約 3 分鐘回鳥取站，提取寄放行李，輕鬆前往月台搭乘 13:33 電車前往城崎溫泉！",
+        "details": "• 計程車抵達榮町「たくみ割烹店」（出鳥取站步行僅 4 分鐘）。\n• 必吃名物：🍲 鳥取和牛元祖牛肉涮涮鍋（鳥取民藝名店「たくみ割烹店」・日本牛肉涮涮鍋發祥店，極品和牛油花均勻、入口即化）。\n• 用餐完畢後順路步行 3 分鐘前往「甘味屋」買冬季限定草莓大福，再回鳥取站提取寄放行李，輕鬆前往月台搭乘 13:33 電車前往城崎溫泉！",
         "notes": "午餐享用和牛元祖涮涮鍋，餐後步行回鳥取站取行李搭 13:33 電車。",
         "images": [],
         "item": "午餐：たくみ割烹店 (日本牛肉涮涮鍋元祖・極品鳥取東伯和牛牛肉鍋)",
         "mode": "在地美食",
         "cost": "自費品嚐"
+      },
+      {
+        "time": "13:05~13:20",
+        "item": "🍓 散策買名菓：(有)甘味屋 鳥取店 (冬季限定・草莓大福名店)",
+        "mode": "當地名菓 / 外帶",
+        "cost": "自費品嚐",
+        "mapQuery": "甘味屋 鳥取店 鳥取県鳥取市末広温泉町128",
+        "details": "【🍓 鳥取在地名菓：(有)甘味屋 鳥取店（かんみや）】：\n• 📍 地點：鳥取縣鳥取市末廣溫泉町 128（鳥取本通商店街內，從たくみ割烹店步行僅 3~4 分鐘、離鳥取站北口步行約 5 分鐘）。\n• ⏰ 營業時間：10:00 ～ 19:00（中午貨量最齊全，免去傍晚完售風險！）。\n• 📞 電話：0857-36-1515 ｜ 定休日：不定休。\n• 🍓 必買冬季招牌「草莓大福（いちご大福）」：12月～5月季節限定！柔嫩細緻的求肥麻糬包覆清雅白豆沙餡，咬開整顆當季大草莓多汁鮮甜爆漿，為鳥取老字號和菓子第一招牌！\n💡 完美順路動線：在たくみ割烹店享用完和牛涮涮鍋後，順路步行 3 分鐘買好新鮮草莓大福，再走 5 分鐘回鳥取站領取寄放行李，剛好帶上 13:33 前往城崎溫泉的列車當作午茶甜點！",
+        "images": [],
+        "title": "🍓 散策買名菓：(有)甘味屋 鳥取店 (冬季限定・草莓大福名店)"
       },
       {
         "time": "13:33~15:28",
@@ -2588,19 +2847,19 @@
         "time": "09:00~09:12",
         "item": "天橋立棧橋 ➔ 一之宮碼頭 (天橋立觀光船・海上橫渡松林沙洲)",
         "mode": "觀光遊覽船",
-        "cost": "Pass包含\n(🎫 丹後天橋立伊根フリー)",
-        "details": "天橋立車站步行約 5 分鐘至天橋立棧橋，搭乘 09:00 開航班次 ➔ 09:12 抵達對岸一之宮棧橋 (憑「丹後天橋立伊根フリー」3,500 円周遊券免費搭乘，單程原價 700 円)，自海上近距離欣賞日本三景綠松沙洲絕景",
+        "cost": "KKday電子票\n(🎫 丹後天橋立伊根フリー)",
+        "details": "天橋立車站步行約 5 分鐘至天橋立棧橋，搭乘 09:00 開航班次 ➔ 09:12 抵達對岸一之宮棧橋 (憑「丹後天橋立伊根フリー」3,500 円周遊券免費搭乘，單程原價 700 円)，自海上近距離欣賞日本三景綠松沙洲絕景\n🎫【KKday 電子票已購入】：抵達天橋立棧橋準備登船前，再開啟 KKday 手機電子票按下「開始使用／啟用」（需保持連網、不可用截圖），全日搭船、傘松纜車與丹海巴士出示手機動態票券即可！",
         "images": [],
         "title": "天橋立棧橋 ➔ 一之宮碼頭 (天橋立觀光船・海上橫渡松林沙洲)"
       },
       {
         "time": "09:15~10:10",
-        "item": "天橋立傘松公園 (登山纜車・單人吊椅 / 昇龍觀 股のぞき)",
-        "mode": "登山纜車/吊椅",
-        "cost": "Pass包含\n(🎫 丹後天橋立伊根フリー)",
-        "details": "一宮碼頭步行約 5 分鐘抵達府中纜車站，搭乘 09:15 或 09:30 班次上山 (纜車每小時 00、15、30、45 分發車，單程 4 分；或選單人吊椅隨到隨搭)。登頂傘松公園展望台，體驗由胯下倒看青龍昇天「昇龍觀」一線天絕景！\n💡 銜接叮嚀：為保留充裕時間參拜元伊勢籠神社並走進去奧宮「真名井神社」，請於 10:00～10:05 搭乘纜車/吊椅下山！",
+        "item": "天橋立傘松公園 (登山纜車 ケーブルカー / 昇龍觀 股のぞき｜⚠️冬季平日無吊椅)",
+        "mode": "登山纜車",
+        "cost": "KKday電子票\n(🎫 丹後天橋立伊根フリー)",
+        "details": "一宮碼頭步行約 5 分鐘抵達府中纜車站。\n⚠️【冬季平日特別注意】：單人吊椅冬季僅「假日」營運！本日（1/15 週五平日）僅營運「登山纜車（ケーブルカー）」，每小時 00、15、30、45 分定時發車（單程 4 分鐘），請搭乘 09:15 或 09:30 上山。\n登頂傘松公園展望台，體驗由胯下倒看青龍昇天「昇龍觀」一線天絕景！\n💡 銜接叮嚀：因平日無隨到隨搭的吊椅，為保留充裕時間參拜元伊勢籠神社並走進去奧宮「真名井神社」，請準時搭乘「10:00」下山纜車！",
         "images": [],
-        "title": "天橋立傘松公園 (登山纜車・單人吊椅 / 昇龍觀 股のぞき)"
+        "title": "天橋立傘松公園 (登山纜車 ケーブルカー / 昇龍觀 股のぞき｜⚠️冬季平日無吊椅)"
       },
       {
         "time": "10:10~10:30",
@@ -2636,7 +2895,7 @@
         "time": "11:24~11:50",
         "item": "神社前 (籠神社前) ➔ 伊根灣巡游觀光船日出站 (丹海路線巴士 伊根線/蒲入線)",
         "mode": "路線公車",
-        "cost": "Pass包含\n(🎫 丹後天橋立伊根フリー)",
+        "cost": "KKday電子票\n(🎫 丹後天橋立伊根フリー)",
         "details": "11:24 於元伊勢籠神社前站牌搭乘丹海巴士 ➔ 11:50 抵達「伊根湾めぐり・日出」站 (丹後天橋立伊根周遊券全額涵蓋，免另付費)\n🚌 丹後海陸交通 (丹海巴士) 時刻表網站：https://www.tankai.jp/tw/bus/tankai-bus/",
         "images": [],
         "title": "神社前 (籠神社前) ➔ 伊根灣巡游觀光船日出站 (丹海路線巴士 伊根線/蒲入線)",
@@ -2646,7 +2905,7 @@
         "time": "12:00~12:25",
         "item": "伊根灣舟屋遊覽船 (海上巡航・餵海鷗・飽覽230棟水上舟屋群)",
         "mode": "觀光遊覽船",
-        "cost": "Pass包含\n(🎫 丹後天橋立伊根フリー)",
+        "cost": "KKday電子票\n(🎫 丹後天橋立伊根フリー)",
         "details": "下公車後直接前往日出棧橋搭乘 12:00 開航之伊根灣遊覽船 (每整點與半點發船，航程約 25 分鐘，憑丹後天橋立伊根周遊券免費乘船)。從海面遠眺 230 棟緊臨海水的傳統舟屋聚落，並可在甲板上餵食海鷗與老鷹",
         "images": [],
         "title": "伊根灣舟屋遊覽船 (海上巡航・餵海鷗・飽覽230棟水上舟屋群)"
@@ -2664,7 +2923,7 @@
         "time": "13:09~14:02",
         "item": "伊根灣日出站 ➔ 天橋立駅 (丹海路線巴士 返站)",
         "mode": "路線公車",
-        "cost": "Pass包含\n(🎫 丹後天橋立伊根フリー)",
+        "cost": "KKday電子票\n(🎫 丹後天橋立伊根フリー)",
         "details": "13:09 於伊根灣日出站搭乘丹海巴士回程 ➔ 14:02 準時抵達天橋立車站 (憑周遊券免費搭乘)\n🚌 丹後海陸交通 (丹海巴士) 時刻表網站：https://www.tankai.jp/tw/bus/tankai-bus/",
         "images": [],
         "title": "伊根灣日出站 ➔ 天橋立駅 (丹海路線巴士 返站)",
@@ -2675,7 +2934,7 @@
         "item": "はしだて茶屋 (Hashidate Chaya) 享用名物花蛤丼 ＆ 迴旋橋散策",
         "mode": "名物美食＆散策",
         "cost": "自費\n(花蛤丼約¥1,100)",
-        "details": "出天橋立車站步行 9 分鐘穿越迴旋橋，前往松林沙洲旁的百年名店「はしだて茶屋」，享用天橋立最具代表性的名物「あさり丼 (花蛤丼/蛤蜊丼，滿滿花蛤與鮮甜柴魚高湯)」，亦可品嚐烤花蛤或黑豆冰淇淋。餐後漫步 9 分鐘返回天橋立車站候車",
+        "details": "出天橋立車站步行 9 分鐘穿越迴旋橋，前往松林沙洲旁的百年名店「はしだて茶屋」，享用天橋立最具代表性的名物「あさり丼 (花蛤丼/蛤蜊丼，滿滿花蛤與鮮甜柴魚高湯)」，亦可品嚐烤花蛤或黑豆冰淇淋。餐後漫步 9 分鐘返回天橋立車站候車\nℹ️【入座＆冬季營業提醒】：本店採「現場候位（不可預約）」，冬季營業 10:00～16:00（L.O. 15:30，週四公休，1/15 週五正常營業）；14:10 已過午餐尖峰通常免久候。若遇大雪提早打烊，改至智恩寺參道茶屋用餐。",
         "images": [],
         "title": "はしだて茶屋 (Hashidate Chaya) 享用名物花蛤丼 ＆ 迴旋橋散策"
       },
@@ -3556,127 +3815,138 @@
     "isPass": true,
     "steps": [
       {
-            "time": "07:05~09:57",
-            "item": "東萩駅 ➔ 長門市駅 ➔ 長門古市駅 (JR 山陰本線普通車)",
-            "mode": "JR在來線",
-            "cost": "¥770\n(🎫 Pass免費)",
-            "jrSeat": "🟢 免劃位（自由入座）：兩段皆為 JR 山陰本線普通列車（07:55 東萩➔08:33 長門市、09:45 長門市➔09:57 長門古市），全車自由席免劃位，直接持 Pass 進站搭乘",
-            "jrSeatType": "free",
-            "details": "晨間由住宿處前往東萩站（可搭市區公車 07:05 ➔ 07:12，或步行約 20 分鐘抵達東萩站）。07:55 自東萩站搭乘 JR 山陰本線普通車（長門市行），08:33 抵達長門市站；09:45 於長門市站轉乘山陰本線普通車（小串行），09:57 抵達長門古市站，持 JR Pass 全額免費搭乘。",
-            "images": [
-                  {
-                        "url": "timetables/d8_higashihagi_to_nagatofuruichi_2.jpg",
-                        "caption": "東萩 07:55 ➔ 長門市 08:33/09:45 ➔ 長門古市 09:57 JR時刻明細"
-                  },
-                  {
-                        "url": "timetables/d8_higashihagi_to_nagatofuruichi_1.jpg",
-                        "caption": "東萩 ➔ 長門古市 班次總覽"
-                  }
-            ],
-            "title": "東萩駅 ➔ 長門市駅 ➔ 長門古市駅 (JR 山陰本線普通車)",
-            "link": ""
+        "time": "07:05~09:57",
+        "item": "東萩駅 ➔ 長門市駅 ➔ 長門古市駅 (JR 山陰本線普通車)",
+        "mode": "JR在來線",
+        "cost": "¥770\n(🎫 Pass免費)",
+        "jrSeat": "🟢 免劃位（自由入座）：兩段皆為 JR 山陰本線普通列車（07:55 東萩➔08:33 長門市、09:45 長門市➔09:57 長門古市），全車自由席免劃位，直接持 Pass 進站搭乘",
+        "jrSeatType": "free",
+        "details": "晨間由住宿處前往東萩站（可搭市區公車 07:05 ➔ 07:12，或步行約 20 分鐘抵達東萩站）。07:55 自東萩站搭乘 JR 山陰本線普通車（長門市行），08:33 抵達長門市站；09:45 於長門市站轉乘山陰本線普通車（小串行），09:57 抵達長門古市站，持 JR Pass 全額免費搭乘。",
+        "images": [
+          {
+            "url": "timetables/d8_higashihagi_to_nagatofuruichi_2.jpg",
+            "caption": "東萩 07:55 ➔ 長門市 08:33/09:45 ➔ 長門古市 09:57 JR時刻明細"
+          },
+          {
+            "url": "timetables/d8_higashihagi_to_nagatofuruichi_1.jpg",
+            "caption": "東萩 ➔ 長門古市 班次總覽"
+          }
+        ],
+        "title": "東萩駅 ➔ 長門市駅 ➔ 長門古市駅 (JR 山陰本線普通車)",
+        "link": ""
       },
       {
-            "time": "10:00~10:20",
-            "item": "長門古市駅 ➔ 元乃隅神社 (計程車去程)",
-            "mode": "計程車",
-            "cost": "約¥2,800/車\n(⚠️ 需自費)",
-            "details": "於長門古市站前搭乘計程車約 15~20 分鐘直達元乃隅神社（單程約 2,500~2,800 円）",
-            "images": [
-                  {
-                        "url": "timetables/taxi_return_motonosumi.png",
-                        "caption": "🚕【指差確認圖卡・字體放大】元乃隅神社預約回程(11:35)＆上車地點確認(銜接12:09列車)"
-                  }
-            ],
-            "title": "長門古市駅 ➔ 元乃隅神社 (計程車去程)",
-            "link": "https://nanavi.jp/sightseeing/motonosumijinja/"
+        "time": "10:00~10:20",
+        "item": "長門古市駅 ➔ 元乃隅神社 (計程車去程)",
+        "mode": "計程車",
+        "cost": "約¥2,800/車\n(⚠️ 需自費)",
+        "details": "於長門古市站前搭乘計程車約 15~20 分鐘直達元乃隅神社（單程約 2,500~2,800 円）",
+        "images": [
+          {
+            "url": "timetables/taxi_return_motonosumi.png",
+            "caption": "🚕【指差確認圖卡・字體放大】元乃隅神社預約回程(11:35)＆上車地點確認(銜接12:09列車)"
+          }
+        ],
+        "title": "長門古市駅 ➔ 元乃隅神社 (計程車去程)",
+        "link": "https://nanavi.jp/sightseeing/motonosumijinja/"
       },
       {
-            "time": "10:20~11:35",
-            "item": "元乃隅神社 (Motonosumi Jinja 斷崖千本鳥居)",
-            "mode": "絕景神社參拜",
-            "cost": "-",
-            "details": "⏰ 開放時間：05:30 - 17:30 (休：夜間禁止進入)\n🚶 接駁提示：美國 CNN 評選日本最美 31 處景觀之一！123 座朱紅色鳥居如巨龍般蜿蜒伸入蔚藍日本海斷崖「龍宮之潮吹」，還可挑戰向高達 6 公尺大鳥居上方功德箱投幣許願！",
-            "images": [],
-            "title": "元乃隅神社 (Motonosumi Jinja 斷崖千本鳥居)"
+        "time": "10:20~11:35",
+        "item": "元乃隅神社 (Motonosumi Jinja 斷崖千本鳥居)",
+        "mode": "絕景神社參拜",
+        "cost": "-",
+        "details": "⏰ 開放時間：05:30 - 17:30 (休：夜間禁止進入)\n🚶 接駁提示：美國 CNN 評選日本最美 31 處景觀之一！123 座朱紅色鳥居如巨龍般蜿蜒伸入蔚藍日本海斷崖「龍宮之潮吹」，還可挑戰向高達 6 公尺大鳥居上方功德箱投幣許願！",
+        "images": [],
+        "title": "元乃隅神社 (Motonosumi Jinja 斷崖千本鳥居)"
       },
       {
-            "time": "11:35~11:55",
-            "item": "元乃隅神社 ➔ 長門古市駅 (計程車回程・銜接 12:09 JR)",
-            "mode": "計程車",
-            "cost": "約¥2,800/車\n(⚠️ 需自費)",
-            "details": "自元乃隅神社搭計程車返回長門古市站，銜接 12:09 發車往小串/新山口/防府方向列車",
-            "images": [
-                  {
-                        "url": "timetables/taxi_return_motonosumi.png",
-                        "caption": "🚕【指差確認圖卡・字體放大】元乃隅神社預約回程(11:35)＆上車地點確認(銜接12:09列車)"
-                  }
-            ],
-            "title": "元乃隅神社 ➔ 長門古市駅 (計程車回程・銜接 12:09 JR)",
-            "link": "https://nanavi.jp/sightseeing/motonosumijinja/"
+        "time": "11:35~11:55",
+        "item": "元乃隅神社 ➔ 長門古市駅 (計程車回程・銜接 12:09 JR)",
+        "mode": "計程車",
+        "cost": "約¥2,800/車\n(⚠️ 需自費)",
+        "details": "自元乃隅神社搭計程車返回長門古市站，銜接 12:09 發車往小串/新山口/防府方向列車",
+        "images": [
+          {
+            "url": "timetables/taxi_return_motonosumi.png",
+            "caption": "🚕【指差確認圖卡・字體放大】元乃隅神社預約回程(11:35)＆上車地點確認(銜接12:09列車)"
+          }
+        ],
+        "title": "元乃隅神社 ➔ 長門古市駅 (計程車回程・銜接 12:09 JR)",
+        "link": "https://nanavi.jp/sightseeing/motonosumijinja/"
       },
       {
-            "time": "12:09~15:11",
-            "item": "長門古市駅 ➔ 小串 ➔ 幡生 ➔ 新下關 ➔ 新山口 (14:39/14:55) ➔ 防府駅 (山陰本線 + 新幹線こだま956號 + 山陽本線)",
-            "mode": "在來線+新幹線",
-            "cost": "¥3,630\n(🎫 Pass免費)",
-            "jrSeat": "🟢 免劃位可搭（或持 Pass 免費劃指定席）：\n• 12:09 長門古市➔13:16 小串、13:19 小串➔13:57 幡生、14:05 幡生➔14:08 新下關：三段皆為 JR 普通列車，全車自由席免劃位。\n• 14:17 新下關（3番線發）➔14:39 新山口（11番線著）「山陽新幹線 こだま 956 號（新大阪行）」：圖片標示設有自由席（990 円），持 JR Pass 可直接進自由席車廂免劃位搭乘，亦可免費劃指定席。\n• 14:55 新山口（4番線發）➔15:11 防府（JR山陽本線普通・岩國行）：🟢 普通車免劃位。",
-            "jrSeatType": "free",
-            "details": "依上傳時刻表搭乘：\n① 12:09 長門古市 ➔ 13:16 小串（JR山陰本線普通・小串行，同站 3 分鐘轉乘）\n② 13:19 小串 ➔ 13:57 幡生（JR山陰本線普通・当駅始発 下關行，8 分鐘轉乘）\n③ 14:05 幡生 ➔ 14:08 新下關（JR山陽本線普通・小月行，4番線著，9 分鐘轉乘新幹線）\n④ 14:17 新下關（3番線發）➔ 14:39 新山口（11番線著）（JR山陽新幹線 こだま 956 號・新大阪行；可利用 16 分鐘空檔於新山口站寄放行李）\n⑤ 14:55 新山口（4番線發）➔ 15:11 防府（JR山陽本線普通・岩國行），15:11 抵達防府站，步行 15~20 分鐘至防府天滿宮！\n🧳【領取由岡山寄達行李】：辦理 Check-in 時請向櫃檯出示寄件宅配單收據與護照，領取 Day 2 由岡山 VIA INN 寄達之大件行李。",
-            "images": [
-                  {
-                        "url": "timetables/d8_nagatofuruichi_to_hofu_1209.jpg",
-                        "caption": "長門古市 12:09 ➔ 新下關 ➔ 新山口 14:39/14:55 ➔ 防府 15:11 完整轉乘明細"
-                  }
-            ],
-            "title": "長門古市駅 ➔ 小串 ➔ 幡生 ➔ 新下關 ➔ 新山口 (14:39/14:55) ➔ 防府駅 (山陰本線 + 新幹線こだま956號 + 山陽本線)",
-            "link": ""
+        "time": "12:09~15:11",
+        "item": "長門古市駅 ➔ 小串 ➔ 幡生 ➔ 新下關 ➔ 新山口 (14:39/14:55) ➔ 防府駅 (山陰本線 + 新幹線こだま956號 + 山陽本線)",
+        "mode": "在來線+新幹線",
+        "cost": "¥3,630\n(🎫 Pass免費)",
+        "jrSeat": "🟢 免劃位可搭（或持 Pass 免費劃指定席）：\n• 12:09 長門古市➔13:16 小串、13:19 小串➔13:57 幡生、14:05 幡生➔14:08 新下關：三段皆為 JR 普通列車，全車自由席免劃位。\n• 14:17 新下關（3番線發）➔14:39 新山口（11番線著）「山陽新幹線 こだま 956 號（新大阪行）」：圖片標示設有自由席（990 円），持 JR Pass 可直接進自由席車廂免劃位搭乘，亦可免費劃指定席。\n• 14:55 新山口（4番線發）➔15:11 防府（JR山陽本線普通・岩國行）：🟢 普通車免劃位。",
+        "jrSeatType": "free",
+        "details": "依上傳時刻表搭乘：\n① 12:09 長門古市 ➔ 13:16 小串（JR山陰本線普通・小串行，同站 3 分鐘轉乘）\n② 13:19 小串 ➔ 13:57 幡生（JR山陰本線普通・当駅始発 下關行，8 分鐘轉乘）\n③ 14:05 幡生 ➔ 14:08 新下關（JR山陽本線普通・小月行，4番線著，9 分鐘轉乘新幹線）\n④ 14:17 新下關（3番線發）➔ 14:39 新山口（11番線著）（JR山陽新幹線 こだま 956 號・新大阪行；可利用 16 分鐘空檔於新山口站寄放行李）\n⑤ 14:55 新山口（4番線發）➔ 15:11 防府（JR山陽本線普通・岩國行），15:11 抵達防府站，步行 15~20 分鐘至防府天滿宮！\n🧳【領取由岡山寄達行李】：辦理 Check-in 時請向櫃檯出示寄件宅配單收據與護照，領取 Day 2 由岡山 VIA INN 寄達之大件行李。",
+        "images": [
+          {
+            "url": "timetables/d8_nagatofuruichi_to_hofu_1209.jpg",
+            "caption": "長門古市 12:09 ➔ 新下關 ➔ 新山口 14:39/14:55 ➔ 防府 15:11 完整轉乘明細"
+          }
+        ],
+        "title": "長門古市駅 ➔ 小串 ➔ 幡生 ➔ 新下關 ➔ 新山口 (14:39/14:55) ➔ 防府駅 (山陰本線 + 新幹線こだま956號 + 山陽本線)",
+        "link": ""
       },
       {
-            "time": "15:25~16:50",
-            "item": "防府天滿宮",
-            "mode": "三大天神參拜",
-            "cost": "-",
-            "details": "⏰ 開放時間：06:00 - 20:00 (御祈禱與授與所 08:30 - 17:00) (休：全年無休)\n🚶 接駁提示：15:11 防府站下車可步行 15~20 分鐘到防府天滿宮；回程 16:55 搭防長巴士（16:55-17:00）回防府車站\n🍡 必吃：表參道名物「梅枝餅」（現烤梅花年糕餅，外脆內軟）。\n⚠️ 授與所 17:00 關閉、1 月日落約 17:20，御朱印請先辦。",
-            "images": [],
-            "title": "防府天滿宮"
+        "time": "15:25~16:50",
+        "item": "防府天滿宮",
+        "mode": "三大天神參拜",
+        "cost": "-",
+        "details": "⏰ 開放時間：06:00 - 20:00 (御祈禱與授與所 08:30 - 17:00) (休：全年無休)\n🚶 接駁提示：15:11 防府站下車可步行 15~20 分鐘到防府天滿宮；回程 16:55 搭防長巴士（16:55-17:00）回防府車站\n🍡 必吃：表參道名物「梅枝餅」（現烤梅花年糕餅，外脆內軟）。\n⚠️ 授與所 17:00 關閉、1 月日落約 17:20，御朱印請先辦。",
+        "images": [],
+        "title": "防府天滿宮"
       },
       {
-            "time": "16:55~17:35",
-            "item": "防府天滿宮 ➔ 防府駅 (防長巴士 16:55-17:00) ➔ 新山口駅 (JR山陽本線 17:19-17:35)",
-            "mode": "防長巴士+JR",
-            "cost": "巴士自費+JR免費\n(🎫 JR Pass免費)",
-            "jrSeat": "🟢 免劃位（自由入座）：依上傳圖片（17:19➔17:35、17:56➔18:12、18:26➔18:44）皆為 JR 山陽本線普通列車（330 円，車程 16~18 分鐘），全車自由席無指定席，直接持 Pass 進站上車",
-            "jrSeatType": "free",
-            "details": "🚌 防長巴士：16:55「防府天満宮」站上車 ➔ 17:00 抵達 JR 防府站。\n🚃 JR 山陽本線：於防府站搭乘 17:19 發車之普通車 ➔ 17:35 抵達新山口站（持 Pass 免費；備案班次：17:56➔18:12、18:26➔18:44）。",
-            "link": "",
-            "images": [
-                  {
-                        "url": "timetables/d8_hofu_to_shinyamaguchi_1719.jpg",
-                        "caption": "防府駅 ➔ 新山口駅 (JR山陽本線 330円) 17:19 / 17:56 / 18:26 時刻表 (免劃位)"
-                  }
-            ],
-            "title": "防府天滿宮 ➔ 防府駅 (防長巴士 16:55-17:00) ➔ 新山口駅 (JR山陽本線 17:19-17:35)"
+        "time": "16:55~17:35",
+        "item": "防府天滿宮 ➔ 防府駅 (防長巴士 16:55-17:00) ➔ 新山口駅 (JR山陽本線 17:19-17:35)",
+        "mode": "防長巴士+JR",
+        "cost": "巴士自費+JR免費\n(🎫 JR Pass免費)",
+        "jrSeat": "🟢 免劃位（自由入座）：依上傳圖片（17:19➔17:35、17:56➔18:12、18:26➔18:44）皆為 JR 山陽本線普通列車（330 円，車程 16~18 分鐘），全車自由席無指定席，直接持 Pass 進站上車",
+        "jrSeatType": "free",
+        "details": "🚌 防長巴士：16:55「防府天満宮」站上車 ➔ 17:00 抵達 JR 防府站。\n🚃 JR 山陽本線：於防府站搭乘 17:19 發車之普通車 ➔ 17:35 抵達新山口站（持 Pass 免費；備案班次：17:56➔18:12、18:26➔18:44）。",
+        "link": "",
+        "images": [
+          {
+            "url": "timetables/d8_hofu_to_shinyamaguchi_1719.jpg",
+            "caption": "防府駅 ➔ 新山口駅 (JR山陽本線 330円) 17:19 / 17:56 / 18:26 時刻表 (免劃位)"
+          }
+        ],
+        "title": "防府天滿宮 ➔ 防府駅 (防長巴士 16:55-17:00) ➔ 新山口駅 (JR山陽本線 17:19-17:35)"
       },
       {
-            "time": "17:45~19:15",
-            "item": "Comfort Hotel Shin Yamaguchi 入住 ＆ 🍽️ 新山口人氣晚餐：口福至福（こうふくしふく）",
-            "mode": "住宿 Check-in / 晚餐",
-            "cost": "自費品嚐",
-            "details": "【🏨 Comfort Hotel Shin Yamaguchi 入住】：\n17:35 抵達新山口站，出北口（在來線口）步行 1 分鐘即可抵達 Comfort Hotel 辦理入住手續並放置隨身行李。\n\n【🍽️ 新山口海味料理居酒屋：口福至福 (こうふくしふく)】：\n• 📍 地點：山口市小郡高砂町4-36 オアシスビル 1F（JR 新山口站南口/新幹線口步行約 4~5 分鐘）。\n• 📞 電話：083-976-8888 ｜ 營業時間：17:30～24:00 (L.O. 23:00)（週二正常營業，週日公休）。\n• 🌐 Tabelog 評分：3.5+ 高分名店（[Tabelog 連結](https://tabelog.com/tw/yamaguchi/A3501/A350101/35010107/)）。\n• 🐟 必吃美食：山口日本海直送鮮魚刺身盛合、長州赤雞、見蘭牛炭火燒與下關河豚唐揚，店內更備齊山口全縣代表地酒（獺祭、東洋美人、雁木、貴 等）。\n💡 建議：新山口站周邊極受商務與觀光客歡迎的高人氣名店，建議提前預約 18:00 入座！",
-            "images": [],
-            "title": "Comfort Hotel Shin Yamaguchi 入住 ＆ 🍽️ 新山口人氣晚餐：口福至福（こうふくしふく）"
+        "time": "17:45~18:10",
+        "item": "Comfort Hotel Shin Yamaguchi 入住 ＆ 領取岡山寄達大件行李",
+        "mode": "住宿 Check-in",
+        "cost": "-",
+        "details": "17:35 抵達新山口站，出北口（在來線口）步行 1 分鐘即達 Comfort Hotel Shin Yamaguchi 辦理 Check-in。\n🧳【領取由岡山寄達行李】：辦理入住時請向櫃檯出示黑貓宅配收據與護照，領取 Day 2 由岡山 VIA INN 寄達之大件行李；放好行李稍作整裝，先出發前往 Workman Plus 採購！",
+        "images": [],
+        "title": "Comfort Hotel Shin Yamaguchi 入住 ＆ 領取岡山寄達大件行李"
       },
       {
-            "time": "19:20~20:00",
-            "item": "🛒 採購散策：Workman Plus 山口小郡店 (ワークマンプラス)",
-            "mode": "散策 / 購物",
-            "cost": "-",
-            "details": "【🛒 Workman Plus 山口小郡店 (ワークマンプラス)】：\n• 📍 地點：山口市小郡前田町1-13（從「口福至福」步行僅約 3 分鐘，約 200 公尺！）。\n• ⏰ 營業時間：07:00 ～ 20:00（⚠️ 特別提醒：晚間 20:00 準時打烊！）。\n• 📞 電話：083-972-5577。\n• 🛍️ 採購重點：高機能防風防雨保暖外套、極暖發熱內著、雪地防滑輕量健走鞋、戶外休閒機能服飾。\n💡 彈性提示：若在「口福至福」想更悠閒享用居酒屋晚酌、不受 20:00 打烊時間限制，亦可選擇在 17:45~18:30 先步行前往 Workman Plus 採購後，再於 18:30 前往口福至福用餐！採購結束後沿新山口站南北自由連絡通道漫步回北口 Comfort Hotel 休息。",
-            "images": [],
-            "title": "🛒 採購散策：Workman Plus 山口小郡店 (ワークマンプラス)"
+        "time": "18:15~19:50",
+        "item": "🛒 採購散策：Workman Plus 山口小郡店 (ワークマンプラス｜20:00 打烊先逛！)",
+        "mode": "逛街採買",
+        "cost": "自由消費",
+        "mapQuery": "ワークマンプラス 山口小郡店 山口県山口市小郡前田町1-13",
+        "details": "【🛒 Workman Plus 山口小郡店 (ワークマンプラス)】：\n• 📍 地點：山口市小郡前田町1-13（沿新山口站南北自由連絡通道出南口/新幹線口步行約 6 分鐘；距離「口福至福」步行僅約 3 分鐘、約 200 公尺！）。\n• ⏰ 營業時間：07:00 ～ 20:00（⚠️ 20:00 準時打烊，因此安排先逛完再吃晚餐最從容！）。\n• 📞 電話：083-972-5577。\n• 🛍️ 採購重點：高機能防風防雨保暖外套、極暖發熱內著、雪地防滑輕量健走鞋、戶外休閒機能服飾。\n💡 順路動線：19:50 前採購結束，直接漫步 3 分鐘（約 200 公尺）即達 20:00 預約之「口福至福」悠閒享用晚餐！",
+        "images": [],
+        "title": "🛒 採購散策：Workman Plus 山口小郡店 (ワークマンプラス｜20:00 打烊先逛！)"
+      },
+      {
+        "time": "20:00~22:00",
+        "item": "🍽️ 新山口人氣晚餐：口福至福（こうふくしふく｜⏳ Klook 代訂 20:00）",
+        "mode": "當地美食",
+        "cost": "自費\n(⏳Klook代訂中)",
+        "mapQuery": "口福至福 山口県山口市小郡高砂町4-36",
+        "details": "⏳【Klook 代訂已送單】：已交由 Klook (145375) 代訂 2027/01/19 (火) 20:00（席のみ予約），待確認回覆。\n【🍽️ 新山口海味料理居酒屋：口福至福 (こうふくしふく)】：\n• 📍 地點：山口市小郡高砂町4-36 オアシスビル 1F（自 Workman Plus 步行僅 3 分鐘／JR 新山口站南口步行約 4~5 分鐘）。\n• 📞 電話：083-976-8888 ｜ 營業時間：17:30～24:00 (L.O. 23:00)（週二正常營業，週日公休）。\n• 🌐 線上資訊：HotPepper https://www.hotpepper.jp/strJ001206683/ ｜ Tabelog https://tabelog.com/tw/yamaguchi/A3501/A350101/35010107/\n• 🐟 必吃美食：山口日本海直送鮮魚刺身盛合、長州赤雞、見蘭牛炭火燒與下關河豚唐揚，店內備齊山口全縣代表地酒（獺祭、東洋美人、雁木、貴 等）。\n💡 動線極順：先逛完 20:00 打烊的 Workman Plus 再入座，營業到 24:00 慢慢享用完全無壓力！餐後經車站南北通道步行回 Comfort Hotel 休息。",
+        "images": [],
+        "title": "🍽️ 新山口人氣晚餐：口福至福（こうふくしふく｜⏳ Klook 代訂 20:00）"
       }
-],
+    ],
     "transitAttachments": {
       "hagi_lodging_to_motonosumi_jinja": {
         "notes": "巴士 7:05-7:12 或步行20分到東萩駅\n東萩 07:55 ➔ 長門古市 09:57，轉計程車至元乃隅神社",
@@ -3836,108 +4106,108 @@
     "isPass": true,
     "steps": [
       {
-            "time": "07:15~08:10",
-            "item": "Comfort Hotel 新山口 退房＆黑貓宅急便寄回大行李至岡山 ➔ 新山口駅搭乘巴士前往秋芳洞",
-            "mode": "防長巴士",
-            "cost": "¥1,290\n(⚠️ 需自費)",
-            "details": "清晨於 Comfort Hotel 新山口辦理退房，並在飯店櫃檯使用黑貓宅急便（ヤマト運輸）將大件行李寄回第 13 天岡山住宿飯店【ヴィアイン岡山】，輕裝暢遊秋芳洞、岩國錦帶橋、廣島與鞆之浦溫泉！\n📝【黑貓宅急便 伝票填寫要點 (務必選「発払・元払い」寄件時付款)】：\n・お届け先（收件）：〒700-0024 岡山県岡山市北区駅元町1-25／TEL: 086-251-5489／ヴィアイン岡山 (フロント気付)／宿泊者：PAN PIN-FANG（宿泊日: 2027年1月24日 Check-in・付記預約編號）\n・お届け希望日：指定 2027年1月24日（午前中）\n・品名：衣類・日用品・スーツケース（※ 嚴禁放入行動電源/備用鋰電池/高壓噴霧罐/打火機）\n・預估運費：約 ¥2,500～¥2,700/件 (160規格)，櫃檯秤量後現場付款。\n寄件手續完成後，前往新山口站公車總站 2 號乘車處搭乘 07:35 發車之防長交通路線巴士前往秋芳洞。",
-            "images": [
-                  {
-                        "url": "timetables/yamato_slip_d9_shinyamaguchi_to_okayama.png",
-                        "caption": "🧳【黑貓宅急便填寫範例＆指差卡】新山口 Comfort Hotel ➔ 岡山 VIA INN 行李寄回"
-                  },
-                  {
-                        "url": "timetables/d9_shin_yamaguchi_to_akiyoshido_1.jpg",
-                        "caption": "新山口駅 ➔ 秋芳洞 (防長巴士 7:35-8:10) 時刻表"
-                  }
-            ],
-            "title": "Comfort Hotel 新山口 退房＆黑貓宅急便寄回大行李至岡山 ➔ 新山口駅搭乘巴士前往秋芳洞",
-            "link": ""
+        "time": "07:15~08:10",
+        "item": "Comfort Hotel 新山口 退房＆黑貓宅急便寄回大行李至岡山 ➔ 新山口駅搭乘巴士前往秋芳洞",
+        "mode": "防長巴士",
+        "cost": "¥1,290\n(⚠️ 需自費)",
+        "details": "清晨於 Comfort Hotel 新山口辦理退房，並在飯店櫃檯使用黑貓宅急便（ヤマト運輸）將大件行李寄回第 13 天岡山住宿飯店【ヴィアイン岡山】，輕裝暢遊秋芳洞、岩國錦帶橋、廣島與鞆之浦溫泉！\n📝【黑貓宅急便 伝票填寫要點 (務必選「発払・元払い」寄件時付款)】：\n・お届け先（收件）：〒700-0024 岡山県岡山市北区駅元町1-25／TEL: 086-251-5489／ヴィアイン岡山 (フロント気付)／宿泊者：PAN PIN-FANG（宿泊日: 2027年1月24日 Check-in・付記預約編號）\n・お届け希望日：指定 2027年1月24日（午前中）\n・品名：衣類・日用品・スーツケース（※ 嚴禁放入行動電源/備用鋰電池/高壓噴霧罐/打火機）\n・預估運費：約 ¥2,500～¥2,700/件 (160規格)，櫃檯秤量後現場付款。\n寄件手續完成後，前往新山口站公車總站 2 號乘車處搭乘 07:35 發車之防長交通路線巴士前往秋芳洞。",
+        "images": [
+          {
+            "url": "timetables/yamato_slip_d9_shinyamaguchi_to_okayama.png",
+            "caption": "🧳【黑貓宅急便填寫範例＆指差卡】新山口 Comfort Hotel ➔ 岡山 VIA INN 行李寄回"
+          },
+          {
+            "url": "timetables/d9_shin_yamaguchi_to_akiyoshido_1.jpg",
+            "caption": "新山口駅 ➔ 秋芳洞 (防長巴士 7:35-8:10) 時刻表"
+          }
+        ],
+        "title": "Comfort Hotel 新山口 退房＆黑貓宅急便寄回大行李至岡山 ➔ 新山口駅搭乘巴士前往秋芳洞",
+        "link": ""
       },
       {
-            "time": "08:15~10:30",
-            "item": "秋吉台・秋芳洞 (日本最大級喀斯特高原＆鐘乳石洞)",
-            "mode": "自然奇景探索",
-            "cost": "-",
-            "details": "⏰ 開放時間：08:30 - 16:30 (冬季 12月~2月，閉洞 17:30) (休：全年無休)\n🚶 接駁提示：JR「新山口站」北口巴士總站搭乘防長巴士約 40 分鐘直達「秋芳洞」站；回程可搭中國 JR 巴士「秋吉線」(憑 JR Pass 免費) 直達山口市區",
-            "images": [],
-            "title": "秋吉台・秋芳洞 (日本最大級喀斯特高原＆鐘乳石洞)"
+        "time": "08:15~10:30",
+        "item": "秋吉台・秋芳洞 (日本最大級喀斯特高原＆鐘乳石洞)",
+        "mode": "自然奇景探索",
+        "cost": "-",
+        "details": "⏰ 開放時間：08:30 - 16:30 (冬季 12月~2月，閉洞 17:30) (休：全年無休)\n🚶 接駁提示：JR「新山口站」北口巴士總站搭乘防長巴士約 40 分鐘直達「秋芳洞」站；回程可搭中國 JR 巴士「秋吉線」(憑 JR Pass 免費) 直達山口市區",
+        "images": [],
+        "title": "秋吉台・秋芳洞 (日本最大級喀斯特高原＆鐘乳石洞)"
       },
       {
-            "time": "10:44~11:38",
-            "item": "秋芳洞 ➔ 山口県庁前 (中國JR巴士秋吉線・步行15分至香山公園)",
-            "mode": "中國JR巴士",
-            "cost": "¥1,210\n(🎫 Pass免費)",
-            "details": "搭乘中國 JR 巴士秋吉線（秋吉始發 10:40，秋芳洞① 10:44 發車 ➔ 11:38 山口県庁前下車，憑 JR Pass 免費），下車後步行約 15 分鐘至香山公園國寶瑠璃光寺五重塔",
-            "images": [
-                  {
-                        "url": "timetables/d9_akiyoshido_to_yamaguchi_1044.jpg",
-                        "caption": "秋芳洞 10:44 ➔ 山口県庁前 11:38 (中國JR巴士秋吉線)"
-                  }
-            ],
-            "title": "秋芳洞 ➔ 山口県庁前 (中國JR巴士秋吉線・步行15分至香山公園)",
-            "link": "https://www.chugoku-jrbus.co.jp/general/yamaguchi/"
+        "time": "10:44~11:38",
+        "item": "秋芳洞 ➔ 山口県庁前 (中國JR巴士秋吉線・步行15分至香山公園)",
+        "mode": "中國JR巴士",
+        "cost": "¥1,210\n(🎫 Pass免費)",
+        "details": "搭乘中國 JR 巴士秋吉線（秋吉始發 10:40，秋芳洞① 10:44 發車 ➔ 11:38 山口県庁前下車，憑 JR Pass 免費），下車後步行約 15 分鐘至香山公園國寶瑠璃光寺五重塔",
+        "images": [
+          {
+            "url": "timetables/d9_akiyoshido_to_yamaguchi_1044.jpg",
+            "caption": "秋芳洞 10:44 ➔ 山口県庁前 11:38 (中國JR巴士秋吉線)"
+          }
+        ],
+        "title": "秋芳洞 ➔ 山口県庁前 (中國JR巴士秋吉線・步行15分至香山公園)",
+        "link": "https://www.chugoku-jrbus.co.jp/general/yamaguchi/"
       },
       {
-            "time": "11:45~12:35",
-            "item": "瑠璃光寺五重塔",
-            "mode": "國寶佛塔參訪",
-            "cost": "-",
-            "details": "⏰ 開放時間：香山公園全天開放 (瑠璃光寺資料館 09:00 - 17:00) (休：全年無休 (香山公園自由參觀))\n🚶 接駁提示：日本三大名塔之一（大內文化最高傑作），漫步香山公園與枕流亭",
-            "images": [],
-            "title": "瑠璃光寺五重塔"
+        "time": "11:45~12:35",
+        "item": "瑠璃光寺五重塔",
+        "mode": "國寶佛塔參訪",
+        "cost": "-",
+        "details": "⏰ 開放時間：香山公園全天開放 (瑠璃光寺資料館 09:00 - 17:00) (休：全年無休 (香山公園自由參觀))\n🚶 接駁提示：日本三大名塔之一（大內文化最高傑作），漫步香山公園與枕流亭",
+        "images": [],
+        "title": "瑠璃光寺五重塔"
       },
       {
-            "time": "12:40~12:53",
-            "item": "香山公園五重塔 ➔ 山口駅 (防長/山口市社區巴士 大內路線・往若宮病院方向)",
-            "mode": "社區巴士",
-            "cost": "¥200\n(⚠️ 需自費)",
-            "details": "於「香山公園五重塔」站搭乘山口市コミュニティバス（防長巴士運行）大内ルート（若宮病院行き），12:40 發車 ➔ 12:53 抵達 JR 山口駅（備案班次：13:45 ➔ 13:58）。",
-            "link": "",
-            "images": [
-                  {
-                        "url": "timetables/d9_rurikoji_to_yamaguchi_bus.jpg",
-                        "caption": "山口市社區巴士 大内ルート (香山公園五重塔 12:40 ➔ 山口駅 12:53)"
-                  }
-            ],
-            "title": "香山公園五重塔 ➔ 山口駅 (防長/山口市社區巴士 大內路線・往若宮病院方向)"
+        "time": "12:40~12:53",
+        "item": "香山公園五重塔 ➔ 山口駅 (防長/山口市社區巴士 大內路線・往若宮病院方向)",
+        "mode": "社區巴士",
+        "cost": "¥200\n(⚠️ 需自費)",
+        "details": "於「香山公園五重塔」站搭乘山口市コミュニティバス（防長巴士運行）大内ルート（若宮病院行き），12:40 發車 ➔ 12:53 抵達 JR 山口駅（備案班次：13:45 ➔ 13:58）。",
+        "link": "",
+        "images": [
+          {
+            "url": "timetables/d9_rurikoji_to_yamaguchi_bus.jpg",
+            "caption": "山口市社區巴士 大内ルート (香山公園五重塔 12:40 ➔ 山口駅 12:53)"
+          }
+        ],
+        "title": "香山公園五重塔 ➔ 山口駅 (防長/山口市社區巴士 大內路線・往若宮病院方向)"
       },
       {
-            "time": "12:55~13:30",
-            "item": "🍽️ 秋吉台・山口市 特色美食與名物料理",
-            "mode": "當地美食",
-            "cost": "自費",
-            "details": "必吃名物：🍜 秋吉台牛蒡烏龍麵（秋芳洞名物ごぼううどん・香酥牛蒡絲天婦羅搭配清爽柴魚高湯。） ｜ 🍡 山口名物外郎糕（山口ういろう・蕨粉揉製，口感比名古屋外郎更Ｑ彈滑潤，豆沙與抹茶絕品。） ｜ 🥢 山口瓦片燒蕎麥麵（元祖瓦そば・熱燙瓦片上盛放茶蕎麥、牛肉絲、錦絲蛋，沾特製熱醬汁。）\n💡 賞味叮嚀：秋芳洞出洞後或山口站前可品嚐熱麵與外郎糕；晚間於岩國品嚐岩國壽司。",
-            "images": [],
-            "title": "🍽️ 秋吉台・山口市 特色美食與名物料理"
+        "time": "12:55~13:30",
+        "item": "🍽️ 秋吉台・山口市 特色美食與名物料理",
+        "mode": "當地美食",
+        "cost": "自費",
+        "details": "必吃名物：🍜 秋吉台牛蒡烏龍麵（秋芳洞名物ごぼううどん・香酥牛蒡絲天婦羅搭配清爽柴魚高湯。） ｜ 🍡 山口名物外郎糕（山口ういろう・蕨粉揉製，口感比名古屋外郎更Ｑ彈滑潤，豆沙與抹茶絕品。） ｜ 🥢 山口瓦片燒蕎麥麵（元祖瓦そば・熱燙瓦片上盛放茶蕎麥、牛肉絲、錦絲蛋，沾特製熱醬汁。）\n💡 賞味叮嚀：秋芳洞出洞後或山口站前可品嚐熱麵與外郎糕；晚間於岩國品嚐岩國壽司。",
+        "images": [],
+        "title": "🍽️ 秋吉台・山口市 特色美食與名物料理"
       },
       {
-            "time": "13:33~15:49",
-            "item": "山口駅 ➔ 新山口 ➔ 廣島 ➔ 岩國駅 (JR山口線 + 新幹線のぞみ34號 + 山陽本線)",
-            "mode": "在來線+新幹線",
-            "cost": "JR Pass 全包\n(🎫 Pass免費)",
-            "jrSeat": "🟢 山口線・山陽本線免劃位｜🟡 新山口➔廣島「新幹線のぞみ 34 號」建議持 Pass 免費劃指定席（或坐 1~2 號車自由席）：\n• 13:33 山口➔13:59 新山口（JR山口線普通・当駅始発 新山口行，1番線着）：🟢 普通車免劃位。\n• 14:11 新山口（11番線發）➔14:42 廣島（14番線著）「JR山陽新幹線 のぞみ 34 號（東京行）」：🟡 JR 山陽&山陰 7 日 Pass 可免費搭乘のぞみ號！建議先於售票機免費劃指定席（或直接搭 1~2 號車自由席）。\n• 15:00 廣島（1番線發）➔15:49 岩國（JR山陽本線普通・岩國行）：🟢 普通車免劃位（此日為 JR Pass 7日券最後一天適用日！）。",
-            "jrSeatType": "mixed",
-            "details": "依上傳時刻表搭乘：\n① 13:33 山口 ➔ 13:59 新山口（JR山口線普通・当駅始発 新山口行，1番線着，轉乘 12 分鐘）\n② 14:11 新山口（11番線發）➔ 14:42 廣島（14番線著）（JR山陽新幹線 のぞみ 34 號・東京行，Pass 免費）\n③ 15:00 廣島（1番線發）➔ 15:49 岩國（JR山陽本線普通・岩國行，Pass 免費），15:49 準時抵達岩國站！",
-            "link": "https://www.jr-odekake.net/",
-            "images": [
-                  {
-                        "url": "timetables/d9_yamaguchi_to_iwakuni_1333.jpg",
-                        "caption": "山口 13:33 ➔ 新山口 13:59/14:11 (のぞみ34號) ➔ 廣島 14:42/15:00 ➔ 岩國 15:49"
-                  }
-            ],
-            "title": "山口駅 ➔ 新山口 ➔ 廣島 ➔ 岩國駅 (JR山口線 + 新幹線のぞみ34號 + 山陽本線)"
+        "time": "13:33~15:49",
+        "item": "山口駅 ➔ 新山口 ➔ 廣島 ➔ 岩國駅 (JR山口線 + 新幹線のぞみ34號 + 山陽本線)",
+        "mode": "在來線+新幹線",
+        "cost": "JR Pass 全包\n(🎫 Pass免費)",
+        "jrSeat": "🟢 山口線・山陽本線免劃位｜🟡 新山口➔廣島「新幹線のぞみ 34 號」建議持 Pass 免費劃指定席（或坐 1~2 號車自由席）：\n• 13:33 山口➔13:59 新山口（JR山口線普通・当駅始発 新山口行，1番線着）：🟢 普通車免劃位。\n• 14:11 新山口（11番線發）➔14:42 廣島（14番線著）「JR山陽新幹線 のぞみ 34 號（東京行）」：🟡 JR 山陽&山陰 7 日 Pass 可免費搭乘のぞみ號！建議先於售票機免費劃指定席（或直接搭 1~2 號車自由席）。\n• 15:00 廣島（1番線發）➔15:49 岩國（JR山陽本線普通・岩國行）：🟢 普通車免劃位（此日為 JR Pass 7日券最後一天適用日！）。",
+        "jrSeatType": "mixed",
+        "details": "依上傳時刻表搭乘：\n① 13:33 山口 ➔ 13:59 新山口（JR山口線普通・当駅始発 新山口行，1番線着，轉乘 12 分鐘）\n② 14:11 新山口（11番線發）➔ 14:42 廣島（14番線著）（JR山陽新幹線 のぞみ 34 號・東京行，Pass 免費）\n③ 15:00 廣島（1番線發）➔ 15:49 岩國（JR山陽本線普通・岩國行，Pass 免費），15:49 準時抵達岩國站！",
+        "link": "https://www.jr-odekake.net/",
+        "images": [
+          {
+            "url": "timetables/d9_yamaguchi_to_iwakuni_1333.jpg",
+            "caption": "山口 13:33 ➔ 新山口 13:59/14:11 (のぞみ34號) ➔ 廣島 14:42/15:00 ➔ 岩國 15:49"
+          }
+        ],
+        "title": "山口駅 ➔ 新山口 ➔ 廣島 ➔ 岩國駅 (JR山口線 + 新幹線のぞみ34號 + 山陽本線)"
       },
       {
-            "time": "16:00~19:30",
-            "item": "岩國住宿 Check-in ＆ 🍽️ 岩國頂級晚餐：しゃぶ仁 (ShabuJin・黑毛和牛涮涮鍋 ＆ 極品釜飯)",
-            "mode": "住宿 Check-in / 晚餐",
-            "cost": "自費品嚐",
-            "details": "【🏨 岩國住宿 Check-in】：\n15:49 抵達 JR 岩國站，步行 2~3 分至站前飯店（Green Rich Hotel 岩國站前 / 東橫INN 岩國站西口）辦理入住手續放行李。\n\n【🍽️ 岩國名店晚餐：しゃぶしゃぶ 釜飯 しゃぶ仁 (ShabuJin)】：\n• 📍 地點：山口縣岩國市麻里布町3-12-13（從 JR 岩國站西口步行僅約 5~6 分鐘）。\n• 📞 電話：0827-23-4488 ｜ 營業時間：16:00～23:00 (L.O. 22:30)。\n• 🥩 必吃招牌：岩國在地老字號道仁餐飲集團人氣名店！嚴選頂級黑毛和牛、牛舌與山形豚涮涮鍋（可選單點或精緻特選放題），搭配匠心熬製一番高湯炊煮的極品「現炊釜飯」（鯛魚/鮭魚卵/五目），全包廂座敷舒適愜意！\n• ⚠️ 專家貼心預警（定休日注意事項）：店家固定定休日為「週三（水曜日）」（祝日則營業）。Day 9（2027/01/20）適逢週三，出發前強烈建議事先致電確認當日是否營業；若遇週三休市，可直接就近步行 2 分鐘轉往同集團老字號燒肉「食道園 麻里布本店」或站前海味居酒屋。\n🌉 加碼夜景（選配）：晚餐後若有餘裕，錦帶橋夜間有常態點燈，可搭乘いわくに巴士前往漫步賞夜景！",
-            "images": [],
-            "title": "岩國住宿 Check-in ＆ 🍽️ 岩國頂級晚餐：しゃぶ仁 (ShabuJin・黑毛和牛涮涮鍋 ＆ 極品釜飯)"
+        "time": "16:00~19:30",
+        "item": "岩國住宿 Check-in ＆ 岩國站前周邊晚餐（自由覓食）",
+        "mode": "飯店入住 / 自由晚餐",
+        "cost": "自費",
+        "details": "【🏨 岩國住宿 Check-in】：\n15:49 抵達 JR 岩國站，步行 2~3 分至站前飯店（Green Rich Hotel 岩國站前 / 東橫INN 岩國站西口）辦理入住手續放行李。\n\n【🍽️ 岩國站前晚餐】：\n於 JR 岩國站西口麻里布町商店街自由挑選在地居酒屋、岩國壽司或拉麵享用晚餐（原訂 しゃぶ仁 週三公休已移除）。",
+        "images": [],
+        "title": "岩國住宿 Check-in ＆ 岩國站前周邊晚餐（自由覓食）"
       }
-],
+    ],
     "transitAttachments": {
       "shin_yamaguchi_lodging_to_akiyoshidai_akiyoshido": {
         "notes": "2號乘車處 防長巴士 約40分\n7:35-8:10",
@@ -4034,124 +4304,124 @@
     "isPass": false,
     "steps": [
       {
-            "time": "08:30~08:45",
-            "item": "JR 岩國駅 ➔ 錦帶橋 (いわくにバス・岩国駅−由宇カープ練習場線)",
-            "mode": "路線公車",
-            "cost": "¥300\n(⚠️ 需自費)",
-            "details": "岩國住宿退房（大行李可寄放飯店櫃檯或岩國站置物櫃），於 JR 岩國站前搭乘いわくにバス「岩国駅−由宇カープ練習場（由宇カープ練習場行）」，08:30 發車 ➔ 08:45 抵達錦帶橋（⚠️ 需確認時刻表）。",
-            "images": [],
-            "link": "",
-            "title": "JR 岩國駅 ➔ 錦帶橋 (いわくにバス・岩国駅−由宇カープ練習場線)"
+        "time": "08:30~08:45",
+        "item": "JR 岩國駅 ➔ 錦帶橋 (いわくにバス・岩国駅−由宇カープ練習場線)",
+        "mode": "路線公車",
+        "cost": "¥300\n(⚠️ 需自費)",
+        "details": "岩國住宿退房（大行李可寄放飯店櫃檯或岩國站置物櫃），於 JR 岩國站前搭乘いわくにバス「岩国駅−由宇カープ練習場（由宇カープ練習場行）」，08:30 發車 ➔ 08:45 抵達錦帶橋（⚠️ 需確認時刻表）。",
+        "images": [],
+        "link": "",
+        "title": "JR 岩國駅 ➔ 錦帶橋 (いわくにバス・岩国駅−由宇カープ練習場線)"
       },
       {
-            "time": "08:50~10:55",
-            "item": "錦帶橋 ＆ 岩國城 (含「錦帯橋・ロープウエー・岩国城の3つのセット」套票)",
-            "mode": "百名城參訪",
-            "cost": "¥970 (3合1套票)\n(⚠️ 需自費)",
-            "details": "🏯 百名城印章：岩國城受付窓口 (9:00～16:45)\n⏰ 開放時間：錦帶橋售票 08:00~17:00 / 岩國城 09:00 - 16:45\n🎟️ 必買套票：「錦帯橋・ロープウエー・岩国城の3つのセット」（錦帶橋來回入橋＋空中纜車往復＋岩國城天守閣門票＝優惠價 大人 970 円，原價合計 1,160 円），走過日本三大名橋錦帶橋後，自山麓站搭空中纜車 3 分鐘登上橫山頂峰岩國城天守閣蓋章與眺望瀨戶內海！",
-            "images": [],
-            "title": "錦帶橋 ＆ 岩國城 (含「錦帯橋・ロープウエー・岩国城の3つのセット」套票)"
+        "time": "08:50~10:55",
+        "item": "錦帶橋 ＆ 岩國城 (含「錦帯橋・ロープウエー・岩国城の3つのセット」套票)",
+        "mode": "百名城參訪",
+        "cost": "¥970 (3合1套票)\n(⚠️ 需自費)",
+        "details": "🏯 百名城印章：岩國城受付窓口 (9:00～16:45)\n⏰ 開放時間：錦帶橋售票 08:00~17:00 / 岩國城 09:00 - 16:45\n🎟️ 必買套票：「錦帯橋・ロープウエー・岩国城の3つのセット」（錦帶橋來回入橋＋空中纜車往復＋岩國城天守閣門票＝優惠價 大人 970 円，原價合計 1,160 円），走過日本三大名橋錦帶橋後，自山麓站搭空中纜車 3 分鐘登上橫山頂峰岩國城天守閣蓋章與眺望瀨戶內海！",
+        "images": [],
+        "title": "錦帶橋 ＆ 岩國城 (含「錦帯橋・ロープウエー・岩国城の3つのセット」套票)"
       },
       {
-            "time": "11:00~11:20",
-            "item": "錦帶橋 ➔ JR 岩國駅 (いわくにバス・岩国駅−新岩国駅線 岩国駅行)",
-            "mode": "路線公車",
-            "cost": "¥300\n(⚠️ 需自費)",
-            "details": "於錦帶橋搭乘いわくにバス（岩国駅−新岩国駅線・岩国駅行）11:00 發車 ➔ 11:20 抵達 JR 岩國站，取回寄放行李並銜接 11:57 JR 山陽本線。",
-            "link": "",
-            "images": [],
-            "title": "錦帶橋 ➔ JR 岩國駅 (いわくにバス・岩国駅−新岩国駅線 岩国駅行)"
+        "time": "11:00~11:20",
+        "item": "錦帶橋 ➔ JR 岩國駅 (いわくにバス・岩国駅−新岩国駅線 岩国駅行)",
+        "mode": "路線公車",
+        "cost": "¥300\n(⚠️ 需自費)",
+        "details": "於錦帶橋搭乘いわくにバス（岩国駅−新岩国駅線・岩国駅行）11:00 發車 ➔ 11:20 抵達 JR 岩國站，取回寄放行李並銜接 11:57 JR 山陽本線。",
+        "link": "",
+        "images": [],
+        "title": "錦帶橋 ➔ JR 岩國駅 (いわくにバス・岩国駅−新岩国駅線 岩国駅行)"
       },
       {
-            "time": "11:57~12:19",
-            "item": "JR 岩國駅 ➔ 宮島口駅 (JR 山陽本線普通車)",
-            "mode": "JR山陽本線",
-            "cost": "¥330\n(⚠️ 需自費・IC卡)",
-            "jrSeat": "🟢 免劃位（自由入座）：依上傳圖片（11:57➔12:19、12:25➔12:46、12:57➔13:19）皆為 JR 山陽本線普通列車（330 円，車程 21~22 分鐘），全車自由席免劃位，直接刷 IC 卡乘車",
-            "jrSeatType": "free",
-            "details": "搭乘 11:57 岩國站發車之 JR 山陽本線普通車，22 分鐘（12:19）直達宮島口站（備案班次：12:25 ➔ 12:46、12:57 ➔ 13:19）。",
-            "link": "",
-            "images": [
-                  {
-                        "url": "timetables/d10_iwakuni_to_miyajimaguchi_1157.jpg",
-                        "caption": "岩國 11:57 ➔ 宮島口 12:19 (JR山陽本線普通・直達免轉車)"
-                  }
-            ],
-            "title": "JR 岩國駅 ➔ 宮島口駅 (JR 山陽本線普通車)"
+        "time": "11:57~12:19",
+        "item": "JR 岩國駅 ➔ 宮島口駅 (JR 山陽本線普通車)",
+        "mode": "JR山陽本線",
+        "cost": "¥330\n(⚠️ 需自費・IC卡)",
+        "jrSeat": "🟢 免劃位（自由入座）：依上傳圖片（11:57➔12:19、12:25➔12:46、12:57➔13:19）皆為 JR 山陽本線普通列車（330 円，車程 21~22 分鐘），全車自由席免劃位，直接刷 IC 卡乘車",
+        "jrSeatType": "free",
+        "details": "搭乘 11:57 岩國站發車之 JR 山陽本線普通車，22 分鐘（12:19）直達宮島口站（備案班次：12:25 ➔ 12:46、12:57 ➔ 13:19）。",
+        "link": "",
+        "images": [
+          {
+            "url": "timetables/d10_iwakuni_to_miyajimaguchi_1157.jpg",
+            "caption": "岩國 11:57 ➔ 宮島口 12:19 (JR山陽本線普通・直達免轉車)"
+          }
+        ],
+        "title": "JR 岩國駅 ➔ 宮島口駅 (JR 山陽本線普通車)"
       },
       {
-            "time": "12:25~12:40",
-            "item": "宮島口 ➔ 宮島棧橋 (JR 西日本宮島渡輪往返 + 宮島訪問稅)",
-            "mode": "渡輪",
-            "cost": "¥500\n(⚠️ 需自費)",
-            "details": "渡輪約 15 分鐘一班（航程 10 分鐘），可刷 IC 卡直接登船（單程 200 円＋去程含宮島訪問稅 100 円，往返合計 500 円），去程享大鳥居接近航線！",
-            "images": [],
-            "title": "宮島口 ➔ 宮島棧橋 (JR 西日本宮島渡輪往返 + 宮島訪問稅)",
-            "link": "https://jr-miyajimaferry.co.jp/"
+        "time": "12:25~12:40",
+        "item": "宮島口 ➔ 宮島棧橋 (JR 西日本宮島渡輪往返 + 宮島訪問稅)",
+        "mode": "渡輪",
+        "cost": "¥500\n(⚠️ 需自費)",
+        "details": "渡輪約 15 分鐘一班（航程 10 分鐘），可刷 IC 卡直接登船（單程 200 円＋去程含宮島訪問稅 100 円，往返合計 500 円），去程享大鳥居接近航線！",
+        "images": [],
+        "title": "宮島口 ➔ 宮島棧橋 (JR 西日本宮島渡輪往返 + 宮島訪問稅)",
+        "link": "https://jr-miyajimaferry.co.jp/"
       },
       {
-            "time": "12:45~13:35",
-            "item": "🍽️ 宮島隱密和食午餐：みこと屋 (Mikotoya・招牌黃金穴子重 ＆ 酥炸牡蠣)",
-            "mode": "當地美食",
-            "cost": "自費品嚐",
-            "details": "【🍽️ 宮島町家通隱密和食名店：みこと屋 (Mikotoya)】：\n• 📍 地點：廣島縣廿日市市宮島町 785（宮島棧橋下船後步行約 7 分鐘，遠離喧囂的町家通古街旁）。\n• 📞 電話：0829-30-7657 ｜ 官方 IG：[@mikotoya1122](https://www.instagram.com/mikotoya1122/)。\n• ⏰ 營業時間：午餐 11:00～14:30 (L.O. 13:30) ｜ 定休日：週一（1/21 週四正常營業）。\n• 👑 必點招牌「黃金穴子重」：宮島最受推崇的視覺與美味極致！柔嫩甘甜的現烤國產穴子（星鰻）上，鋪上一整塊份量驚人、飽含高湯香氣的「現煎厚燒出汁玉子燒」，甜鹹交融口感層次無敵！\n• 🦪 廣島名物「酥炸大牡蠣（カキフライ）」：外皮酥脆金黃、內餡牡蠣多汁飽滿鮮甜，定食套餐附小缽、茶碗蒸與味噌湯。\n💡 專家叮嚀：主廚一人細心掌廚（席位有限），為避免現場客滿或當日食材提前售罄（L.O. 13:30），強烈建議出發前事先電話預約 12:45~13:00 用餐席位！餐畢後出門漫步 3 分鐘即可直通嚴島神社參道。",
-            "images": [],
-            "title": "🍽️ 宮島隱密和食午餐：みこと屋 (Mikotoya・招牌黃金穴子重 ＆ 酥炸牡蠣)"
+        "time": "13:00~13:50",
+        "item": "🍽️ 宮島隱密和食午餐：みこと屋 (Mikotoya・招牌黃金穴子重 ＆ 酥炸牡蠣)",
+        "mode": "當地美食",
+        "cost": "自費\n(⏳Klook代訂中)",
+        "details": "⏳【Klook 代訂已送單】：已交由 Klook (145375) 代訂 2027/01/21 (木) 13:00（本店多為現金結帳・現金のみ），待確認回覆。\n【🍽️ 宮島町家通隱密和食名店：みこと屋 (Mikotoya)】：\n• 📍 地點：廣島縣廿日市市宮島町 785（宮島棧橋下船後步行約 7 分鐘，遠離喧囂的町家通古街旁）。\n• 📞 電話：0829-30-7657 ｜ 官方 IG：[@mikotoya1122](https://www.instagram.com/mikotoya1122/)。\n• ⏰ 營業時間：午餐 11:00～14:30 (L.O. 13:30) ｜ 定休日：週一（1/21 週四正常營業）。\n• 👑 必點招牌「黃金穴子重」：宮島最受推崇的視覺與美味極致！柔嫩甘甜的現烤國產穴子（星鰻）上，鋪上一整塊份量驚人、飽含高湯香氣的「現煎厚燒出汁玉子燒」，甜鹹交融口感層次無敵！\n• 🦪 廣島名物「酥炸大牡蠣（カキフライ）」：外皮酥脆金黃、內餡牡蠣多汁飽滿鮮甜，定食套餐附小缽、茶碗蒸與味噌湯。\n💡 專家叮嚀：主廚一人細心掌廚（席位有限），為避免現場客滿或當日食材提前售罄（L.O. 13:30），強烈建議出發前事先電話預約 12:45~13:00 用餐席位！餐畢後出門漫步 3 分鐘即可直通嚴島神社參道。",
+        "images": [],
+        "title": "🍽️ 宮島隱密和食午餐：みこと屋 (Mikotoya・招牌黃金穴子重 ＆ 酥炸牡蠣)"
       },
       {
-            "time": "13:30~14:20",
-            "item": "嚴島神社 (宮島・世界遺產) (海上大鳥居)",
-            "mode": "世界遺產巡禮",
-            "cost": "¥300\n(⚠️ 需自費)",
-            "details": "⏰ 開放時間：06:30 - 17:30 (冬季) (休：全年無休)\n🚶 接駁提示：宮島棧橋下船後沿表參道與海岸步行約 10 分鐘即達，參拜建於海上的朱紅迴廊與大鳥居",
-            "images": [],
-            "title": "嚴島神社 (宮島・世界遺產) (海上大鳥居)"
+        "time": "13:55~14:35",
+        "item": "嚴島神社 (宮島・世界遺產) (海上大鳥居)",
+        "mode": "世界遺產巡禮",
+        "cost": "¥300\n(⚠️ 需自費)",
+        "details": "⏰ 開放時間：06:30 - 17:30 (冬季) (休：全年無休)\n🚶 接駁提示：宮島棧橋下船後沿表參道與海岸步行約 10 分鐘即達，參拜建於海上的朱紅迴廊與大鳥居",
+        "images": [],
+        "title": "嚴島神社 (宮島・世界遺產) (海上大鳥居)"
       },
       {
-            "time": "14:20~14:55",
-            "item": "宮島彌山 大本山 大聖院 (Daisho-in)",
-            "mode": "古剎巡禮",
-            "cost": "-",
-            "details": "⏰ 開放時間：08:00 - 17:00 (境內免費參拜) (休：全年無休)\n🚶 接駁提示：自嚴島神社出口西側瀧町小路步道步行約 5~10 分鐘（注意：若欲搭彌山纜車，最晚上山為 16:00、最晚下山為 16:30）",
-            "images": [],
-            "title": "宮島彌山 大本山 大聖院 (Daisho-in)"
+        "time": "14:35~15:05",
+        "item": "宮島彌山 大本山 大聖院 (Daisho-in)",
+        "mode": "古剎巡禮",
+        "cost": "-",
+        "details": "⏰ 開放時間：08:00 - 17:00 (境內免費參拜) (休：全年無休)\n🚶 接駁提示：自嚴島神社出口西側瀧町小路步道步行約 5~10 分鐘（注意：若欲搭彌山纜車，最晚上山為 16:00、最晚下山為 16:30）",
+        "images": [],
+        "title": "宮島彌山 大本山 大聖院 (Daisho-in)"
       },
       {
-            "time": "15:03~15:30",
-            "item": "宮島口駅 ➔ 廣島駅 (JR 山陽本線普通車 返廣島站連住)",
-            "mode": "JR山陽本線",
-            "cost": "¥420\n(⚠️ 需自費・IC卡)",
-            "jrSeat": "🟢 免劃位（自由入座）：依上傳圖片（15:03➔15:30、15:20➔15:47、15:32➔16:01）皆為 JR 山陽本線普通列車（420 円，約 15 分鐘一班車），全車自由席免劃位，直接刷 IC 卡進站",
-            "jrSeatType": "free",
-            "details": "自宮島搭渡輪返回宮島口後，宮島口回廣島大概 15 分鐘一班車（圖片班次：15:03 ➔ 15:30、15:20 ➔ 15:47、15:32 ➔ 16:01，車資 420 円）。",
-            "images": [
-                  {
-                        "url": "timetables/d10_miyajimaguchi_to_hiroshima_1503.jpg",
-                        "caption": "宮島口駅 ➔ 廣島駅 (JR山陽本線 420円) 15:03 / 15:20 / 15:32 時刻表 (免劃位)"
-                  }
-            ],
-            "title": "宮島口駅 ➔ 廣島駅 (JR 山陽本線普通車 返廣島站連住)",
-            "link": ""
+        "time": "15:32~16:01",
+        "item": "宮島口駅 ➔ 廣島駅 (JR 山陽本線普通車 返廣島站連住)",
+        "mode": "JR山陽本線",
+        "cost": "¥420\n(⚠️ 需自費・IC卡)",
+        "jrSeat": "🟢 免劃位（自由入座）：依上傳圖片（15:03➔15:30、15:20➔15:47、15:32➔16:01）皆為 JR 山陽本線普通列車（420 円，約 15 分鐘一班車），全車自由席免劃位，直接刷 IC 卡進站",
+        "jrSeatType": "free",
+        "details": "自宮島搭渡輪返回宮島口後，宮島口回廣島大概 15 分鐘一班車（圖片班次：15:03 ➔ 15:30、15:20 ➔ 15:47、15:32 ➔ 16:01，車資 420 円）。",
+        "images": [
+          {
+            "url": "timetables/d10_miyajimaguchi_to_hiroshima_1503.jpg",
+            "caption": "宮島口駅 ➔ 廣島駅 (JR山陽本線 420円) 15:03 / 15:20 / 15:32 時刻表 (免劃位)"
+          }
+        ],
+        "title": "宮島口駅 ➔ 廣島駅 (JR 山陽本線普通車 返廣島站連住)",
+        "link": ""
       },
       {
-            "time": "16:00~17:45",
-            "item": "Hotel Granvia Hiroshima (廣島格蘭比亞大飯店) 入住放行李 ＆ 稍作休憩",
-            "mode": "住宿 Check-in",
-            "cost": "-",
-            "details": "入住 JR 廣島站新幹線口 (北口) 直結的 Hotel Granvia Hiroshima 連住第1晚，卸下隨身行囊梳洗小憩，準備前往市區享用經典廣島牛晚宴。",
-            "images": [],
-            "title": "Hotel Granvia Hiroshima (廣島格蘭比亞大飯店) 入住放行李 ＆ 稍作休憩"
+        "time": "16:10~17:45",
+        "item": "Hotel Granvia Hiroshima (廣島格蘭比亞大飯店) 入住放行李 ＆ 稍作休憩",
+        "mode": "住宿 Check-in",
+        "cost": "-",
+        "details": "入住 JR 廣島站新幹線口 (北口) 直結的 Hotel Granvia Hiroshima 連住第1晚，卸下隨身行囊梳洗小憩，準備前往市區享用經典廣島牛晚宴。",
+        "images": [],
+        "title": "Hotel Granvia Hiroshima (廣島格蘭比亞大飯店) 入住放行李 ＆ 稍作休憩"
       },
       {
-            "time": "18:00~20:30",
-            "item": "🍽️ 廣島極致頂級晚宴：ひろしま八雲 (すすぎ鍋・廣島牛女將桌邊涮涮鍋 ＆ 瀨戶內海鮮會席)",
-            "mode": "當地美食",
-            "cost": "自費品嚐",
-            "details": "【🍽️ 廣島老字號會席名店：ひろしま八雲（Hiroshima Yakumo）】：\n• 📍 地點：廣島市中區富士見町4-9 廣越本社大樓 1F・2F（JR 廣島站搭乘計程車約 8~10 分鐘直達，或搭廣電至「中電前」步行 8 分鐘）。\n• 📞 電話：082-244-1551 ｜ 營業時間：17:00～22:30 (L.O. 21:30) ｜ 定休日：週二（1/21 週四正常營業）。\n• 🌐 線上預約：可透過 TableCheck 官方系統預約 [TableCheck 預訂頁面](https://www.tablecheck.com/shops/hiroshima-yakumo/reserve)。\n• 👑 必吃第一名物「すすぎ鍋（頂級涮涮鍋）」：八雲名聞全日本的招牌！特選頂級霜降廣島牛，由專屬女將於桌邊一片片以純熟技藝涮煮至完美熟度，沾上耗時3天熟成的獨門秘傳胡麻胡桃醬汁，入口即化醇香絕頂！\n• 🦪 瀨戶內旬味：亦有冬令肥美廣島牡蠣、瀨戶內海小魚刺身與季節會席料理，全包廂環境雅緻靜謐，極致尊榮享受。\n💡 交通建議：自格蘭比亞飯店門口直接搭計程車前往（車程僅約 8~10 分鐘），輕鬆優雅。",
-            "images": [],
-            "title": "🍽️ 廣島極致頂級晚宴：ひろしま八雲 (すすぎ鍋・廣島牛女將桌邊涮涮鍋 ＆ 瀨戶內海鮮會席)"
+        "time": "18:00~20:30",
+        "item": "🍽️ 廣島極致頂級晚宴：ひろしま八雲 (すすぎ鍋・廣島牛女將桌邊涮涮鍋 ＆ 瀨戶內海鮮會席)",
+        "mode": "當地美食",
+        "cost": "自費品嚐",
+        "details": "【🍽️ 廣島老字號會席名店：ひろしま八雲（Hiroshima Yakumo）】：\n• 📍 地點：廣島市中區富士見町4-9 廣越本社大樓 1F・2F（JR 廣島站搭乘計程車約 8~10 分鐘直達，或搭廣電至「中電前」步行 8 分鐘）。\n• 📞 電話：082-244-1551 ｜ 營業時間：17:00～22:30 (L.O. 21:30) ｜ 定休日：週二（1/21 週四正常營業）。\n• 🌐 線上預約：可透過 TableCheck 官方系統預約 [TableCheck 預訂頁面](https://www.tablecheck.com/shops/hyagumo/reserve)。\n• 👑 必吃第一名物「すすぎ鍋（頂級涮涮鍋）」：八雲名聞全日本的招牌！特選頂級霜降廣島牛，由專屬女將於桌邊一片片以純熟技藝涮煮至完美熟度，沾上耗時3天熟成的獨門秘傳胡麻胡桃醬汁，入口即化醇香絕頂！\n• 🦪 瀨戶內旬味：亦有冬令肥美廣島牡蠣、瀨戶內海小魚刺身與季節會席料理，全包廂環境雅緻靜謐，極致尊榮享受。\n💡 交通建議：自格蘭比亞飯店門口直接搭計程車前往（車程僅約 8~10 分鐘），輕鬆優雅。",
+        "images": [],
+        "title": "🍽️ 廣島極致頂級晚宴：ひろしま八雲 (すすぎ鍋・廣島牛女將桌邊涮涮鍋 ＆ 瀨戶內海鮮會席)"
       }
-],
+    ],
     "transitAttachments": {
       "shin_yamaguchi_lodging_to_kintaikyo": {
         "notes": "新山新山口 07:19 ➔ 岩國 09:30 \n いわくにバス 10:35-錦帶橋10:55",
@@ -5046,31 +5316,30 @@ const HOTELS_DATA = [
             "label": "山陽&山陰 7日券官方介紹",
             "url": "https://www.westjr.co.jp/global/tc/ticket/pass/sanyo_sanin/"
           }
-        ]
+        ],
+        "useDate": "2027/01/14 (四) ～ 2027/01/20 (三)【Day 3 ～ Day 9・連續 7 日】（建議 1/12 Day 1 抵岡山站先領票並設定 1/14 啟用）"
       },
       {
         "id": "t2",
         "text": "丹後天橋立・伊根周遊券 2 日券 (Amanohashidate-Ine Free Pass)",
-        "checked": false,
-        "badge": "伊根舟屋必備(可網購)",
+        "checked": true,
+        "badge": "✅ 已購入・KKday電子票",
         "badgeType": "pass",
-        "location": "🌐 可事先於網路購買（KKday / Klook / 日本旅遊平台預訂電子憑證），當日於「天橋立站內觀光案內所 / 丹海巴士售票窗口」出示 QR Code 兌換實體券（亦可現場購買）",
-        "price": "大人 ¥3,000 ~ ¥3,500 (依方案版本，連續 2 日有效)",
+        "location": "✅ 已於 KKday 完成購買！手機直接開啟 KKday 電子票出示使用（免窗口排隊換實體票）",
+        "price": "✅ 已於 KKday 購入 (NT$697 / 2日券・現省單買 ¥3,600)",
         "content": "涵蓋 D4 伊根舟屋全行程：包含丹海路線巴士全線(天橋立駅⇄伊根舟屋來回公車)、伊根灣遊覽船(出海餵海鷗賞舟屋)、天橋立觀光船、傘松公園登山纜車/單人吊椅來回券。網路預先購買免現場排隊填單，且免逐次掏零錢！",
         "buyLinks": [
           {
+            "label": "KKday 訂單商品頁 (電子票說明)",
+            "url": "https://www.kkday.com/zh-tw/product/125463-amanohashidate-sandbar-ine-bay-tango-province-sightseeing-kyoto"
+          },
+          {
             "label": "丹海巴士官網 (繁中)",
             "url": "https://www.tankai.jp/tw/"
-          },
-          {
-            "label": "Klook 線上預訂",
-            "url": "https://www.klook.com/zh-TW/search/result/?query=%E4%B8%B9%E5%BE%8C%E5%A4%A9%E6%A9%8B%E7%AB%8B%E4%BC%8A%E6%A0%B9"
-          },
-          {
-            "label": "KKday 線上預訂",
-            "url": "https://www.kkday.com/zh-tw/product/productlist?keyword=%E4%B8%B9%E5%BE%8C%E5%A4%A9%E6%A9%8B%E7%AB%8B%E4%BC%8A%E6%A0%B9"
           }
-        ]
+        ],
+        "useDate": "2027/01/15 (五)【Day 4 天橋立＆伊根全天】（2日券效期 1/15～1/16，實搭 1/15 一天即回本）",
+        "pickup": "⚠️ 切勿在台灣提前點「開始使用」！務必等到 2027/01/15 (Day 4) 早上抵天橋立棧橋上船前再點選啟用（使用時手機須保持連網、不可用截圖）"
       },
       {
         "id": "t3_kintaikyo",
@@ -5086,7 +5355,8 @@ const HOTELS_DATA = [
             "label": "錦帶橋官網（套票＆票價查詢｜現場購票）",
             "url": "https://kintaikyo.iwakuni-city.net/"
           }
-        ]
+        ],
+        "useDate": "2027/01/21 (四)【Day 10 岩國上午】（當日於錦帶橋橋頭現場購買即用）"
       },
       {
         "id": "t4",
@@ -5110,7 +5380,8 @@ const HOTELS_DATA = [
             "label": "廣島電鐵官網（一日券）",
             "url": "https://www.hiroden.co.jp/"
           }
-        ]
+        ],
+        "useDate": "2027/01/22 (五)【Day 11 廣島市區全天】"
       },
       {
         "id": "t6",
@@ -5130,194 +5401,15 @@ const HOTELS_DATA = [
             "label": "Apple Wallet 加入日本交通卡教學",
             "url": "https://support.apple.com/zh-tw/108772"
           }
-        ]
+        ],
+        "useDate": "2027/01/12～01/13【D1～D2】＆ 2027/01/21～01/25【D10～D14】（非 Pass 天數與小額消費全程通用）"
       }
     ]
   },
   {
-    "category": "🚄 需先劃位的 JR 車票紀錄 (已同步最新 14 天實際行程)",
+    "category": "🚄 需先劃位的 JR 車票紀錄 (依乘車日期排序・乘車日前1個月開放)",
     "icon": "train",
     "items": [
-      {
-        "id": "jr_d5_yakumo9",
-        "text": "【🔴 必須先劃位 (Pass免費)】Day 5 (1/16) 特急やくも 9 號 (安來 13:34 ➔ 松江 13:48)",
-        "checked": false,
-        "badge": "🔴 全車指定席",
-        "badgeType": "danger",
-        "enStations": [
-          {
-            "zh": "安來",
-            "en": "Yasugi"
-          },
-          {
-            "zh": "松江",
-            "en": "Matsue"
-          },
-          {
-            "zh": "列車",
-            "en": "YAKUMO 9"
-          }
-        ],
-        "details": "新型 273 系「JR 特急やくも（Yakumo）」全面為【全車指定席】（無自由席）！持 JR Pass 7日券必須事先免費劃位再上車。（備註：同日早上米子➔安來與傍晚松江➔米子若搭普通車或特急スーパーおき免劃位；僅選搭特急やくも時須劃位）"
-      },
-      {
-        "id": "jr_d6_yakumo3",
-        "text": "【🔴 必須先劃位 (Pass免費)】Day 6 (1/17) 特急やくも 3 號 (米子 10:25 ➔ 出雲市 11:12)",
-        "checked": false,
-        "badge": "🔴 全車指定席",
-        "badgeType": "danger",
-        "enStations": [
-          {
-            "zh": "米子",
-            "en": "Yonago"
-          },
-          {
-            "zh": "出雲市",
-            "en": "Izumoshi"
-          },
-          {
-            "zh": "列車",
-            "en": "YAKUMO 3"
-          }
-        ],
-        "details": "Day 6 前往出雲大社搭乘「JR 特急やくも 3 號（出雲市行）」，為【全車指定席】（無自由席），車程 47 分鐘。持 JR Pass 7日券必須事先免費劃位領取指定席券！"
-      },
-      {
-        "id": "jr_d13_yakumo7",
-        "text": "【🔴 必須先劃位 (自費)】Day 13 (1/24) 特急やくも 7 號 (岡山 10:13 ➔ 備中高梁 10:47)",
-        "checked": false,
-        "badge": "🔴 全車指定席(自費)",
-        "badgeType": "danger",
-        "enStations": [
-          {
-            "zh": "福山",
-            "en": "Fukuyama"
-          },
-          {
-            "zh": "岡山",
-            "en": "Okayama"
-          },
-          {
-            "zh": "備中高梁",
-            "en": "Bitchu-Takahashi"
-          },
-          {
-            "zh": "列車",
-            "en": "YAKUMO 7"
-          }
-        ],
-        "details": "Day 13 實際行程為福山➔岡山➔備中高梁：\n• 前段 09:41 福山 ➔ 09:57 岡山（JR山陽新幹線 のぞみ 12 號）：🟢 買自由席（1,760 円）免劃位。\n• 後段 10:13 岡山（2番線發）➔ 10:47 備中高梁（JR 特急やくも 7 號・出雲市行）：🔴 為【全車指定席】（無自由席）！此日非 Pass 天數，須自費購買指定席特急券（1,290 円）＋乘車券劃位上車。"
-      },
-      {
-        "id": "jr_d4_matsukaze13",
-        "text": "【🟡 建議先劃位 (Pass免費)】Day 4 (1/15) 特急スーパーまつかぜ 13 號 (鳥取 20:50 ➔ 米子 21:54)",
-        "checked": false,
-        "badge": "🟡 建議Pass劃位",
-        "badgeType": "suggest",
-        "enStations": [
-          {
-            "zh": "鳥取",
-            "en": "Tottori"
-          },
-          {
-            "zh": "米子",
-            "en": "Yonago"
-          },
-          {
-            "zh": "列車",
-            "en": "SUPER MATSUKAZE 13"
-          }
-        ],
-        "details": "Day 4 晚間自天橋立返米子（15:21 天橋立➔16:36 豐岡➔17:29 濱坂➔20:02 鳥取，前段皆普通車免劃位），末段「20:50 鳥取 ➔ 21:54 米子」為特急スーパーまつかぜ 13 號（僅 2 節車廂，設自由席與指定席），強烈建議持 JR Pass 免費劃指定席（亦可坐自由席）。\n※ 註：當日早上 07:06 城崎溫泉➔豐岡➔天橋立為普通車免劃位；若改搭 07:13「特急はまかぜ 2 號（Kinosakionsen ➔ Toyooka）」則為全車指定席須先劃位。"
-      },
-      {
-        "id": "jr_d6_oki5",
-        "text": "【🟡 建議先劃位 (Pass免費)】Day 6 (1/17) 特急スーパーおき 5 號 (出雲市 15:48 ➔ 益田 17:36)",
-        "checked": false,
-        "badge": "🟡 建議Pass劃位",
-        "badgeType": "suggest",
-        "enStations": [
-          {
-            "zh": "出雲市",
-            "en": "Izumoshi"
-          },
-          {
-            "zh": "益田",
-            "en": "Masuda"
-          },
-          {
-            "zh": "列車",
-            "en": "SUPER OKI 5"
-          }
-        ],
-        "details": "Day 6 下午自出雲市直達益田（車程近 2 小時免換車），「JR 特急スーパーおき 5 號（新山口行）」僅 2 節車廂（1號車指定席、2號車自由席），強烈建議持 JR Pass 免費劃指定席確保長途舒適座位！（備案：17:16 特急スーパーまつかぜ 7 號）"
-      },
-      {
-        "id": "jr_d9_nozomi34",
-        "text": "【🟡 建議先劃位 (Pass免費)】Day 9 (1/20) 山陽新幹線 のぞみ 34 號 (新山口 14:11 ➔ 廣島 14:42)",
-        "checked": false,
-        "badge": "🟡 Pass免費劃位",
-        "badgeType": "suggest",
-        "enStations": [
-          {
-            "zh": "新山口",
-            "en": "Shin-Yamaguchi"
-          },
-          {
-            "zh": "廣島",
-            "en": "Hiroshima"
-          },
-          {
-            "zh": "列車",
-            "en": "NOZOMI 34"
-          }
-        ],
-        "details": "Day 9（JR Pass 最後適用日）山口 13:33➔新山口 13:59（普通車免劃位）➔「14:11 新山口 ➔ 14:42 廣島（山陽新幹線 のぞみ 34 號）」➔ 15:00 廣島➔15:49 岩國（普通車免劃位）。JR 山陽&山陰 7 日 Pass 可免費搭のぞみ號，建議先免費劃指定席（或直接搭 1~2 號車自由席）。"
-      },
-      {
-        "id": "jr_d8_kodama956",
-        "text": "【🟢 自由席免劃位 / 可免費劃位】Day 8 (1/19) 山陽新幹線 こだま 956 號 (新下關 14:17 ➔ 新山口 14:39)",
-        "checked": false,
-        "badge": "🟢 自由席可直搭",
-        "badgeType": "info",
-        "enStations": [
-          {
-            "zh": "新下關",
-            "en": "Shin-Shimonoseki"
-          },
-          {
-            "zh": "新山口",
-            "en": "Shin-Yamaguchi"
-          },
-          {
-            "zh": "列車",
-            "en": "KODAMA 956"
-          }
-        ],
-        "details": "Day 8 長門古市➔小串➔幡生➔新下關與新山口➔防府往返皆為普通車免劃位；中段「14:17 新下關 ➔ 14:39 新山口（山陽新幹線 こだま 956 號）」設自由席，持 JR Pass 可直接搭自由席免劃位，亦可免費劃指定席。"
-      },
-      {
-        "id": "jr_d12_nozomi28",
-        "text": "【🟢 自由席免劃位 (自費)】Day 12 (1/23) 山陽新幹線 のぞみ 28 號 (廣島 13:18 ➔ 福山 13:41)",
-        "checked": false,
-        "badge": "🟢 自由席可直搭",
-        "badgeType": "info",
-        "enStations": [
-          {
-            "zh": "廣島",
-            "en": "Hiroshima"
-          },
-          {
-            "zh": "福山",
-            "en": "Fukuyama"
-          },
-          {
-            "zh": "列車",
-            "en": "NOZOMI 28"
-          }
-        ],
-        "details": "Day 12 非 Pass 天數，13:18 廣島 ➔ 13:41 福山「JR 山陽新幹線 のぞみ 28 號（東京行）」，乘車券 1,980 円＋自由席 2,530 円＝合計 4,510 円。第 1~2 號車為自由席，買自由席票免劃位直接上車！（⚠️ 若帶長寬高合計超過 160cm 特大行李，須改買指定席劃特大荷物席）"
-      },
       {
         "id": "jr_d2_tsuyama_tottori",
         "text": "【🟢 免劃位 (普通車)｜僅備案特急須劃位】Day 2 (1/13) 岡山 ➔ 津山 ➔ 智頭 ➔ 鳥取",
@@ -5343,6 +5435,186 @@ const HOTELS_DATA = [
           }
         ],
         "details": "依實際 Day 2 行程（非 Pass 天數）：\n• 岡山 13:05 ➔ 津山 14:14（JR 津山線快速ことぶき，¥1,170）：🟢 全車自由席免劃位。\n• 津山 16:38 ➔ 智頭 ➔ 鳥取 19:07（或 15:13➔18:12 JR 因美線普通車，¥1,520）：🟢 全車自由席免劃位！\n※ 僅若提早搭 15:13 並於【智頭站 (Chizu)】改轉「特急スーパーいなば (SUPER INABA)」（¥3,010）才屬全車指定席須先購票劃位。"
+      },
+      {
+        "id": "jr_d4_matsukaze13",
+        "text": "【🟡 建議先劃位 (Pass免費)】Day 4 (1/15) 特急スーパーまつかぜ 13 號 (鳥取 20:50 ➔ 米子 21:54)",
+        "checked": false,
+        "badge": "🟡 建議Pass劃位",
+        "badgeType": "suggest",
+        "enStations": [
+          {
+            "zh": "鳥取",
+            "en": "Tottori"
+          },
+          {
+            "zh": "米子",
+            "en": "Yonago"
+          },
+          {
+            "zh": "列車",
+            "en": "SUPER MATSUKAZE 13"
+          }
+        ],
+        "details": "⏰ 官網開放時間：12/15 (台灣 09:00) 開放劃位（乘車日 1 個月前日本 10:00）。\nDay 4 晚間自天橋立返米子（15:21 天橋立➔16:36 豐岡➔17:29 濱坂➔20:02 鳥取，前段皆普通車免劃位），末段「20:50 鳥取 ➔ 21:54 米子」為特急スーパーまつかぜ 13 號（僅 2 節車廂，設自由席與指定席），強烈建議持 JR Pass 免費劃指定席（亦可坐自由席）。\n※ 註：當日早上 07:06 城崎溫泉➔豐岡➔天橋立為普通車免劃位；若改搭 07:13「特急はまかぜ 2 號（Kinosakionsen ➔ Toyooka）」則為全車指定席須先劃位。"
+      },
+      {
+        "id": "jr_d5_yakumo9",
+        "text": "【🔴 必須先劃位 (Pass免費)】Day 5 (1/16) 特急やくも 9 號 (安來 13:34 ➔ 松江 13:48)",
+        "checked": false,
+        "badge": "🔴 全車指定席",
+        "badgeType": "danger",
+        "enStations": [
+          {
+            "zh": "安來",
+            "en": "Yasugi"
+          },
+          {
+            "zh": "松江",
+            "en": "Matsue"
+          },
+          {
+            "zh": "列車",
+            "en": "YAKUMO 9"
+          }
+        ],
+        "details": "⏰ 官網開放時間：12/16 (台灣 09:00) 開放劃位（乘車日 1 個月前日本 10:00）。\n新型 273 系「JR 特急やくも（Yakumo）」全面為【全車指定席】（無自由席）！持 JR Pass 7日券必須事先免費劃位再上車。（備註：同日早上米子➔安來與傍晚松江➔米子若搭普通車或特急スーパーおき免劃位；僅選搭特急やくも時須劃位）"
+      },
+      {
+        "id": "jr_d6_yakumo3",
+        "text": "【🔴 必須先劃位 (Pass免費)】Day 6 (1/17) 特急やくも 3 號 (米子 10:25 ➔ 出雲市 11:12)",
+        "checked": false,
+        "badge": "🔴 全車指定席",
+        "badgeType": "danger",
+        "enStations": [
+          {
+            "zh": "米子",
+            "en": "Yonago"
+          },
+          {
+            "zh": "出雲市",
+            "en": "Izumoshi"
+          },
+          {
+            "zh": "列車",
+            "en": "YAKUMO 3"
+          }
+        ],
+        "details": "⏰ 官網開放時間：12/17 (台灣 09:00) 開放劃位（乘車日 1 個月前日本 10:00）。\nDay 6 前往出雲大社搭乘「JR 特急やくも 3 號（出雲市行）」，為【全車指定席】（無自由席），車程 47 分鐘。持 JR Pass 7日券必須事先免費劃位領取指定席券！"
+      },
+      {
+        "id": "jr_d6_oki5",
+        "text": "【🟡 建議先劃位 (Pass免費)】Day 6 (1/17) 特急スーパーおき 5 號 (出雲市 15:48 ➔ 益田 17:36)",
+        "checked": false,
+        "badge": "🟡 建議Pass劃位",
+        "badgeType": "suggest",
+        "enStations": [
+          {
+            "zh": "出雲市",
+            "en": "Izumoshi"
+          },
+          {
+            "zh": "益田",
+            "en": "Masuda"
+          },
+          {
+            "zh": "列車",
+            "en": "SUPER OKI 5"
+          }
+        ],
+        "details": "⏰ 官網開放時間：12/17 (台灣 09:00) 開放劃位（乘車日 1 個月前日本 10:00）。\nDay 6 下午自出雲市直達益田（車程近 2 小時免換車），「JR 特急スーパーおき 5 號（新山口行）」僅 2 節車廂（1號車指定席、2號車自由席），強烈建議持 JR Pass 免費劃指定席確保長途舒適座位！（備案：17:16 特急スーパーまつかぜ 7 號）"
+      },
+      {
+        "id": "jr_d8_kodama956",
+        "text": "【🟢 自由席免劃位 / 可免費劃位】Day 8 (1/19) 山陽新幹線 こだま 956 號 (新下關 14:17 ➔ 新山口 14:39)",
+        "checked": false,
+        "badge": "🟢 自由席可直搭",
+        "badgeType": "info",
+        "enStations": [
+          {
+            "zh": "新下關",
+            "en": "Shin-Shimonoseki"
+          },
+          {
+            "zh": "新山口",
+            "en": "Shin-Yamaguchi"
+          },
+          {
+            "zh": "列車",
+            "en": "KODAMA 956"
+          }
+        ],
+        "details": "⏰ 官網開放時間：12/19 (台灣 09:00) 開放劃位（乘車日 1 個月前日本 10:00）。\nDay 8 長門古市➔小串➔幡生➔新下關與新山口➔防府往返皆為普通車免劃位；中段「14:17 新下關 ➔ 14:39 新山口（山陽新幹線 こだま 956 號）」設自由席，持 JR Pass 可直接搭自由席免劃位，亦可免費劃指定席。"
+      },
+      {
+        "id": "jr_d9_nozomi34",
+        "text": "【🟡 建議先劃位 (Pass免費)】Day 9 (1/20) 山陽新幹線 のぞみ 34 號 (新山口 14:11 ➔ 廣島 14:42)",
+        "checked": false,
+        "badge": "🟡 Pass免費劃位",
+        "badgeType": "suggest",
+        "enStations": [
+          {
+            "zh": "新山口",
+            "en": "Shin-Yamaguchi"
+          },
+          {
+            "zh": "廣島",
+            "en": "Hiroshima"
+          },
+          {
+            "zh": "列車",
+            "en": "NOZOMI 34"
+          }
+        ],
+        "details": "⏰ 官網開放時間：12/20 (台灣 09:00) 開放劃位（乘車日 1 個月前日本 10:00）。\nDay 9（JR Pass 最後適用日）山口 13:33➔新山口 13:59（普通車免劃位）➔「14:11 新山口 ➔ 14:42 廣島（山陽新幹線 のぞみ 34 號）」➔ 15:00 廣島➔15:49 岩國（普通車免劃位）。JR 山陽&山陰 7 日 Pass 可免費搭のぞみ號，建議先免費劃指定席（或直接搭 1~2 號車自由席）。"
+      },
+      {
+        "id": "jr_d12_nozomi28",
+        "text": "【🟢 自由席免劃位 (自費)】Day 12 (1/23) 山陽新幹線 のぞみ 28 號 (廣島 13:18 ➔ 福山 13:41)",
+        "checked": false,
+        "badge": "🟢 自由席可直搭",
+        "badgeType": "info",
+        "enStations": [
+          {
+            "zh": "廣島",
+            "en": "Hiroshima"
+          },
+          {
+            "zh": "福山",
+            "en": "Fukuyama"
+          },
+          {
+            "zh": "列車",
+            "en": "NOZOMI 28"
+          }
+        ],
+        "details": "⏰ 官網開放時間：12/23 (台灣 09:00) 開放購票/劃位（乘車日 1 個月前日本 10:00）。\nDay 12 非 Pass 天數，13:18 廣島 ➔ 13:41 福山「JR 山陽新幹線 のぞみ 28 號（東京行）」，乘車券 1,980 円＋自由席 2,530 円＝合計 4,510 円。第 1~2 號車為自由席，買自由席票免劃位直接上車！（⚠️ 若帶長寬高合計超過 160cm 特大行李，須改買指定席劃特大荷物席）"
+      },
+      {
+        "id": "jr_d13_yakumo7",
+        "text": "【🔴 必須先劃位 (自費)】Day 13 (1/24) 特急やくも 7 號 (岡山 10:13 ➔ 備中高梁 10:47)",
+        "checked": false,
+        "badge": "🔴 全車指定席(自費)",
+        "badgeType": "danger",
+        "enStations": [
+          {
+            "zh": "福山",
+            "en": "Fukuyama"
+          },
+          {
+            "zh": "岡山",
+            "en": "Okayama"
+          },
+          {
+            "zh": "備中高梁",
+            "en": "Bitchu-Takahashi"
+          },
+          {
+            "zh": "列車",
+            "en": "YAKUMO 7"
+          }
+        ],
+        "details": "⏰ 官網開放時間：12/24 (台灣 09:00) 開放購票/劃位（乘車日 1 個月前日本 10:00）。\nDay 13 實際行程為福山➔岡山➔備中高梁：\n• 前段 09:41 福山 ➔ 09:57 岡山（JR山陽新幹線 のぞみ 12 號）：🟢 買自由席（1,760 円）免劃位。\n• 後段 10:13 岡山（2番線發）➔ 10:47 備中高梁（JR 特急やくも 7 號・出雲市行）：🔴 為【全車指定席】（無自由席）！此日非 Pass 天數，須自費購買指定席特急券（1,290 円）＋乘車券劃位上車。"
       },
       {
         "id": "jr_all_local",
@@ -5438,6 +5710,15 @@ const HOTELS_DATA = [
         "badge": "✅ 已預訂",
         "badgeType": "pass",
         "pickup": "領取車票需要「結帳信用卡」正本 ＋「認證編號（4碼）」：生日 ＋ 護照正本（於 JR 岡山站綠色售票機或窗口領取）"
+      },
+      {
+        "id": "c4_tango",
+        "text": "丹後天橋立・伊根 2 日周遊券（已於 KKday 購入・手機電子票）",
+        "checked": true,
+        "badge": "✅ 已購入",
+        "badgeType": "pass",
+        "useDate": "2027/01/15 (五)【Day 4】",
+        "pickup": "當天抵天橋立棧橋上船前再點開 KKday App 啟用電子票（切勿提前誤按，需連網出示動態畫面）"
       },
       {
         "id": "c5",
@@ -5675,14 +5956,6 @@ const HOTELS_DATA = [
         url: 'https://tabelog.com/tw/yamaguchi/A3501/A350101/35010107/',
         urlText: 'Tabelog・口福至福'
       },
-      'shabujin': {
-        keywords: ['しゃぶ仁', 'ShabuJin'],
-        name: 'しゃぶ仁',
-        mapQuery: 'しゃぶ仁 山口県岩国市麻里布町3-12-13',
-        phone: '0827-23-4488',
-        url: 'https://shokudouen.jp/',
-        urlText: '官方網站（道仁集團）'
-      },
       'mikotoya': {
         keywords: ['みこと屋', 'Mikotoya'],
         name: 'みこと屋',
@@ -5696,22 +5969,22 @@ const HOTELS_DATA = [
         name: 'ひろしま八雲',
         mapQuery: 'ひろしま八雲 広島県広島市中区富士見町4-9',
         phone: '082-244-1551',
-        url: 'https://www.tablecheck.com/shops/hiroshima-yakumo/reserve',
+        url: 'https://www.tablecheck.com/shops/hyagumo/reserve',
         urlText: 'TableCheck 官方預約'
       },
-      'bisai': {
-        keywords: ['備彩', '鉄板焼 備彩'],
-        name: '鉄板焼 備彩',
-        mapQuery: '鉄板焼 備彩 ホテルグランヴィア岡山',
-        phone: '086-233-3138',
-        url: 'https://jrwest-hotels.jp/tw/granvia-okayama/restaurant/bisai/',
-        urlText: '官網線上預訂'
+      'kuya': {
+        keywords: ['TEPPAN・KU-YA', 'KU-YA', 'クウヤ', '備彩'],
+        name: 'TEPPAN・KU-YA',
+        mapQuery: 'TEPPAN KU-YA 岡山県岡山市北区野田屋町1-1-17',
+        phone: '086-224-8880',
+        url: 'https://r.gnavi.co.jp/8vmm2pk70000/',
+        urlText: 'ぐるなび 線上預約'
       },
       'tsubomi': {
         keywords: ['鉄板焼 蕾', 'つぼみ'],
         name: '鉄板焼 蕾',
         mapQuery: '鉄板焼 蕾 鳥取県鳥取市末広温泉町753',
-        phone: '0857-50-1798',
+        phone: '0857-20-1139',
         url: 'https://teppan-tsubomi.com/',
         urlText: '官網線上預約席位'
       },
@@ -5855,11 +6128,10 @@ const HOTELS_DATA = [
       const item = step.item || '';
       const details = step.details || '';
 
-      // 1. KNOWN_DINING_PLACES 匹配
+      // 1a. KNOWN_DINING_PLACES 優先匹配步驟標題 (避免內文順口提到他店而被誤抓)
       for (const key in KNOWN_DINING_PLACES) {
         const place = KNOWN_DINING_PLACES[key];
-        const match = place.keywords.some(kw => item.includes(kw) || details.includes(kw));
-        if (match) {
+        if (place.keywords.some(kw => item.includes(kw))) {
           return {
             name: place.name,
             mapUrl: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place.mapQuery),
@@ -5867,6 +6139,22 @@ const HOTELS_DATA = [
             url: place.url,
             urlText: place.urlText
           };
+        }
+      }
+      // 1b. 若標題未命中且無指定 mapQuery，僅於餐飲/採買類步驟才退回內文匹配（避免景點誤抓下一站餐廳）
+      const isDiningOrShopStep = /美食|午餐|晚餐|名菓|晚宴|採買|採購|茶屋|居酒屋|割烹|餐廳|🍽️|🍓|🛒/.test(item + (step.mode || ''));
+      if (!step.mapQuery && isDiningOrShopStep) {
+        for (const key in KNOWN_DINING_PLACES) {
+          const place = KNOWN_DINING_PLACES[key];
+          if (place.keywords.some(kw => details.includes(kw))) {
+            return {
+              name: place.name,
+              mapUrl: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place.mapQuery),
+              phone: place.phone,
+              url: place.url,
+              urlText: place.urlText
+            };
+          }
         }
       }
 
@@ -5935,6 +6223,10 @@ const HOTELS_DATA = [
         const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(cleanQuery);
         return `${prefix}${addrText} <a href="${mapUrl}" target="_blank" rel="noopener noreferrer" class="btn-map-inline" title="開啟 Google 地圖精準導航">🗺️ 地圖導航</a>`;
       });
+      // 突顯票券來源標籤（KKday 青綠色 / JR-WEST 深藍色 / Klook 橘色）
+      safe = safe.replace(/(🎫?【[^】]*KKday[^】]*】)([^\n<]*)/g, '<span class="ticket-src-kkday">$1</span><span class="ticket-src-kkday-text">$2</span>');
+      safe = safe.replace(/(🎫?【[^】]*JR 山陽[^】]*】)([^\n<]*)/g, '<span class="ticket-src-jrwest">$1</span><span class="ticket-src-jrwest-text">$2</span>');
+      safe = safe.replace(/(🎫?【[^】]*Klook[^】]*】)/g, '<span class="ticket-src-klook">$1</span>');
       return safe.replace(/\n/g, '<br>');
     }
 
@@ -6188,7 +6480,8 @@ const HOTELS_DATA = [
         let costHtml = '';
         if (step.cost && step.cost !== '-') {
           const isPass = step.cost.includes('Pass免費') || step.cost.includes('Pass 全額') || step.cost.includes('Pass 全包');
-          const costClass = isPass ? 'cost-pass' : (step.cost.includes('自費') ? 'cost-self' : 'cost-pass');
+          const isKKday = step.cost.includes('KKday') || step.cost.includes('丹後天橋立伊根');
+          const costClass = isKKday ? 'cost-kkday' : (isPass ? 'cost-pass' : (step.cost.includes('自費') ? 'cost-self' : 'cost-pass'));
           costHtml = `<span class="step-cost-badge ${costClass}">${escapeHtml(step.cost)}</span>`;
         }
 
@@ -6491,39 +6784,24 @@ const HOTELS_DATA = [
         id: 'res_d8_shin_yamaguchi_koufukushifuku',
         category: 'restaurant',
         dayNumber: 8,
-        dayText: 'Day 8 晚餐 (2027/01/19)',
+        dayText: 'Day 8 晚餐 (2027/01/19 20:00 ⏳Klook代訂中)',
         title: '口福至福 (こうふくしふく・新山口站前海味旬彩名店)',
-        location: '山口縣山口市小郡高砂町4-36 オアシスビル 1F (新山口站新幹線口步行 4 分)',
+        location: '山口縣山口市小郡高砂町4-36 オアシスビル 1F (Workman Plus 步行 3 分)',
         mapQuery: '口福至福 山口県山口市小郡高砂町4-36',
         highlights: '山口近海鮮魚刺身盛合、長州赤雞、見蘭牛、下關河豚唐揚、山口代表地酒（獺祭/東洋美人/雁木/貴）',
         phone: '083-976-8888',
-        url: 'https://tabelog.com/tw/yamaguchi/A3501/A350101/35010107/',
-        urlText: 'Tabelog・口福至福 (3.5+ 高分名店)',
-        needAdvance: '強烈建議事先預約（營業時間 17:30～24:00，週二正常營業）',
-        tips: '【行程 Day 8 Step 8】17:35 抵新山口 Comfort Hotel Check-in 後步行前往晚酌。步行 3 分鐘即達 Workman Plus 山口小郡店（注意 20:00 打烊，亦可先採購再悠閒用餐）。'
-      },
-            // 🍽️ 岩國晚餐：しゃぶ仁 (ShabuJin)
-      {
-        id: 'res_d9_iwakuni_shabujin',
-        category: 'restaurant',
-        dayNumber: 9,
-        dayText: 'Day 9 晚餐 (2027/01/20)',
-        title: 'しゃぶ仁 (ShabuJin・黑毛和牛涮涮鍋 ＆ 釜飯名店)',
-        location: '山口縣岩國市麻里布町3-12-13 (JR 岩國站西口步行 5 分)',
-        mapQuery: 'しゃぶ仁 山口県岩国市麻里布町3-12-13',
-        highlights: '頂級黑毛和牛/山形豚涮涮鍋、特製一番高湯現炊釜飯、道仁餐飲集團人氣包廂名店',
-        phone: '0827-23-4488',
-        url: 'https://shokudouen.jp/',
-        urlText: '官方網站（道仁集團）',
-        needAdvance: '需事先預約（⚠️ 提醒：店家定休日為週三，1/20 適逢週三需提前電洽確認營業狀態）',
-        tips: '【行程 Day 9 Step 8】15:49 抵岩國站前飯店 Check-in 後步行 5 分鐘前往。若遇週三定休，備案為步行 2 分鐘之道仁集團旗艦燒肉「食道園 麻里布本店」（0827-22-2989）。'
+        url: 'https://www.hotpepper.jp/strJ001206683/',
+        urlText: 'HotPepper・口福至福資訊',
+        needAdvance: '⏳ 已交由 Klook (145375) 代訂 2027/01/19 (火) 20:00（席のみ予約），等待確認',
+        defaultMemo: '⏳ 已透過 Klook (145375) 送單代訂 2027/01/19 (火) 20:00 席のみ（先逛 Workman Plus 再用餐・待確認）',
+        tips: '【行程 Day 8 Step 10】17:45 先 Check-in Comfort Hotel 領取行李 ➔ 18:15~19:50 先逛 20:00 打烊的 Workman Plus ➔ 步行 3 分鐘準時 20:00 入座享用（營業至 24:00）。'
       },
             // 🍽️ 宮島午餐：みこと屋 (Mikotoya)
       {
         id: 'res_d10_miyajima_mikotoya',
         category: 'restaurant',
         dayNumber: 10,
-        dayText: 'Day 10 午餐 (2027/01/21)',
+        dayText: 'Day 10 午餐 (2027/01/21 13:00 ⏳Klook代訂中)',
         title: 'みこと屋 (Mikotoya・宮島黃金穴子重 ＆ 酥炸牡蠣)',
         location: '廣島縣廿日市市宮島町785 (宮島棧橋步行 7 分・町家通古街旁)',
         mapQuery: 'みこと屋 広島県廿日市市宮島町785',
@@ -6531,8 +6809,9 @@ const HOTELS_DATA = [
         phone: '0829-30-7657',
         url: 'https://www.instagram.com/mikotoya1122/',
         urlText: '官方 Instagram (@mikotoya1122)',
-        needAdvance: '強烈建議事先電話預約（主廚一人掌廚，午餐 11:00~14:30，L.O. 13:30）',
-        tips: '【行程 Day 10 Step 6】12:40 搭乘渡輪抵達宮島棧橋後步行前往，建議預約 12:45~13:00。用畢出門步行 3 分鐘直達嚴島神社與海上大鳥居。'
+        needAdvance: '⏳ 已交由 Klook (145375) 代訂 2027/01/21 (木) 13:00（現金結帳），等待確認',
+        defaultMemo: '⏳ 已透過 Klook (145375) 送單代訂 2027/01/21 (木) 13:00（現金結帳・待確認）',
+        tips: '【行程 Day 10 Step 6】12:40 搭乘渡輪抵達宮島棧橋後步行前往，13:00 入座享用（L.O. 13:30，現金のみ）。用畢出門步行 3 分鐘直達嚴島神社與海上大鳥居。'
       },
             // 🍽️ 廣島晚餐：ひろしま八雲 (Hiroshima Yakumo)
       {
@@ -6545,7 +6824,7 @@ const HOTELS_DATA = [
         mapQuery: 'ひろしま八雲 広島県広島市中区富士見町4-9',
         highlights: '名物「すすぎ鍋」（女將桌邊現涮廣島牛＋3日熟成秘傳胡麻胡桃醬）、瀨戶內冬牡蠣與旬魚會席、全包廂',
         phone: '082-244-1551',
-        url: 'https://www.tablecheck.com/shops/hiroshima-yakumo/reserve',
+        url: 'https://www.tablecheck.com/shops/hyagumo/reserve',
         urlText: 'TableCheck 官方線上預約',
         needAdvance: '強烈建議事先線上或電話預約（推薦預約 18:00 或 18:30 包廂席位）',
         tips: '【行程 Day 10 Step 11】宮島返廣島入住格蘭比亞稍作休息後，於飯店門口搭計程車約 8~10 分鐘直達餐廳，享受頂級專人桌邊涮涮鍋晚宴。'
@@ -6555,46 +6834,50 @@ const HOTELS_DATA = [
         id: 'res_d1_okayama_bisai',
         category: 'restaurant',
         dayNumber: 1,
-        dayText: 'Day 1 晚餐 (2027/01/12)',
-        title: '鉄板焼 備彩 (岡山格蘭比亞 2F・千屋牛頂級鐵板燒)',
-        location: 'JR 岡山站直結 格蘭比亞大飯店 2F',
-        mapQuery: '鉄板焼 備彩 ホテルグランヴィア岡山',
-        highlights: '日本最古老血統「岡山千屋牛」鐵板燒晚宴、活鮑魚與時令旬彩',
-        phone: '086-233-3138',
-        url: 'https://jrwest-hotels.jp/tw/granvia-okayama/restaurant/bisai/',
-        urlText: '官網線上預訂',
-        needAdvance: '強烈建議出發前 1 個月官網預約',
-        tips: '【行程 Day 1 Step 4】千屋牛為珍稀日本蔓牛始祖，席位極少，建議及早預約 18:00 晚宴席位。'
+        dayText: 'Day 1 晚餐 (2027/01/12 18:30 ✅已預約)',
+        title: 'TEPPAN・KU-YA ～テッパンクウヤ～ (岡山千屋牛鐵板燒)',
+        location: '岡山県岡山市北区野田屋町1-1-17 (JR 岡山站東口步行約 10 分)',
+        mapQuery: 'TEPPAN KU-YA 岡山県岡山市北区野田屋町1-1-17',
+        highlights: '日本最古老蔓牛血統「岡山千屋牛」鐵板牛排、瀨戶內海鮮、招牌創作章魚燒',
+        phone: '086-224-8880',
+        url: 'https://r.gnavi.co.jp/8vmm2pk70000/',
+        urlText: '樂天ぐるなび 頁面',
+        needAdvance: '✅ 已預訂：2027/01/12 (火) 18:30（未付款・現場結帳）',
+        defaultBooked: true,
+        defaultMemo: '✅ 已預約 2027/01/12 (火) 18:30｜未付款（現場結帳）',
+        tips: '【行程 Day 1 Step 4】營業時間 18:00~22:00 (L.O. 21:00)，建議 18:15 從 VIA INN 岡山出發步行前往。'
       },
       {
         id: 'res_d2_tottori_tsubomi',
         category: 'restaurant',
         dayNumber: 2,
-        dayText: 'Day 2 晚餐 (2027/01/13)',
-        title: '鉄板焼 蕾 つぼみ (鳥取東伯和牛/大山土雞)',
-        location: '鳥取市末広温泉町753 (鳥取站步行 8 分)',
+        dayText: 'Day 2 晚餐 (2027/01/13 ⏳Klook代訂中)',
+        title: '鉄板焼 蕾 つぼみ (鳥取県産黒毛和牛ヒレ・鐵板燒)',
+        location: '鳥取県鳥取市末広温泉町753 かわとビル 2F (鳥取站步行 7 分)',
         mapQuery: '鉄板焼 蕾 鳥取県鳥取市末広温泉町753',
-        highlights: '鳥取在地最高品質東伯和牛菲力牛排、大山地雞、精緻預約制鐵板燒',
-        phone: '0857-50-1798',
+        highlights: '單點主打「鳥取県産黒毛和牛ヒレ（菲力牛排）」、厚切牛舌、大山土雞、鳥取猛者蝦',
+        phone: '0857-20-1139',
         url: 'https://teppan-tsubomi.com/',
-        urlText: '官網線上預約席位',
-        needAdvance: '預約制套餐，建議提前預約',
-        tips: '【行程 Day 2 Step 12】津山城後抵鳥取站飯店 Check-in，18:40 先至同條街上的甘味屋買冬季限定草莓大福（19:00打烊），19:00 步行2分鐘入座蕾享用東伯和牛晚宴。'
+        urlText: '官網資訊',
+        needAdvance: '⏳ 已交由 Klook (145375) 代訂送單（1/13 19:30・席のみ＋鳥取和牛菲力），等待確認',
+        defaultMemo: '⏳ 已透過 Klook (145375) 送單代訂 2027/01/13 19:30 席のみ＋詢問鳥取県産黒毛和牛ヒレ（待確認）',
+        tips: '【行程 Day 2 Step 11】搭津山 16:38 班次 19:07 抵鳥取站 Check-in，Klook 確認後即可標記完成預約。'
       },
       {
         id: 'res_d3_tottori_takumi',
         category: 'restaurant',
         dayNumber: 3,
-        dayText: 'Day 3 午餐 (2027/01/14)',
+        dayText: 'Day 3 午餐 (2027/01/14 12:00 ⏳Klook代訂中)',
         title: 'たくみ割烹店 (日本牛肉涮涮鍋元祖・鳥取和牛鍋)',
         location: '鳥取市栄町652 (JR 鳥取站北口步行 5 分)',
         mapQuery: 'たくみ割烹店 鳥取県鳥取市栄町652',
         highlights: '日本和牛涮涮鍋（しゃぶしゃぶ）發祥名店！鳥取民藝和牛鍋',
         phone: '0857-26-6355',
         url: 'https://www.tottori-mingei.jp/takumikappou.html',
-        urlText: '官網預約/店鋪資訊',
-        needAdvance: '建議提早 1~2 週預訂午餐時段',
-        tips: '【行程 Day 3 Step 5】觀光計程車結束後 12:05 享用，週三公休（Day 3 為週五正常營業），民藝陶器盛裝和牛涮涮鍋名氣極高。'
+        urlText: '官網資訊',
+        needAdvance: '⏳ 已交由 Klook (145375) 代訂 2027/01/14 (木) 12:00（觀光計程車直達門口），等待確認',
+        defaultMemo: '⏳ 已透過 Klook (145375) 送單代訂 2027/01/14 (木) 12:00（待確認）',
+        tips: '【行程 Day 3 Step 5】觀光計程車結束後 12:00 前直達門口下車（週三公休，Day 3 1/14 週四正常營業），餐後順路步行 3 分鐘至甘味屋買草莓大福，再回站搭 13:33 火車赴城崎溫泉。'
       },
       {
         id: 'res_d4_yonago_araiso',
@@ -6671,7 +6954,7 @@ const HOTELS_DATA = [
         url: '',
         urlText: '',
         cardImage: 'timetables/taxi_return_general.png',
-        cardImageTitle: '🚖 開啟通用指差溝通卡 (大字體出示司機)',
+        cardImageTitle: '🚖 開啟通用大字互動指差卡（可即時改回程時間）',
         needAdvance: '出示手機畫面即可手指溝通',
         tips: '【隨身指差神器】搭乘計程車前往無公車或偏遠景點時，於上車或下車時向司機出示此卡，司機可直接於手機畫面上指差回覆是否能預約接送與上車地點！'
       },
@@ -6679,7 +6962,7 @@ const HOTELS_DATA = [
       {
         id: 'taxi_d2_kinojo',
         cardImage: 'timetables/taxi_return_kinojo.png',
-        cardImageTitle: '🚖 開啟鬼之城回程指差小圖 (大字體出示司機)',
+        cardImageTitle: '🚖 開啟鬼之城大字互動指差卡（可即時改回程時間）',
         category: 'taxi',
         dayNumber: 2,
         dayText: 'Day 2 上午 (2027/01/13)',
@@ -6694,22 +6977,24 @@ const HOTELS_DATA = [
       },
       {
         id: 'taxi_d3_tottori_3hr',
+        cardImage: 'timetables/taxi_card_tottori.png',
+        cardImageTitle: '🚖 開啟鳥取觀光計程車大字互動卡（可改下車時間）',
         category: 'taxi',
         dayNumber: 3,
         dayText: 'Day 3 上午 (2027/01/14)',
-        title: '鳥取市 3 小時外國人觀光計程車 (路線 2)',
+        title: '鳥取市 3 小時外國人觀光計程車 (路線 2 ➔ 12:00 直達たくみ割烹店)',
         location: 'JR 鳥取站北口東側「鳥取市國際觀光客案內所」櫃台',
-        highlights: '外國遊客補助價：3 小時僅需 4,000 円/台 (一車最多載 4 人！)',
+        highlights: '外國遊客補助價：3 小時 4,000 円/台｜① 白兔神社 20 分 ➔ ② 鳥取砂丘 35 分 ➔ ③ 鳥取城跡 45 分 ➔ 12:00 前直達たくみ割烹店',
         phone: '0857-22-3318',
         url: 'https://www.torican.jp/',
         urlText: '鳥取市觀光推進機構指南',
-        needAdvance: '當日 09:00 案內所櫃檯現場登記',
-        tips: '【行程 Day 3 Step 1~4】09:00 登記路線 2：鳥取站 ➔ 白兔神社 (30分) ➔ 鳥取砂丘 (40分) ➔ 鳥取城跡 (45分)，司機各站等待，行李可放後車廂。'
+        needAdvance: '08:50 進案內所排第一組、09:00 受理登記（直接出示大字互動指差卡給司機）',
+        tips: '【行程 Day 3 Step 1~4】已定案方案 1：白兔神社(20分) ➔ 鳥取砂丘(35分) ➔ 鳥取城跡(45分) ➔ 12:00 前於たくみ割烹店門口下車！點擊下方指差卡可隨時修改下車時間。'
       },
       {
         id: 'taxi_d8_motonosumi',
         cardImage: 'timetables/taxi_return_motonosumi.png',
-        cardImageTitle: '🚖 開啟元乃隅神社回程指差小圖 (大字體出示司機)',
+        cardImageTitle: '🚖 開啟元乃隅大字互動指差卡（可即時改回程時間）',
         category: 'taxi',
         dayNumber: 8,
         dayText: 'Day 8 上午 (2027/01/19)',
@@ -6725,7 +7010,7 @@ const HOTELS_DATA = [
       {
         id: 'taxi_d13_bitchu_matsuyama',
         cardImage: 'timetables/taxi_return_bitchu.png',
-        cardImageTitle: '🚖 開啟備中松山城乘合計程車回程指差小圖 (大字體出示司機)',
+        cardImageTitle: '🚖 開啟備中松山城大字互動指差卡（可即時改回程時間）',
         category: 'taxi',
         dayNumber: 13,
         dayText: 'Day 13 上午 (2027/01/24)',
@@ -6760,6 +7045,12 @@ const HOTELS_DATA = [
         const savedCustom = localStorage.getItem(BOOKINGS_CUSTOM_KEY);
         if (savedCustom) customBookings = JSON.parse(savedCustom) || [];
       } catch (e) {}
+
+      // 同步 BOOKINGS_DEFAULT 中已確認預訂之項目與預設備註
+      BOOKINGS_DEFAULT.forEach(b => {
+        if (b.defaultBooked) bookedBookingIds.add(b.id);
+        if (b.defaultMemo && !bookingMemos[b.id]) bookingMemos[b.id] = b.defaultMemo;
+      });
     }
 
     function getAllBookings() {
@@ -7096,7 +7387,7 @@ const HOTELS_DATA = [
         </div>
         <div>
           ${cat.items.map((it, iIdx) => {
-            const hasMeta = it.location || it.price || it.content || it.details || it.pickup || (it.enStations && it.enStations.length) || (it.buyLinks && it.buyLinks.length);
+            const hasMeta = it.useDate || it.location || it.price || it.content || it.details || it.pickup || (it.enStations && it.enStations.length) || (it.buyLinks && it.buyLinks.length);
             let badgeClass = 'badge-info';
             if (it.badgeType === 'must' || it.badgeType === 'danger' || (it.badge && (it.badge.includes('必須') || it.badge.includes('🔴')))) badgeClass = 'badge-must';
             else if (it.badgeType === 'suggest' || (it.badge && (it.badge.includes('建議') || it.badge.includes('🟡')))) badgeClass = 'badge-suggest';
@@ -7114,6 +7405,7 @@ const HOTELS_DATA = [
                 </div>
                 ${hasMeta ? `
                   <div class="check-meta-box" onclick="event.stopPropagation()">
+                    ${it.useDate ? `<div class="check-meta-line" style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; padding:5px 8px; margin-bottom:5px;"><span class="check-meta-label" style="color:#1d4ed8;">🗓️ 使用日期：</span><span class="check-meta-val" style="color:#1e3a8a; font-weight:800;">${escapeHtml(it.useDate)}</span></div>` : ''}
                     ${it.pickup ? `<div class="check-meta-line" style="background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:6px 8px; margin-bottom:4px;"><span class="check-meta-label" style="color:#dc2626;">🎫 領票須知：</span><span class="check-meta-val" style="color:#991b1b; font-weight:800;">${escapeHtml(it.pickup)}</span></div>` : ''}
                     ${it.location ? `<div class="check-meta-line"><span class="check-meta-label">📍 購入地點：</span><span class="check-meta-val">${escapeHtml(it.location)}</span></div>` : ''}
                     ${it.price ? `<div class="check-meta-line"><span class="check-meta-label">💰 套票價錢：</span><span class="check-meta-val">${escapeHtml(it.price)}</span></div>` : ''}
@@ -7156,8 +7448,272 @@ const HOTELS_DATA = [
     
 
 
-    // 5. 圖片 Lightbox 彈窗
+    // 5. 🚕 互動計程車指差溝通卡 (大字體＋可即時修改回程/下車時間)
+    const TAXI_TIME_STORAGE_KEY = 'japan_2027_taxi_card_times_v1';
+    const TAXI_CARDS_CONFIG = {
+      tottori: {
+        title: '鳥取市 3時間 観光タクシー お願いカード',
+        timeLabel: '⏰ 希望下車時間：',
+        defaultTime: '12:00',
+        routeHead: '① ご希望コース ＆ 各スポット滞在時間（路線 2）',
+        routeHtml: `
+          <div style="display:flex; flex-direction:column; gap:8px; font-size:clamp(1.2rem, 4.2vw, 1.55rem); font-weight:900; color:#0f172a;">
+            <div>① 白兎神社：<span style="color:#1d4ed8;">約 20 分</span></div>
+            <div>② 鳥取砂丘：<span style="color:#1d4ed8;">約 35 分</span></div>
+            <div>③ 鳥取城跡・久松公園：<span style="color:#b91c1c;">約 45 分</span></div>
+          </div>
+        `,
+        mainHead: '② 最終下車場所・時間のお願い（給司機看）',
+        buildMainHtml: (jpTime) => `
+          <div class="taxi-jp-huge">
+            <span class="taxi-jp-time-highlight">${jpTime}</span> までに、<br>
+            「たくみ割烹店」の目の前で<br>
+            降ろしていただけますでしょうか？
+          </div>
+          <div class="taxi-jp-sub">住所：鳥取市栄町652（鳥取駅北口すぐ・TEL 0857-26-6355）</div>
+        `,
+        noteHead: '',
+        noteHtml: '',
+        buildZh: (t) => `【中文對照】① 白兔神社約 20 分 → ② 鳥取砂丘約 35 分 → ③ 鳥取城跡約 45 分。最後請於 ${t} 前直接放我們在「たくみ割烹店（鳥取市榮町652）」門口下車，謝謝！`,
+        replies: [
+          { cls: 'ok', text: '⭕ はい、大丈夫です<br><span style="font-size:0.82rem;">(可以・沒問題)</span>' },
+          { cls: 'warn', text: '🕐 少し調整が必要<br><span style="font-size:0.82rem;">(時間需微調)</span>' }
+        ]
+      },
+      kinojo: {
+        title: '鬼ノ城 帰りタクシー 予約カード（JR総社駅行き）',
+        timeLabel: '⏰ 回程接送時間：',
+        defaultTime: '10:30',
+        routeHead: '① 目的地（回程前往）',
+        routeJp: '鬼城山ビジターセンター駐車場 ➔ JR 総社駅',
+        mainHead: '② 帰りのお迎えをお願いできますか？（給司機看）',
+        buildMainHtml: (jpTime) => `
+          <div class="taxi-jp-huge">
+            帰りのタクシーを予約したいです。<br>
+            <span class="taxi-jp-time-highlight">${jpTime}</span> に<br>
+            「鬼城山ビジターセンター駐車場」へ迎えに来ていただき、<br>
+            <strong>JR総社駅</strong>までお願いできますか？
+          </div>
+        `,
+        noteHead: '③ 乗車場所の確認（確認上車點）',
+        noteHtml: `
+          <div class="taxi-jp-sub" style="margin-top:0;">
+            降ろしていただいた <strong>同じ駐車場</strong> で待っていれば大丈夫でしょうか？
+          </div>
+        `,
+        buildZh: (t) => `【中文對照】想預約回程計程車：請問可以於 ${t} 到「鬼城山遊客中心停車場」接我們回 JR 總社站嗎？我們在剛剛下車的同一個停車場等就可以了嗎？`,
+        replies: [
+          { cls: 'ok', text: '⭕ はい、迎えに来ます<br><span style="font-size:0.82rem;">(好・我會來接)</span>' },
+          { cls: 'warn', text: '📍 ここで待ってください<br><span style="font-size:0.82rem;">(請在此處等候)</span>' },
+          { cls: 'no', text: '❌ 予約できません<br><span style="font-size:0.82rem;">(無法預約)</span>' }
+        ]
+      },
+      motonosumi: {
+        title: '元乃隅神社 帰りタクシー 予約カード（JR長門古市駅行き）',
+        timeLabel: '⏰ 回程接送時間：',
+        defaultTime: '11:35',
+        routeHead: '① 目的地（銜接 12:09 電車）',
+        routeJp: '元乃隅神社 駐車場 ➔ JR 長門古市駅',
+        mainHead: '② 帰りのお迎えをお願いできますか？（給司機看）',
+        buildMainHtml: (jpTime) => `
+          <div class="taxi-jp-huge">
+            帰りのタクシーをお願いしたいです。<br>
+            <span class="taxi-jp-time-highlight">${jpTime}</span> に<br>
+            「元乃隅神社 駐車場」へ迎えに来ていただき、<br>
+            <strong>JR長門古市駅</strong>までお願いできますか？
+          </div>
+          <div class="taxi-jp-warn">※ 12時09分発のJR電車に乗る予定です。</div>
+        `,
+        noteHead: '③ 乗車場所の確認',
+        noteHtml: `
+          <div class="taxi-jp-sub" style="margin-top:0;">
+            降りた駐車場（第一駐車場）でお待ちしていればよろしいでしょうか？
+          </div>
+        `,
+        buildZh: (t) => `【中文對照】想預約回程計程車：請問可以於 ${t} 到元乃隅神社停車場接我們回 JR 長門古市站嗎？（預計搭乘 12:09 JR 電車）`,
+        replies: [
+          { cls: 'ok', text: '⭕ はい、迎えに来ます<br><span style="font-size:0.82rem;">(好・我會來接)</span>' },
+          { cls: 'warn', text: '🕐 時間を少し早めたい<br><span style="font-size:0.82rem;">(建議提早一點)</span>' },
+          { cls: 'no', text: '❌ 予約できません<br><span style="font-size:0.82rem;">(無法預約)</span>' }
+        ]
+      },
+      bitchu: {
+        title: '備中松山城 乗合タクシー 帰り確認カード',
+        timeLabel: '⏰ 回程發車時間：',
+        defaultTime: '13:10',
+        routeHead: '① 目的地（觀光乘合計程車下山）',
+        routeJp: 'ふいご峠 駐車場 ➔ JR 備中高梁駅',
+        mainHead: '② 帰りの乗合タクシー 集合確認（給司機看）',
+        buildMainHtml: (jpTime) => `
+          <div class="taxi-jp-huge">
+            予約している帰りの乗合タクシーは、<br>
+            <span class="taxi-jp-time-highlight">${jpTime}</span> に<br>
+            <strong>「ふいご峠 駐車場」</strong>から出発で<br>
+            間違いないでしょうか？
+          </div>
+        `,
+        noteHead: '③ 行き先確認',
+        noteHtml: `
+          <div class="taxi-jp-sub" style="margin-top:0;">
+            JR 備中高梁駅までお願いします（13:45発のJR伯備線に乗ります）。
+          </div>
+        `,
+        buildZh: (t) => `【中文對照】請問我們預約的回程觀光乘合計程車，是 ${t} 從「鞴峠停車場」發車返回 JR 備中高梁站沒錯嗎？（預計銜接 13:45 伯備線）`,
+        replies: [
+          { cls: 'ok', text: '⭕ はい、間違いありません<br><span style="font-size:0.82rem;">(沒錯・準時發車)</span>' },
+          { cls: 'warn', text: '📍 乗り場をご案内します<br><span style="font-size:0.82rem;">(為您指乘車處)</span>' }
+        ]
+      },
+      general: {
+        title: '日本タクシー 帰り予約・乗り場確認カード（通用版）',
+        timeLabel: '⏰ 回程接送時間：',
+        defaultTime: '11:00',
+        routeHead: '① 司機へのお願い（給司機看）',
+        routeJp: '帰りのタクシー予約 ＆ お迎え場所の確認',
+        mainHead: '② 帰りのお迎えをお願いできますか？',
+        buildMainHtml: (jpTime) => `
+          <div class="taxi-jp-huge">
+            帰りのタクシーをお願いできますか？<br>
+            <span class="taxi-jp-time-highlight">${jpTime}</span> に<br>
+            こちら（降車場所）へ迎えに来ていただけますか？
+          </div>
+        `,
+        noteHead: '③ お迎え場所（上車地點確認）',
+        noteHtml: `
+          <div class="taxi-jp-sub" style="margin-top:0;">
+            別の場所でお待ちした方がよければ、教えてください。
+          </div>
+        `,
+        buildZh: (t) => `【中文對照】請問可以預約回程計程車嗎？請於 ${t} 到剛剛下車的地方接我們可以嗎？若需要在其他地方等請告訴我們。`,
+        replies: [
+          { cls: 'ok', text: '⭕ はい、大丈夫です<br><span style="font-size:0.82rem;">(可以・我來接)</span>' },
+          { cls: 'warn', text: '📍 別の場所を指定<br><span style="font-size:0.82rem;">(約其他上車點)</span>' },
+          { cls: 'no', text: '❌ 予約できません<br><span style="font-size:0.82rem;">(無法預約)</span>' }
+        ]
+      }
+    };
+
+    let currentTaxiCardId = null;
+
+    function loadSavedTaxiTimes() {
+      try {
+        return JSON.parse(localStorage.getItem(TAXI_TIME_STORAGE_KEY) || '{}') || {};
+      } catch (e) { return {}; }
+    }
+
+    function saveTaxiTime(cardId, timeVal) {
+      const map = loadSavedTaxiTimes();
+      map[cardId] = timeVal;
+      try { localStorage.setItem(TAXI_TIME_STORAGE_KEY, JSON.stringify(map)); } catch (e) {}
+    }
+
+    function formatJpTimeStr(hhmm) {
+      if (!hhmm || !hhmm.includes(':')) return '12時00分';
+      const [hh, mm] = hhmm.split(':');
+      return `${hh}時${mm}分`;
+    }
+
+    function detectTaxiCardId(rawUrl) {
+      const u = String(rawUrl || '');
+      if (u.includes('taxi_card_tottori')) return 'tottori';
+      if (u.includes('taxi_return_kinojo')) return 'kinojo';
+      if (u.includes('taxi_return_motonosumi')) return 'motonosumi';
+      if (u.includes('taxi_return_bitchu')) return 'bitchu';
+      if (u.includes('taxi_return_general')) return 'general';
+      return null;
+    }
+
+    function openTaxiCard(cardId) {
+      const cfg = TAXI_CARDS_CONFIG[cardId];
+      if (!cfg) return;
+      currentTaxiCardId = cardId;
+      const saved = loadSavedTaxiTimes();
+      const timeVal = saved[cardId] || cfg.defaultTime;
+      document.getElementById('taxiModalTitle').textContent = cfg.title;
+      document.getElementById('taxiTimeLabel').textContent = cfg.timeLabel;
+      document.getElementById('taxiTimeInput').value = timeVal;
+      renderTaxiCardBody(cardId, timeVal);
+      document.getElementById('taxiCardModal').classList.add('active');
+    }
+
+    function renderTaxiCardBody(cardId, timeVal) {
+      const cfg = TAXI_CARDS_CONFIG[cardId];
+      if (!cfg) return;
+      const jpTime = formatJpTimeStr(timeVal);
+      const body = document.getElementById('taxiCardBody');
+      body.innerHTML = `
+        <div class="taxi-sec-box" style="border-color:#3b82f6; background:#eff6ff;">
+          <div class="taxi-sec-head" style="background:#2563eb;">${escapeHtml(cfg.routeHead)}</div>
+          <div class="taxi-sec-content">
+            ${cfg.routeHtml ? cfg.routeHtml : `<div class="taxi-jp-huge" style="font-size:clamp(1.2rem, 4.2vw, 1.65rem);">${escapeHtml(cfg.routeJp)}</div>`}
+          </div>
+        </div>
+        <div class="taxi-sec-box" style="border-color:#dc2626; background:#fef2f2;">
+          <div class="taxi-sec-head" style="background:#dc2626;">${escapeHtml(cfg.mainHead)}</div>
+          <div class="taxi-sec-content">${cfg.buildMainHtml(jpTime)}</div>
+        </div>
+        ${cfg.noteHtml ? `
+        <div class="taxi-sec-box" style="border-color:#eab308; background:#fefce8;">
+          <div class="taxi-sec-head" style="background:#ca8a04;">${escapeHtml(cfg.noteHead)}</div>
+          <div class="taxi-sec-content">${cfg.noteHtml}</div>
+        </div>` : ''}
+        <div class="taxi-zh-ref">${escapeHtml(cfg.buildZh(timeVal))}</div>
+        <div>
+          <div style="font-size:0.85rem; font-weight:900; color:#475569; margin-bottom:6px;">👇 運転手さんへ：当てはまるものを指でタップしてください（請司機直接點擊回覆）</div>
+          <div class="taxi-reply-grid">
+            ${cfg.replies.map((r, idx) => `<button type="button" class="taxi-reply-btn ${r.cls}" onclick="selectTaxiReply(this)">${r.text}</button>`).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function selectTaxiReply(btnEl) {
+      const wrap = btnEl.parentElement;
+      if (wrap) wrap.querySelectorAll('.taxi-reply-btn').forEach(b => b.classList.remove('selected'));
+      btnEl.classList.add('selected');
+    }
+
+    function onTaxiTimeChange(val) {
+      if (!currentTaxiCardId || !val) return;
+      saveTaxiTime(currentTaxiCardId, val);
+      renderTaxiCardBody(currentTaxiCardId, val);
+    }
+
+    function shiftTaxiTime(deltaMin) {
+      if (!currentTaxiCardId) return;
+      const input = document.getElementById('taxiTimeInput');
+      const cur = input.value || TAXI_CARDS_CONFIG[currentTaxiCardId].defaultTime;
+      const [h, m] = cur.split(':').map(Number);
+      let total = ((h * 60 + m + deltaMin) % 1440 + 1440) % 1440;
+      const nh = String(Math.floor(total / 60)).padStart(2, '0');
+      const nm = String(total % 60).padStart(2, '0');
+      const nextVal = `${nh}:${nm}`;
+      input.value = nextVal;
+      onTaxiTimeChange(nextVal);
+    }
+
+    function resetTaxiTime() {
+      if (!currentTaxiCardId) return;
+      const def = TAXI_CARDS_CONFIG[currentTaxiCardId].defaultTime;
+      document.getElementById('taxiTimeInput').value = def;
+      onTaxiTimeChange(def);
+    }
+
+    function closeTaxiCard() {
+      document.getElementById('taxiCardModal').classList.remove('active');
+    }
+
+    document.getElementById('taxiCardModal').addEventListener('click', (e) => {
+      if (e.target.id === 'taxiCardModal') closeTaxiCard();
+    });
+
+    // 5. 圖片 Lightbox 彈窗 (計程車指差卡自動升級開啟大字互動版)
     function openModal(rawUrl, caption) {
+      const taxiId = detectTaxiCardId(rawUrl);
+      if (taxiId) {
+        openTaxiCard(taxiId);
+        return;
+      }
       const finalUrl = resolveImgUrl(rawUrl);
       const imgEl = document.getElementById('modalImg');
       imgEl.src = finalUrl;
