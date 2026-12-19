@@ -1325,6 +1325,60 @@
       line-height: 1.3;
     }
 
+    .taxi-variant-bar {
+      background: #e2e8f0;
+      border-bottom: 2px solid #cbd5e1;
+      padding: 8px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .taxi-variant-btn {
+      flex: 1 1 130px;
+      background: #ffffff;
+      color: #334155;
+      border: 2px solid #94a3b8;
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 0.82rem;
+      font-weight: 900;
+      cursor: pointer;
+      text-align: center;
+      line-height: 1.3;
+      transition: all 0.12s;
+    }
+
+    .taxi-variant-btn:hover {
+      background: #f8fafc;
+      border-color: #475569;
+    }
+
+    .taxi-variant-btn.active {
+      background: #0f172a;
+      color: #facc15;
+      border-color: #0f172a;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+    }
+
+    .taxi-variant-jump {
+      margin-top: 10px;
+      width: 100%;
+      background: #0f172a;
+      color: #facc15;
+      border: 2px solid #0f172a;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 0.95rem;
+      font-weight: 900;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .taxi-variant-jump:hover {
+      background: #1e293b;
+    }
+
     .taxi-time-bar {
       background: #fef3c7;
       border-bottom: 2px solid #f59e0b;
@@ -2234,7 +2288,8 @@
         </div>
         <button class="btn-close" onclick="closeTaxiCard()" style="background:#ef4444; color:#fff; border-color:#fff;">✕</button>
       </div>
-      <div class="taxi-time-bar">
+      <div class="taxi-variant-bar" id="taxiVariantBar" style="display:none;"></div>
+      <div class="taxi-time-bar" id="taxiTimeBar">
         <span class="taxi-time-label" id="taxiTimeLabel">⏰ 回程／下車時間：</span>
         <input type="time" id="taxiTimeInput" class="taxi-time-input" onchange="onTaxiTimeChange(this.value)">
         <button type="button" class="taxi-time-step-btn" onclick="shiftTaxiTime(-15)">-15分</button>
@@ -2316,12 +2371,12 @@
       },
       {
         "time": "18:30~20:00",
-        "item": "🍽️ 岡山晚餐・TEPPAN・KU-YA (✅ 樂天已訂位 18:30・未付款｜千屋牛鐵板燒)",
+        "item": "🍽️ 岡山晚餐・TEPPAN・KU-YA (✅ 樂天已訂位・已訂套餐 18:30・未付款｜千屋牛鐵板燒)",
         "mode": "當地美食",
-        "cost": "自費\n(✅樂天已訂・未付款)",
-        "details": "✅【樂天ぐるなび已訂位完成・未付款】：2027年01月12日（火）18:30｜岡山 鉄板焼き [TEPPAN・KU-YA ～テッパンクウヤ～]（現場結帳付款）。\n必吃名物：🥩 岡山千屋牛（日本最古老蔓牛血統，享用現煎千屋牛排、瀨戶內海產與招牌「創作章魚燒」。） ｜ 🍑 岡山果實甜點（岡山白桃霜淇淋、晴王麝香葡萄夾心餅乾與新鮮水果塔。）\n• 📍 地址：岡山県岡山市北区野田屋町1-1-17（JR 岡山站東口沿桃太郎大通步行約 10~11 分／西川綠道公園站步行 4 分）\n• ⏰ 營業時間：18:00 ～ 22:00（L.O. 21:00｜建議 18:15 前從 VIA INN 岡山出發步行前往）\n• 🔗 預約頁面：樂天ぐるなび https://r.gnavi.co.jp/8vmm2pk70000/ ｜ HotPepper https://www.hotpepper.jp/strJ000849962/",
+        "cost": "自費\n(✅樂天已訂套餐・未付款)",
+        "details": "✅【樂天ぐるなび已訂位完成・已訂套餐・未付款】：2027年01月12日（火）18:30｜岡山 鉄板焼き [TEPPAN・KU-YA ～テッパンクウヤ～]（已預訂套餐，現場結帳付款）。\n必吃名物：🥩 岡山千屋牛（日本最古老蔓牛血統，享用現煎千屋牛排、瀨戶內海產與招牌「創作章魚燒」。） ｜ 🍑 岡山果實甜點（岡山白桃霜淇淋、晴王麝香葡萄夾心餅乾與新鮮水果塔。）\n• 📍 地址：岡山県岡山市北区野田屋町1-1-17（JR 岡山站東口沿桃太郎大通步行約 10~11 分／西川綠道公園站步行 4 分）\n• ⏰ 營業時間：18:00 ～ 22:00（L.O. 21:00｜建議 18:15 前從 VIA INN 岡山出發步行前往）\n• 🔗 預約頁面：樂天ぐるなび https://r.gnavi.co.jp/8vmm2pk70000/ ｜ HotPepper https://www.hotpepper.jp/strJ000849962/",
         "images": [],
-        "title": "🍽️ 岡山晚餐・TEPPAN・KU-YA (✅ 樂天已訂位 18:30・未付款｜千屋牛鐵板燒)",
+        "title": "🍽️ 岡山晚餐・TEPPAN・KU-YA (✅ 樂天已訂位・已訂套餐 18:30・未付款｜千屋牛鐵板燒)",
         "mapQuery": "TEPPAN KU-YA 岡山県岡山市北区野田屋町1-1-17"
       },
       {
@@ -2758,12 +2813,12 @@
         "spotId": "tottori_hotel",
         "title": "APA飯店 退房・寄放行李 ➔ 前往鳥取市國際觀光客案內所 (JR鳥取站北口)",
         "customTitle": "APA飯店 退房・寄放行李 ➔ 前往鳥取市國際觀光客案內所 (JR鳥取站北口)",
-        "details": "• 08:30~08:45 享用飯店早餐、辦理退房，大件行李寄放飯店櫃檯或放計程車後車廂。\n• 08:50 先進入 JR 鳥取站北口東側「鳥取市國際觀光客案內所（08:30 開門）」排第一組，09:00 準時受理「外國人觀光計程車 3 小時（路線 2）」專案（特惠價 4,000 円/車，約 09:05 出發）。\n• 官方詳細簡章 PDF：https://www.city.tottori.lg.jp/uploaded/attachment/46394.pdf\n🚕【已定案停留時間（點擊下方指差卡出示司機・可修改下車時間）】：① 白兔神社 約 20 分 ➔ ② 鳥取砂丘 約 35 分 ➔ ③ 鳥取城跡 約 45 分 ➔ 12:00 前直接於「たくみ割烹店（鳥取市栄町652）」門口下車！",
+        "details": "• 08:30~08:45 享用飯店早餐、辦理退房，大件行李寄放飯店櫃檯或放計程車後車廂。\n• 08:50 先進入 JR 鳥取站北口東側「鳥取市國際觀光客案內所（08:30 開門）」排第一組，09:00 準時受理「外國人觀光計程車 3 小時（路線 2）」專案（特惠價 4,000 円/車，約 09:05 出發）。\n• 官方詳細簡章 PDF：https://www.city.tottori.lg.jp/uploaded/attachment/46394.pdf\n🚕【指差卡 3 版本切換（點擊下方指差卡出示櫃檯／司機）】：\n  ① 先確認能否於「たくみ割烹店」下車\n  ② 可直達餐廳版：白兔 20 分 ➔ 砂丘 35 分 ➔ 城跡 45 分 ➔ 12:00 前餐廳門口下車\n  ③ 不可・須回車站版：縮短城跡為 35 分（白兔 20 分 ➔ 砂丘 35 分 ➔ 城跡 35 分）➔ 11:50 前返抵 JR 鳥取站北口（步行 4~5 分趕 12:00 餐廳）",
         "notes": "09:00 前至鳥取站北口國際觀光客案內所登記觀光計程車路線 2，上車後向司機出示日文停留時間小卡。",
         "images": [
           {
             "url": "timetables/taxi_card_tottori.png",
-            "caption": "🚕【大字互動指差卡・可改下車時間】鳥取 3 小時觀光計程車（白兔20分 / 砂丘35分 / 城跡45分 ➔ 12:00 たくみ割烹店）"
+            "caption": "🚕【3版本互動指差卡】鳥取觀光計程車（①確認餐廳下車／②直達12:00／③回站11:50縮短城跡）"
           },
           {
             "url": "timetables/1793858543374.jpg",
@@ -3540,12 +3595,12 @@
       },
       {
         "time": "13:40~14:55",
-        "item": "🍽️ 出雲大社午餐・割子蕎麥麵 ＆ 緣起橫丁善哉餅 (蕎麥 荒木屋 / 坂根屋 / 千鳥蕎麥)",
+        "item": "🍽️ 出雲大社午餐・割子蕎麥麵 ＆ 緣起橫丁善哉餅 (蕎麥 荒木屋 / 坂根屋)",
         "mode": "當地美食",
         "cost": "自費\n(約¥1,000~¥1,800)",
-        "details": "必吃名物：🍜 出雲割子蕎麥麵（特製漆器圓盒盛裝，淋上甘醇特調醬汁佐辣蘿蔔泥海苔）、🍡 出雲ぜんざい（紅豆善哉發祥地・熱騰騰大納言紅豆湯圓與烤麻糬餅）。\n💡 門前午餐精選名店（步行皆在 3~5 分內）：\n1. 【蕎麥 荒木屋 (そば 荒木屋)】：江戶天明年間創業 240 年出雲最古老蕎麥老鋪，首推五段割子「緣結套餐（縁結びセット）」附御守與紅豆善哉。\n2. 【坂根屋（緣起橫丁店／出雲ぜんざい餅大社店）】：安政老鋪甜點旗艦，出雲大社正門緣起橫丁必吃現烤紅豆善哉餅與善哉冰！\n3. 【千鳥蕎麥 (千鳥そば)】：神門通手打人氣割子蕎麥名店，蕎麥香氣醇厚口感極佳。",
+        "details": "必吃名物：🍜 出雲割子蕎麥麵（特製漆器圓盒盛裝，淋上甘醇特調醬汁佐辣蘿蔔泥海苔）、🍡 出雲ぜんざい（紅豆善哉發祥地・熱騰騰大納言紅豆湯圓與烤麻糬餅）。\n💡 門前午餐精選名店（步行皆在 3~5 分內）：\n1. 【蕎麥 荒木屋 (そば 荒木屋)】：江戶天明年間創業 240 年出雲最古老蕎麥老鋪，首推五段割子「緣結套餐（縁結びセット）」附御守與紅豆善哉。\n2. 【坂根屋（緣起橫丁店／出雲ぜんざい餅大社店）】：安政老鋪甜點旗艦，出雲大社正門緣起橫丁必吃現烤紅豆善哉餅與善哉冰！",
         "images": [],
-        "title": "🍽️ 出雲大社午餐・割子蕎麥麵 ＆ 緣起橫丁善哉餅 (蕎麥 荒木屋 / 坂根屋 / 千鳥蕎麥)"
+        "title": "🍽️ 出雲大社午餐・割子蕎麥麵 ＆ 緣起橫丁善哉餅 (蕎麥 荒木屋 / 坂根屋)"
       },
       {
         "time": "15:00~15:36",
@@ -3636,7 +3691,7 @@
         "link": ""
       },
       "izumo_taisha_to_izumo_arakidaya": {
-        "notes": "出雲大社正門勢溜鳥居步行約 5~7 分鐘即可抵達荒木屋，或神門通步行約 3 分鐘至千鳥蕎麥／緣起橫丁坂根屋",
+        "notes": "出雲大社正門勢溜鳥居步行約 5~7 分鐘即可抵達荒木屋，或步行約 2 分鐘至緣起橫丁坂根屋",
         "images": [],
         "link": ""
       },
@@ -4044,9 +4099,9 @@
         "item": "長門古市駅 ➔ 小串 ➔ 幡生 ➔ 新下關 ➔ 新山口 (14:39/14:55) ➔ 防府駅 (山陰本線 + 新幹線こだま956號 + 山陽本線)",
         "mode": "在來線+新幹線",
         "cost": "¥3,630\n(🎫 Pass免費)",
-        "jrSeat": "🟢 免劃位可搭（或持 Pass 免費劃指定席）：\n• 12:09 長門古市➔13:16 小串、13:19 小串➔13:57 幡生、14:05 幡生➔14:08 新下關：三段皆為 JR 普通列車，全車自由席免劃位。\n• 14:17 新下關（3番線發）➔14:39 新山口（11番線著）「山陽新幹線 こだま 956 號（新大阪行）」：圖片標示設有自由席（990 円），持 JR Pass 可直接進自由席車廂免劃位搭乘，亦可免費劃指定席。\n• 14:55 新山口（4番線發）➔15:11 防府（JR山陽本線普通・岩國行）：🟢 普通車免劃位。",
+        "jrSeat": "✅ 已劃位完成（14:17 新下關 ➔ 14:39 新山口「山陽新幹線 こだま 956 號」指定席已完成劃位｜座位：4號車 19C・19D；其餘長門古市➔小串➔幡生➔新下關、14:55 新山口➔防府皆為 JR 普通列車免劃位）",
         "jrSeatType": "free",
-        "details": "依上傳時刻表搭乘：\n① 12:09 長門古市 ➔ 13:16 小串（JR山陰本線普通・小串行，同站 3 分鐘轉乘）\n② 13:19 小串 ➔ 13:57 幡生（JR山陰本線普通・当駅始発 下關行，8 分鐘轉乘）\n③ 14:05 幡生 ➔ 14:08 新下關（JR山陽本線普通・小月行，4番線著，9 分鐘轉乘新幹線）\n④ 14:17 新下關（3番線發）➔ 14:39 新山口（11番線著）（JR山陽新幹線 こだま 956 號・新大阪行；可利用 16 分鐘空檔於新山口站寄放行李）\n⑤ 14:55 新山口（4番線發）➔ 15:11 防府（JR山陽本線普通・岩國行），15:11 抵達防府站，步行 15~20 分鐘至防府天滿宮！\n🧳【領取由岡山寄達行李】：辦理 Check-in 時請向櫃檯出示寄件宅配單收據與護照，領取 Day 2 由岡山 VIA INN 寄達之大件行李。",
+        "details": "依上傳時刻表搭乘：\n① 12:09 長門古市 ➔ 13:16 小串（JR山陰本線普通・小串行，同站 3 分鐘轉乘）\n② 13:19 小串 ➔ 13:57 幡生（JR山陰本線普通・当駅始発 下關行，8 分鐘轉乘）\n③ 14:05 幡生 ➔ 14:08 新下關（JR山陽本線普通・小月行，4番線著，9 分鐘轉乘新幹線）\n④ 14:17 新下關（3番線發）➔ 14:39 新山口（11番線著）（JR山陽新幹線 こだま 956 號・新大阪行｜✅ 已劃位：4號車 19C・19D；可利用 16 分鐘空檔於新山口站寄放行李）\n⑤ 14:55 新山口（4番線發）➔ 15:11 防府（JR山陽本線普通・岩國行），15:11 抵達防府站，步行 15~20 分鐘至防府天滿宮！\n🧳【領取由岡山寄達行李】：辦理 Check-in 時請向櫃檯出示寄件宅配單收據與護照，領取 Day 2 由岡山 VIA INN 寄達之大件行李。",
         "images": [
           {
             "url": "timetables/d8_nagatofuruichi_to_hofu_1209.jpg",
@@ -4701,7 +4756,7 @@
     "lodging": "Hotel Granvia Hiroshima (連住第2晚)",
     "lodgingLocation": "JR 廣島駅新幹線口 (北口) 直結",
     "recommendedHotels": "Hotel Granvia Hiroshima (廣島格蘭比亞大飯店・連住免搬行李・21F神石鐵板燒)",
-    "passStatus": "刷交通 IC 卡 / 現金 (非 Pass 天數)",
+    "passStatus": "楓葉環線一日通票 (✅ 已購入・提前購買折扣) ＋ 刷 IC 卡 / 現金",
     "isPass": false,
     "steps": [
       {
@@ -4709,8 +4764,8 @@
         "item": "廣島市內巡迴 廣電路面電車 ＆ 觀光循環巴士めいぷる〜ぷ (廣島駅 ➔ 廣島城 / 護國神社)",
         "title": "廣島市內巡迴 廣電路面電車 ＆ 觀光循環巴士めいぷる〜ぷ (廣島駅 ➔ 廣島城 / 護國神社)",
         "mode": "觀光巴士 / 電車",
-        "cost": "單程¥220\n(1日券¥600)",
-        "details": "於廣島站新幹線口搭乘觀光循環巴士「ひろしまめいぷる〜ぷ」（單程 220 円 / 1日券 600 円，可刷 IC 卡），直達「広島城（護国神社前）」站下車（或搭廣電電車至紙屋町東步行前往）。",
+        "cost": "✅ 已購入1日通票\n(🎫 楓葉環線・提前購買折扣)",
+        "details": "✅【楓葉環線一日通票已購入（提前購買有折扣）】：於廣島站新幹線口搭乘觀光循環巴士「ひろしまめいぷる〜ぷ」，出示已購一日通票即可無限次搭乘，直達「広島城（護国神社前）」站下車（若改搭廣電路面電車至紙屋町東步行前往則刷 IC 卡 220 円）。\n🎫 購票／開啟電子票網址：https://cs.chugoku-jrbus-ticket.com/tabs/home",
         "images": [
           {
             "url": "timetables/d11_hiroshima_meipurupu_route.jpg",
@@ -4776,7 +4831,7 @@
     ],
     "transitAttachments": {
       "hiroshima_lodging_d8_to_hiroshima": {
-        "notes": "廣島市內交通：廣電路面電車（單程 220 円・刷 IC 卡）或「ひろしまめいぷる〜ぷ」觀光循環巴士（單程 220 円 / 1日券 600 円，廣島站新幹線口始發，停靠廣島城、原爆圓頂、平和公園）",
+        "notes": "廣島市內交通：✅ 已購入「楓葉環線一日通票（ひろしまめいぷる〜ぷ 1日乗車券・提前購買折扣）」（廣島站新幹線口始發，停靠廣島城、原爆圓頂、平和公園）；若改搭廣電路面電車則單程 220 円刷 IC 卡",
         "images": [
           {
             "name": "d11_hiroshima_meipurupu_route.jpg",
@@ -5523,24 +5578,24 @@ const HOTELS_DATA = [
       },
       {
         "id": "t4",
-        "text": "廣島觀光循環巴士 ひろしまめいぷる〜ぷ 1日乘車券 / 廣電一日券",
-        "checked": false,
-        "badge": "廣島市區推薦",
+        "text": "廣島觀光循環巴士 楓葉環線一日通票（ひろしまめいぷる〜ぷ 1日乘車券・提前購買有折扣）",
+        "checked": true,
+        "badge": "✅ 已購入・提前購票折扣",
         "badgeType": "pass",
-        "location": "廣島站新幹線口巴士案內所、車內司機處、或手機 MOBIRY 購買",
-        "price": "めいぷる〜ぷ 1日乗車券 ¥600 (廣電路面電車一日券 ¥700)",
+        "location": "✅ 已完成提前購買（享提前購買折扣）！當天搭乘出示一日通票即可無限次搭乘（免現場排隊購票）",
+        "price": "✅ 已購入（提前購買有折扣｜現場原價 1日券 ¥600 / 單程 ¥220）",
         "content": "涵蓋 D11 廣島市內全天巡禮：串聯廣島站、廣島城(護國神社)、原爆圓頂、和平紀念公園與紙屋町本通商圈。",
         "buyLinks": [
           {
-            "label": "MOBIRY TRAVEL 手機數位票券購票",
-            "url": "https://www.mobirytravel.jp/"
+            "label": "楓葉環線一日通票 購票／開啟電子票網站",
+            "url": "https://cs.chugoku-jrbus-ticket.com/tabs/home"
           },
           {
-            "label": "中國JR巴士 めいぷる〜ぷ 官網",
+            "label": "中國JR巴士 めいぷる〜ぷ 官網（路線／時刻表）",
             "url": "https://www.chugoku-jrbus.co.jp/teikan/meipurupu/"
           },
           {
-            "label": "廣島電鐵官網（一日券）",
+            "label": "廣島電鐵官網（一日券參考）",
             "url": "https://www.hiroden.co.jp/"
           }
         ],
@@ -5689,10 +5744,10 @@ const HOTELS_DATA = [
       },
       {
         "id": "jr_d8_kodama956",
-        "text": "【🟢 自由席免劃位 / 可免費劃位】Day 8 (1/19) 山陽新幹線 こだま 956 號 (新下關 14:17 ➔ 新山口 14:39)",
-        "checked": false,
-        "badge": "🟢 自由席可直搭",
-        "badgeType": "info",
+        "text": "【✅ 已劃位完成 (Pass免費)】Day 8 (1/19) 山陽新幹線 こだま 956 號 (新下關 14:17 ➔ 新山口 14:39｜4號車 19C・19D)",
+        "checked": true,
+        "badge": "✅ 已劃位完成",
+        "badgeType": "pass",
         "enStations": [
           {
             "zh": "新下關",
@@ -5707,7 +5762,7 @@ const HOTELS_DATA = [
             "en": "KODAMA 956"
           }
         ],
-        "details": "⏰ 官網開放時間：12/19 (台灣 09:00) 開放劃位（乘車日 1 個月前日本 10:00）。\nDay 8 長門古市➔小串➔幡生➔新下關與新山口➔防府往返皆為普通車免劃位；中段「14:17 新下關 ➔ 14:39 新山口（山陽新幹線 こだま 956 號）」設自由席，持 JR Pass 可直接搭自由席免劃位，亦可免費劃指定席。"
+        "details": "✅ 已於 12/19 完成指定席劃位！座位：4 號車 19號C座、19號D座（普通車指定席・禁菸）。\nDay 8 長門古市➔小串➔幡生➔新下關與新山口➔防府往返皆為普通車免劃位；中段「14:17 新下關 ➔ 14:39 新山口（山陽新幹線 こだま 956 號）」已持 JR Pass 7日券取得指定席，車程 22 分鐘！"
       },
       {
         "id": "jr_d9_nozomi34",
@@ -5882,6 +5937,21 @@ const HOTELS_DATA = [
         "badgeType": "pass",
         "useDate": "2027/01/15 (五)【Day 4】",
         "pickup": "當天抵天橋立棧橋上船前再點開 KKday App 啟用電子票（切勿提前誤按，需連網出示動態畫面）"
+      },
+      {
+        "id": "c4_meipurupu",
+        "text": "廣島楓葉環線一日通票（ひろしまめいぷる〜ぷ・提前購買有折扣）",
+        "checked": true,
+        "badge": "✅ 已購入",
+        "badgeType": "pass",
+        "useDate": "2027/01/22 (五)【Day 11】",
+        "pickup": "已提前購入折扣票，當天於廣島站新幹線口搭乘めいぷる〜ぷ觀光循環巴士時出示電子通票使用",
+        "buyLinks": [
+          {
+            "label": "楓葉環線一日通票 購票／開啟電子票網站",
+            "url": "https://cs.chugoku-jrbus-ticket.com/tabs/home"
+          }
+        ]
       },
       {
         "id": "c5",
@@ -6430,6 +6500,7 @@ const HOTELS_DATA = [
           else if (url.includes('bocho') && (url.endsWith('.pdf') || url.includes('.pdf'))) tag = '防長交通時刻表 PDF';
           else if (url.includes('bocho')) tag = '防長交通時刻表';
           else if (url.includes('meipurupu')) tag = 'めいぷる〜ぷ 時刻表 PDF';
+          else if (url.includes('chugoku-jrbus-ticket')) tag = '🎫 楓葉環線一日通票（購票／電子票）';
           else if (url.includes('chugoku-jrbus')) tag = '中國JR巴士時刻表';
           else if (url.includes('city.yamaguchi')) tag = '山口市社區巴士路線';
           else if (url.includes('iwakuni')) tag = 'いわくにバス時刻表';
@@ -7003,7 +7074,7 @@ const HOTELS_DATA = [
         id: 'res_d1_okayama_bisai',
         category: 'restaurant',
         dayNumber: 1,
-        dayText: 'Day 1 晚餐 (2027/01/12 18:30 ✅樂天已訂位)',
+        dayText: 'Day 1 晚餐 (2027/01/12 18:30 ✅樂天已訂位・已訂套餐)',
         title: 'TEPPAN・KU-YA ～テッパンクウヤ～ (岡山千屋牛鐵板燒)',
         location: '岡山県岡山市北区野田屋町1-1-17 (JR 岡山站東口步行約 10 分)',
         mapQuery: 'TEPPAN KU-YA 岡山県岡山市北区野田屋町1-1-17',
@@ -7011,9 +7082,9 @@ const HOTELS_DATA = [
         phone: '086-224-8880',
         url: 'https://r.gnavi.co.jp/8vmm2pk70000/',
         urlText: '樂天ぐるなび 訂單/頁面',
-        needAdvance: '✅ 樂天ぐるなび已訂位完成：2027/01/12 (火) 18:30（未付款・現場結帳）',
+        needAdvance: '✅ 樂天ぐるなび已訂位完成：2027/01/12 (火) 18:30（已訂套餐・未付款現場結帳）',
         defaultBooked: true,
-        defaultMemo: '✅ 樂天ぐるなび已訂位完成｜2027/01/12 (火) 18:30｜未付款（現場結帳）',
+        defaultMemo: '✅ 樂天ぐるなび已訂位完成｜2027/01/12 (火) 18:30｜已訂套餐・未付款（現場結帳）',
         tips: '【行程 Day 1 Step 4】營業時間 18:00~22:00 (L.O. 21:00)，建議 18:15 從 VIA INN 岡山出發步行前往。'
       },
       {
@@ -7136,18 +7207,18 @@ const HOTELS_DATA = [
       {
         id: 'taxi_d3_tottori_3hr',
         cardImage: 'timetables/taxi_card_tottori.png',
-        cardImageTitle: '🚖 開啟鳥取觀光計程車大字互動卡（可改下車時間）',
+        cardImageTitle: '🚖 開啟鳥取觀光計程車 3 版本互動指差卡（確認下車／直達餐廳／回站縮短城跡）',
         category: 'taxi',
         dayNumber: 3,
         dayText: 'Day 3 上午 (2027/01/14)',
-        title: '鳥取市 3 小時外國人觀光計程車 (路線 2 ➔ 12:00 直達たくみ割烹店)',
+        title: '鳥取市 3 小時外國人觀光計程車 (路線 2｜12:00 たくみ割烹店)',
         location: 'JR 鳥取站北口東側「鳥取市國際觀光客案內所」櫃台',
-        highlights: '外國遊客補助價：3 小時 4,000 円/台｜① 白兔神社 20 分 ➔ ② 鳥取砂丘 35 分 ➔ ③ 鳥取城跡 45 分 ➔ 12:00 前直達たくみ割烹店',
+        highlights: '3 小時 4,000 円/台｜可餐廳下車：城跡 45 分 ➔ 12:00 直達｜不可餐廳下車：城跡縮短為 35 分 ➔ 11:50 回鳥取站北口步行 4~5 分',
         phone: '0857-22-3318',
         url: 'https://www.torican.jp/',
         urlText: '鳥取市觀光推進機構指南',
-        needAdvance: '08:50 進案內所排第一組、09:00 受理登記（直接出示大字互動指差卡給司機）',
-        tips: '【行程 Day 3 Step 1~4】已定案方案 1：白兔神社(20分) ➔ 鳥取砂丘(35分) ➔ 鳥取城跡(45分) ➔ 12:00 前於たくみ割烹店門口下車！點擊下方指差卡可隨時修改下車時間。'
+        needAdvance: '08:50 進案內所排第一組、09:00 受理登記（先用指差卡版本①確認能否於餐廳下車）',
+        tips: '【行程 Day 3 Step 1~4】指差卡內建 3 版本一鍵切換：① 先問能否於たくみ割烹店下車 → ② 可直達版（城跡45分・12:00餐廳）→ ③ 須回車站版（城跡縮短為35分・11:50回站＋步行4~5分趕12:00用餐）。'
       },
       {
         id: 'taxi_d8_motonosumi',
@@ -7209,7 +7280,7 @@ const HOTELS_DATA = [
       // 同步 BOOKINGS_DEFAULT 中已確認預訂之項目與預設備註（舊的代訂中備忘自動升級為已確認）
       BOOKINGS_DEFAULT.forEach(b => {
         if (b.defaultBooked) bookedBookingIds.add(b.id);
-        if (b.defaultMemo && (!bookingMemos[b.id] || (b.defaultBooked && (bookingMemos[b.id].includes('⏳') || bookingMemos[b.id].includes('⚠️') || bookingMemos[b.id].includes('❌'))) || (b.defaultBooked && !bookingMemos[b.id].includes('樂天') && b.defaultMemo.includes('樂天')) || (b.defaultBooked && !bookingMemos[b.id].includes('確定預約') && b.defaultMemo.includes('確定預約')) || (!b.defaultBooked && b.defaultMemo.includes('退單') && bookingMemos[b.id].includes('⏳')))) {
+        if (b.defaultMemo && (!bookingMemos[b.id] || (b.defaultBooked && (bookingMemos[b.id].includes('⏳') || bookingMemos[b.id].includes('⚠️') || bookingMemos[b.id].includes('❌'))) || (b.defaultBooked && !bookingMemos[b.id].includes('樂天') && b.defaultMemo.includes('樂天')) || (b.defaultBooked && !bookingMemos[b.id].includes('確定預約') && b.defaultMemo.includes('確定預約')) || (b.defaultBooked && !bookingMemos[b.id].includes('已訂套餐') && b.defaultMemo.includes('已訂套餐')) || (!b.defaultBooked && b.defaultMemo.includes('退單') && bookingMemos[b.id].includes('⏳')))) {
           bookingMemos[b.id] = b.defaultMemo;
         }
       });
@@ -7303,12 +7374,12 @@ const HOTELS_DATA = [
     }
 
     const DAILY_MEAL_OVERVIEW = [
-      { day: 'Day 1',  date: '1/12 (二)', lunch: { text: '未排（抵岡山）', type: 'empty' }, dinner: { name: 'TEPPAN・KU-YA', detail: '樂天 18:30', type: 'booking', bookingId: 'res_d1_okayama_bisai' } },
+      { day: 'Day 1',  date: '1/12 (二)', lunch: { text: '未排（抵岡山）', type: 'empty' }, dinner: { name: 'TEPPAN・KU-YA', detail: '樂天 18:30・已訂套餐', type: 'booking', bookingId: 'res_d1_okayama_bisai' } },
       { day: 'Day 2',  date: '1/13 (三)', lunch: { name: 'お好み焼き 花門S', type: 'free' }, dinner: { name: '牛骨ごっつおらーめん 鳥取店', type: 'free', bookingId: 'res_d2_tottori_tsubomi' } },
       { day: 'Day 3',  date: '1/14 (四)', lunch: { name: 'たくみ割烹店', detail: 'Klook 12:00', type: 'booking', bookingId: 'res_d3_tottori_takumi' }, dinner: { name: '城崎溫泉 三津わ', type: 'ryokan' } },
       { day: 'Day 4',  date: '1/15 (五)', lunch: { name: 'はしだて茶屋', type: 'free' }, dinner: { text: '未排（豐岡超市買便當）', type: 'empty' } },
       { day: 'Day 5',  date: '1/16 (六)', lunch: { text: '未排', type: 'empty' }, dinner: { name: '皆生溫泉 華水亭', type: 'ryokan' } },
-      { day: 'Day 6',  date: '1/17 (日)', lunch: { name: '荒木屋／坂根屋／千鳥蕎麥', type: 'free' }, dinner: { text: '未排（益田飯店或站前）', type: 'empty' } },
+      { day: 'Day 6',  date: '1/17 (日)', lunch: { name: '荒木屋／坂根屋', type: 'free' }, dinner: { text: '未排（益田飯店或站前）', type: 'empty' } },
       { day: 'Day 7',  date: '1/18 (一)', lunch: { name: 'みのや', type: 'free', bookingId: 'res_d7_tsuwano_minoya' }, dinner: { name: '萩の御厨 高大', detail: '預約制', type: 'booking', bookingId: 'res_d7_hagi_takadai' } },
       { day: 'Day 8',  date: '1/19 (二)', lunch: { text: '未排', type: 'empty' }, dinner: { name: 'アンド吉祥 新山口店', detail: '樂天 20:15 單點', type: 'booking', bookingId: 'res_d8_shin_yamaguchi_koufukushifuku' } },
       { day: 'Day 9',  date: '1/20 (三)', lunch: { text: '未排（秋芳洞周邊）', type: 'empty' }, dinner: { text: '未排（岩國站前）', type: 'empty' } },
@@ -7503,7 +7574,11 @@ const HOTELS_DATA = [
               const syncedCat = JSON.parse(JSON.stringify(defCat));
               syncedCat.items.forEach(it => {
                 if (checkedMap.has(it.id)) {
-                  const newlyConfirmed = it.checked && String(it.badge || '').includes('已劃位') && !savedBadgeMap.get(it.id).includes('已劃位');
+                  const newlyConfirmed = it.checked && (
+                    (String(it.badge || '').includes('已劃位') && !savedBadgeMap.get(it.id).includes('已劃位')) ||
+                    (String(it.badge || '').includes('現場購買') && !savedBadgeMap.get(it.id).includes('現場購買')) ||
+                    (String(it.badge || '').includes('已購入') && !savedBadgeMap.get(it.id).includes('已購入'))
+                  );
                   it.checked = newlyConfirmed ? true : checkedMap.get(it.id);
                 }
               });
@@ -7678,33 +7753,101 @@ const HOTELS_DATA = [
 
     // 5. 🚕 互動計程車指差溝通卡 (大字體＋可即時修改回程/下車時間)
     const TAXI_TIME_STORAGE_KEY = 'japan_2027_taxi_card_times_v1';
+    const TAXI_CARD_GROUPS = {
+      tottori: [
+        { id: 'tottori_ask', label: '① 確認能否餐廳下車' },
+        { id: 'tottori_direct', label: '② 可在餐廳下車 (12:00)' },
+        { id: 'tottori_station', label: '③ 須回車站・縮短城跡 (11:50)' }
+      ]
+    };
+
     const TAXI_CARDS_CONFIG = {
-      tottori: {
-        title: '鳥取市 3時間 観光タクシー お願いカード',
-        timeLabel: '⏰ 希望下車時間：',
+      tottori_ask: {
+        group: 'tottori',
+        title: '鳥取観光タクシー ① 降車場所の確認（出發前先問）',
+        hideTimeBar: true,
         defaultTime: '12:00',
-        routeHead: '① ご希望コース ＆ 各スポット滞在時間（路線 2）',
+        routeHead: '',
+        routeHtml: '',
+        mainHead: '① ご質問：たくみ割烹店の前で降りられますか？（給櫃檯／司機看）',
+        buildMainHtml: () => `
+          <div class="taxi-jp-huge">
+            3時間観光タクシー（ルート2）の最後に、<br>
+            鳥取駅ではなく<strong>「たくみ割烹店」</strong>の目の前で<br>
+            降ろしていただくことは可能ですか？
+          </div>
+          <div class="taxi-jp-sub">住所：鳥取市栄町652（鳥取駅北口から徒歩約4分・TEL 0857-26-6355）</div>
+          <div class="taxi-jp-warn">※ 12時00分にレストランを予約しています。</div>
+        `,
+        noteHead: '',
+        noteHtml: '',
+        buildZh: () => '【中文對照】請問 3 小時觀光計程車（路線 2）最後結束時，可以直接在「たくみ割烹店（鳥取市榮町 652，距鳥取站北口步行約 4 分）」門口下車，不回鳥取站嗎？我們 12:00 有餐廳訂位。',
+        replies: [
+          { cls: 'ok', text: '⭕ はい、レストラン前で降車OK<br><span style="font-size:0.82rem;">(可以在たくみ割烹店下車)</span>', jumpTo: 'tottori_direct', jumpLabel: '👉 切換至【② 可在餐廳下車 (12:00)】指差卡' },
+          { cls: 'no', text: '❌ いいえ、鳥取駅まで戻ります<br><span style="font-size:0.82rem;">(不可・必須回鳥取站)</span>', jumpTo: 'tottori_station', jumpLabel: '👉 切換至【③ 須回車站・縮短城跡 (11:50)】指差卡' }
+        ]
+      },
+      tottori_direct: {
+        group: 'tottori',
+        title: '鳥取観光タクシー ② たくみ割烹店 直接降車版',
+        timeLabel: '⏰ 希望餐廳下車時間：',
+        defaultTime: '12:00',
+        routeHead: '① ご希望コース ＆ 各スポット滞在時間（路線 2・餐廳直達版）',
         routeHtml: `
           <div style="display:flex; flex-direction:column; gap:8px; font-size:clamp(1.2rem, 4.2vw, 1.55rem); font-weight:900; color:#0f172a;">
             <div>① 白兎神社：<span style="color:#1d4ed8;">約 20 分</span></div>
             <div>② 鳥取砂丘：<span style="color:#1d4ed8;">約 35 分</span></div>
-            <div>③ 鳥取城跡・久松公園：<span style="color:#b91c1c;">約 45 分</span></div>
+            <div>③ 鳥取城跡・久松公園：<span style="color:#15803d;">約 45 分</span></div>
           </div>
         `,
         mainHead: '② 最終下車場所・時間のお願い（給司機看）',
         buildMainHtml: (jpTime) => `
           <div class="taxi-jp-huge">
             <span class="taxi-jp-time-highlight">${jpTime}</span> までに、<br>
-            「たくみ割烹店」の目の前で<br>
+            <strong>「たくみ割烹店」</strong>の目の前で<br>
             降ろしていただけますでしょうか？
           </div>
           <div class="taxi-jp-sub">住所：鳥取市栄町652（鳥取駅北口すぐ・TEL 0857-26-6355）</div>
         `,
         noteHead: '',
         noteHtml: '',
-        buildZh: (t) => `【中文對照】① 白兔神社約 20 分 → ② 鳥取砂丘約 35 分 → ③ 鳥取城跡約 45 分。最後請於 ${t} 前直接放我們在「たくみ割烹店（鳥取市榮町652）」門口下車，謝謝！`,
+        buildZh: (t) => `【中文對照｜② 可餐廳下車版】① 白兔神社約 20 分 → ② 鳥取砂丘約 35 分 → ③ 鳥取城跡約 45 分。最後請於 ${t} 前直接放我們在「たくみ割烹店（鳥取市榮町652）」門口下車，謝謝！`,
         replies: [
           { cls: 'ok', text: '⭕ はい、大丈夫です<br><span style="font-size:0.82rem;">(可以・沒問題)</span>' },
+          { cls: 'warn', text: '🕐 少し調整が必要<br><span style="font-size:0.82rem;">(時間需微調)</span>' }
+        ]
+      },
+      tottori_station: {
+        group: 'tottori',
+        title: '鳥取観光タクシー ③ 鳥取駅帰着版（城跡短縮）',
+        timeLabel: '⏰ 希望回到鳥取站時間：',
+        defaultTime: '11:50',
+        routeHead: '① ご希望コース ＆ 各スポット滞在時間（路線 2・城跡短縮版）',
+        routeHtml: `
+          <div style="display:flex; flex-direction:column; gap:8px; font-size:clamp(1.2rem, 4.2vw, 1.55rem); font-weight:900; color:#0f172a;">
+            <div>① 白兎神社：<span style="color:#1d4ed8;">約 20 分</span></div>
+            <div>② 鳥取砂丘：<span style="color:#1d4ed8;">約 35 分</span></div>
+            <div>③ 鳥取城跡・久松公園：<span style="color:#b91c1c;">約 35 分</span> <span style="font-size:0.88rem; color:#dc2626;">(※短縮 45分➔35分)</span></div>
+          </div>
+        `,
+        mainHead: '② 最終下車場所・時間のお願い（給司機看）',
+        buildMainHtml: (jpTime) => `
+          <div class="taxi-jp-huge">
+            <span class="taxi-jp-time-highlight">${jpTime}</span> までに、<br>
+            <strong>「JR鳥取駅 北口」</strong>へ<br>
+            戻っていただけますでしょうか？
+          </div>
+          <div class="taxi-jp-warn">※ 12時00分に「たくみ割烹店」（駅北口から徒歩約4〜5分）の予約があるため、少し早めに駅へ戻りたいです。</div>
+        `,
+        noteHead: '③ 城跡短縮動線提醒（給自己看）',
+        noteHtml: `
+          <div class="taxi-jp-sub" style="margin-top:0; font-size:0.95rem;">
+            城跡縮短為 <strong>35 分鐘</strong>（約 11:00~11:35）：下車先直衝「鳥取縣立博物館」蓋百名城章、拍天球丸卷石垣，11:35 準時返車；<strong>11:50 前抵鳥取站北口</strong>後步行 4~5 分鐘，12:00 前準時抵たくみ割烹店！
+          </div>
+        `,
+        buildZh: (t) => `【中文對照｜③ 不可餐廳下車版】① 白兔神社約 20 分 → ② 鳥取砂丘約 35 分 → ③ 鳥取城跡縮短為約 35 分。因 12:00 訂了「たくみ割烹店」（距鳥取站北口步行約 4~5 分），請於 ${t} 前送我們回到 JR 鳥取站北口，謝謝！`,
+        replies: [
+          { cls: 'ok', text: '⭕ はい、駅まで戻ります<br><span style="font-size:0.82rem;">(好・準時回鳥取站)</span>' },
           { cls: 'warn', text: '🕐 少し調整が必要<br><span style="font-size:0.82rem;">(時間需微調)</span>' }
         ]
       },
@@ -7732,7 +7875,6 @@ const HOTELS_DATA = [
         buildZh: (t) => `【中文對照】想預約回程計程車：請問可以於 ${t} 到「鬼城山遊客中心停車場」接我們回 JR 總社站嗎？我們在剛剛下車的同一個停車場等就可以了嗎？`,
         replies: [
           { cls: 'ok', text: '⭕ はい、迎えに来ます<br><span style="font-size:0.82rem;">(好・我會來接)</span>' },
-          { cls: 'warn', text: '📍 ここで待ってください<br><span style="font-size:0.82rem;">(請在此處等候)</span>' },
           { cls: 'no', text: '❌ 予約できません<br><span style="font-size:0.82rem;">(無法預約)</span>' }
         ]
       },
@@ -7761,7 +7903,6 @@ const HOTELS_DATA = [
         buildZh: (t) => `【中文對照】想預約回程計程車：請問可以於 ${t} 到元乃隅神社停車場接我們回 JR 長門古市站嗎？（預計搭乘 12:09 JR 電車）`,
         replies: [
           { cls: 'ok', text: '⭕ はい、迎えに来ます<br><span style="font-size:0.82rem;">(好・我會來接)</span>' },
-          { cls: 'warn', text: '🕐 時間を少し早めたい<br><span style="font-size:0.82rem;">(建議提早一點)</span>' },
           { cls: 'no', text: '❌ 予約できません<br><span style="font-size:0.82rem;">(無法預約)</span>' }
         ]
       },
@@ -7814,8 +7955,7 @@ const HOTELS_DATA = [
         `,
         buildZh: (t) => `【中文對照】請問可以預約回程計程車嗎？請於 ${t} 到剛剛下車的地方接我們可以嗎？若需要在其他地方等請告訴我們。`,
         replies: [
-          { cls: 'ok', text: '⭕ はい、大丈夫です<br><span style="font-size:0.82rem;">(可以・我來接)</span>' },
-          { cls: 'warn', text: '📍 別の場所を指定<br><span style="font-size:0.82rem;">(約其他上車點)</span>' },
+          { cls: 'ok', text: '⭕ はい、迎えに来ます<br><span style="font-size:0.82rem;">(好・我會來接)</span>' },
           { cls: 'no', text: '❌ 予約できません<br><span style="font-size:0.82rem;">(無法預約)</span>' }
         ]
       }
@@ -7843,7 +7983,7 @@ const HOTELS_DATA = [
 
     function detectTaxiCardId(rawUrl) {
       const u = String(rawUrl || '');
-      if (u.includes('taxi_card_tottori')) return 'tottori';
+      if (u.includes('taxi_card_tottori')) return 'tottori_ask';
       if (u.includes('taxi_return_kinojo')) return 'kinojo';
       if (u.includes('taxi_return_motonosumi')) return 'motonosumi';
       if (u.includes('taxi_return_bitchu')) return 'bitchu';
@@ -7852,14 +7992,37 @@ const HOTELS_DATA = [
     }
 
     function openTaxiCard(cardId) {
+      if (cardId === 'tottori') cardId = 'tottori_ask';
       const cfg = TAXI_CARDS_CONFIG[cardId];
       if (!cfg) return;
       currentTaxiCardId = cardId;
       const saved = loadSavedTaxiTimes();
       const timeVal = saved[cardId] || cfg.defaultTime;
       document.getElementById('taxiModalTitle').textContent = cfg.title;
-      document.getElementById('taxiTimeLabel').textContent = cfg.timeLabel;
-      document.getElementById('taxiTimeInput').value = timeVal;
+
+      // 渲染多版本切換列（例如鳥取觀光計程車 ①確認／②可餐廳下車／③不可須回站）
+      const variantBar = document.getElementById('taxiVariantBar');
+      if (variantBar) {
+        const groupList = cfg.group ? TAXI_CARD_GROUPS[cfg.group] : null;
+        if (groupList && groupList.length > 1) {
+          variantBar.style.display = 'flex';
+          variantBar.innerHTML = groupList.map(v => `
+            <button type="button" class="taxi-variant-btn ${v.id === cardId ? 'active' : ''}" onclick="openTaxiCard('${v.id}')">${escapeHtml(v.label)}</button>
+          `).join('');
+        } else {
+          variantBar.style.display = 'none';
+          variantBar.innerHTML = '';
+        }
+      }
+
+      // 控制時間調整列顯示（單純確認問題頁隱藏，實際行程卡顯示）
+      const timeBar = document.getElementById('taxiTimeBar');
+      if (timeBar) timeBar.style.display = cfg.hideTimeBar ? 'none' : 'flex';
+      if (!cfg.hideTimeBar) {
+        document.getElementById('taxiTimeLabel').textContent = cfg.timeLabel;
+        document.getElementById('taxiTimeInput').value = timeVal;
+      }
+
       renderTaxiCardBody(cardId, timeVal);
       document.getElementById('taxiCardModal').classList.add('active');
     }
@@ -7870,12 +8033,13 @@ const HOTELS_DATA = [
       const jpTime = formatJpTimeStr(timeVal);
       const body = document.getElementById('taxiCardBody');
       body.innerHTML = `
+        ${(cfg.routeHead || cfg.routeHtml || cfg.routeJp) ? `
         <div class="taxi-sec-box" style="border-color:#3b82f6; background:#eff6ff;">
           <div class="taxi-sec-head" style="background:#2563eb;">${escapeHtml(cfg.routeHead)}</div>
           <div class="taxi-sec-content">
             ${cfg.routeHtml ? cfg.routeHtml : `<div class="taxi-jp-huge" style="font-size:clamp(1.2rem, 4.2vw, 1.65rem);">${escapeHtml(cfg.routeJp)}</div>`}
           </div>
-        </div>
+        </div>` : ''}
         <div class="taxi-sec-box" style="border-color:#dc2626; background:#fef2f2;">
           <div class="taxi-sec-head" style="background:#dc2626;">${escapeHtml(cfg.mainHead)}</div>
           <div class="taxi-sec-content">${cfg.buildMainHtml(jpTime)}</div>
@@ -7889,16 +8053,25 @@ const HOTELS_DATA = [
         <div>
           <div style="font-size:0.85rem; font-weight:900; color:#475569; margin-bottom:6px;">👇 運転手さんへ：当てはまるものを指でタップしてください（請司機直接點擊回覆）</div>
           <div class="taxi-reply-grid">
-            ${cfg.replies.map((r, idx) => `<button type="button" class="taxi-reply-btn ${r.cls}" onclick="selectTaxiReply(this)">${r.text}</button>`).join('')}
+            ${cfg.replies.map((r, idx) => `<button type="button" class="taxi-reply-btn ${r.cls}" onclick="selectTaxiReply(this, '${r.jumpTo || ''}', '${escapeHtml(r.jumpLabel || '')}')">${r.text}</button>`).join('')}
           </div>
+          <div id="taxiReplyJumpWrap"></div>
         </div>
       `;
     }
 
-    function selectTaxiReply(btnEl) {
+    function selectTaxiReply(btnEl, jumpTo, jumpLabel) {
       const wrap = btnEl.parentElement;
       if (wrap) wrap.querySelectorAll('.taxi-reply-btn').forEach(b => b.classList.remove('selected'));
       btnEl.classList.add('selected');
+      const jumpWrap = document.getElementById('taxiReplyJumpWrap');
+      if (jumpWrap) {
+        if (jumpTo) {
+          jumpWrap.innerHTML = `<button type="button" class="taxi-variant-jump" onclick="openTaxiCard('${jumpTo}')">${escapeHtml(jumpLabel || '切換至對應版本')}</button>`;
+        } else {
+          jumpWrap.innerHTML = '';
+        }
+      }
     }
 
     function onTaxiTimeChange(val) {
