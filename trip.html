@@ -5536,6 +5536,7 @@ const HOTELS_DATA = [
         "id": "t1",
         "text": "JR 山陽&山陰地區 7 日鐵路周遊券 (JR Sanyo-San'in Area Pass)",
         "checked": true,
+        "shared": true,
         "badge": "✅ 已預訂・主力Pass",
         "badgeType": "pass",
         "location": "✅ 已完成預訂！於「JR 岡山站」綠色窗口（みどりの窓口）或綠色自動售票機（みどりの券売機）領取實體磁卡",
@@ -5558,6 +5559,7 @@ const HOTELS_DATA = [
         "id": "t2",
         "text": "丹後天橋立・伊根周遊券 2 日券 (Amanohashidate-Ine Free Pass)",
         "checked": true,
+        "shared": true,
         "badge": "✅ 已購入・KKday電子票",
         "badgeType": "pass",
         "location": "✅ 已於 KKday 完成購買！手機直接開啟 KKday 電子票出示使用（免窗口排隊換實體票）",
@@ -5580,6 +5582,7 @@ const HOTELS_DATA = [
         "id": "t4",
         "text": "廣島觀光循環巴士 楓葉環線一日通票（ひろしまめいぷる〜ぷ 1日乘車券・提前購買有折扣）",
         "checked": true,
+        "shared": true,
         "badge": "✅ 已購入・提前購票折扣",
         "badgeType": "pass",
         "location": "✅ 已完成提前購買（享提前購買折扣）！當天搭乘出示一日通票即可無限次搭乘（免現場排隊購票）",
@@ -5604,7 +5607,7 @@ const HOTELS_DATA = [
       {
         "id": "t6",
         "text": "交通 IC 卡 (iPhone Apple Wallet ICOCA / Suica 或 實體 ICOCA)",
-        "checked": true,
+        "checked": false,
         "badge": "基本交通配備",
         "badgeType": "pass",
         "location": "出發前直接在 iPhone「錢包」加入日本交通卡並綁定信用卡加值；或於 JR 岡山站自動售票機購買實體 ICOCA",
@@ -5909,22 +5912,23 @@ const HOTELS_DATA = [
       {
         "id": "c1",
         "text": "中華民國護照（有效期限 6 個月以上）",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c2",
         "text": "Visit Japan Web 事前填寫入境與海關 QR Code",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c3",
         "text": "台灣虎航電子機票憑證 (IT214 / IT215)",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c4",
         "text": "JR 山陽&山陰地區 7 日周遊券（已預訂・領票必備證件）",
         "checked": true,
+        "shared": true,
         "badge": "✅ 已預訂",
         "badgeType": "pass",
         "pickup": "領取車票需要「結帳信用卡」正本 ＋「認證編號（4碼）」：生日 ＋ 護照正本（於 JR 岡山站綠色售票機或窗口領取）"
@@ -5933,6 +5937,7 @@ const HOTELS_DATA = [
         "id": "c4_tango",
         "text": "丹後天橋立・伊根 2 日周遊券（已於 KKday 購入・手機電子票）",
         "checked": true,
+        "shared": true,
         "badge": "✅ 已購入",
         "badgeType": "pass",
         "useDate": "2027/01/15 (五)【Day 4】",
@@ -5942,6 +5947,7 @@ const HOTELS_DATA = [
         "id": "c4_meipurupu",
         "text": "廣島楓葉環線一日通票（ひろしまめいぷる〜ぷ・提前購買有折扣）",
         "checked": true,
+        "shared": true,
         "badge": "✅ 已購入",
         "badgeType": "pass",
         "useDate": "2027/01/22 (五)【Day 11】",
@@ -5961,12 +5967,12 @@ const HOTELS_DATA = [
       {
         "id": "c6",
         "text": "海外高回饋信用卡 / 簽帳金融卡 (2張以上備用)",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c7",
         "text": "ICOCA / Suica 實體交通卡（或 Apple Wallet 綁定）",
-        "checked": true
+        "checked": false
       }
     ]
   },
@@ -5977,22 +5983,22 @@ const HOTELS_DATA = [
       {
         "id": "c8",
         "text": "防風防水連帽保暖外套 / 輕量羽絨外套",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c9",
         "text": "發熱衣、發熱褲 (3~4 套，採洋蔥式穿法)",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c10",
         "text": "耐走、防滑、保暖鞋款（部分山城石階雪地需防滑）",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c11",
         "text": "毛帽、保暖圍巾、觸控手套",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c12",
@@ -6002,7 +6008,7 @@ const HOTELS_DATA = [
       {
         "id": "c13",
         "text": "輕量折疊晴雨傘 (日本海冬季氣候多變)",
-        "checked": true
+        "checked": false
       }
     ]
   },
@@ -6013,17 +6019,17 @@ const HOTELS_DATA = [
       {
         "id": "c14",
         "text": "日本上網 SIM 卡 / eSIM (出發前確認開通方式)",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c15",
         "text": "大容量行動電源 (隨身攜帶，不可託運)",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c16",
         "text": "手機充電線、快充頭、萬用轉接頭",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c17",
@@ -6039,12 +6045,12 @@ const HOTELS_DATA = [
       {
         "id": "c18",
         "text": "個人常備藥物、感冒止痛藥、腸胃藥、暈車藥",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c19",
         "text": "手部高保濕乳液、護唇膏 (冬季日本室內外乾燥)",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c20",
@@ -6065,17 +6071,17 @@ const HOTELS_DATA = [
       {
         "id": "c22",
         "text": "日本100名城官方集章本 (日本城郭協會指定冊)",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c23",
         "text": "吸墨紙 / 紀念章保護小紙片 (防止印泥反印在對頁)",
-        "checked": true
+        "checked": false
       },
       {
         "id": "c24",
         "text": "透明防水拉鍊袋 (妥善保存各城參觀簡介與紀念門票)",
-        "checked": true
+        "checked": false
       }
     ]
   }
@@ -7554,8 +7560,9 @@ const HOTELS_DATA = [
       renderBookingList();
     }
 
-    // 4. 互動待辦清單
-    const TODO_STORAGE_KEY = 'japan_2027_trip_todos_v2';
+    // 4. 互動待辦清單（團隊共用票券／JR 劃位強制同步最新版；個人打包裝備各自存於本機瀏覽器）
+    const TODO_STORAGE_KEY = 'japan_2027_trip_todos_v3';
+    const TODO_LEGACY_KEY = 'japan_2027_trip_todos_v2';
     let userTodos = [];
 
     function initChecklist() {
@@ -7563,41 +7570,48 @@ const HOTELS_DATA = [
       if (saved) {
         try {
           const parsed = JSON.parse(saved);
-          // 同步最新交通套票與 JR 劃位明細分類
-          ['ticket', 'train', 'passport'].forEach(iconKey => {
-            const defCat = CHECKLIST_DEFAULT.find(c => c.icon === iconKey);
-            const savedIdx = parsed.findIndex(c => c.icon === iconKey || (iconKey === 'train' && c.category && c.category.includes('需先劃位的 JR')) || (iconKey === 'ticket' && c.category && c.category.includes('建議購入交通套票')) || (iconKey === 'passport' && c.category && c.category.includes('重要證件與票券')));
-            if (defCat && savedIdx !== -1) {
-              const checkedMap = new Map((parsed[savedIdx].items || []).map(it => [it.id, !!it.checked]));
-              const savedBadgeMap = new Map((parsed[savedIdx].items || []).map(it => [it.id, String(it.badge || '')]));
-              const customItems = (parsed[savedIdx].items || []).filter(it => String(it.id || '').startsWith('custom_'));
-              const syncedCat = JSON.parse(JSON.stringify(defCat));
-              syncedCat.items.forEach(it => {
-                if (checkedMap.has(it.id)) {
-                  const newlyConfirmed = it.checked && (
-                    (String(it.badge || '').includes('已劃位') && !savedBadgeMap.get(it.id).includes('已劃位')) ||
-                    (String(it.badge || '').includes('現場購買') && !savedBadgeMap.get(it.id).includes('現場購買')) ||
-                    (String(it.badge || '').includes('已購入') && !savedBadgeMap.get(it.id).includes('已購入'))
-                  );
-                  it.checked = newlyConfirmed ? true : checkedMap.get(it.id);
-                }
-              });
-              syncedCat.items.push(...customItems);
-              parsed[savedIdx] = syncedCat;
+          const merged = CHECKLIST_DEFAULT.map(defCat => {
+            const savedCat = parsed.find(c => c.icon === defCat.icon || c.category === defCat.category);
+            const checkedMap = new Map(((savedCat && savedCat.items) || []).map(it => [it.id, !!it.checked]));
+            const customItems = ((savedCat && savedCat.items) || []).filter(it => String(it.id || '').startsWith('custom_'));
+            const syncedCat = JSON.parse(JSON.stringify(defCat));
+            syncedCat.items.forEach(it => {
+              const isShared = !!it.shared || defCat.icon === 'train';
+              if (!isShared && checkedMap.has(it.id)) {
+                it.checked = checkedMap.get(it.id);
+              }
+            });
+            syncedCat.items.push(...customItems);
+            return syncedCat;
+          });
+          // 保留使用者可能在其他分類下新增的自訂項目
+          parsed.forEach(c => {
+            if (!CHECKLIST_DEFAULT.some(d => d.icon === c.icon || d.category === c.category)) {
+              merged.push(c);
             }
           });
-          const existingCategories = new Set(parsed.map(c => c.category));
-          CHECKLIST_DEFAULT.forEach((defaultCat, idx) => {
-            if (!existingCategories.has(defaultCat.category)) {
-              parsed.splice(idx, 0, JSON.parse(JSON.stringify(defaultCat)));
-            }
-          });
-          userTodos = parsed;
+          userTodos = merged;
         } catch (e) {
           userTodos = JSON.parse(JSON.stringify(CHECKLIST_DEFAULT));
         }
       } else {
         userTodos = JSON.parse(JSON.stringify(CHECKLIST_DEFAULT));
+        // 若從舊版 v2 升級，僅搬移使用者自訂新增的 custom_* 項目（不沿用舊版預設勾選）
+        try {
+          const legacy = localStorage.getItem(TODO_LEGACY_KEY);
+          if (legacy) {
+            const legacyParsed = JSON.parse(legacy);
+            if (Array.isArray(legacyParsed)) {
+              legacyParsed.forEach(oldCat => {
+                const customItems = (oldCat.items || []).filter(it => String(it.id || '').startsWith('custom_'));
+                if (customItems.length) {
+                  const target = userTodos.find(c => c.icon === oldCat.icon || c.category === oldCat.category) || userTodos[userTodos.length - 1];
+                  if (target) target.items.push(...customItems);
+                }
+              });
+            }
+          }
+        } catch (e) {}
       }
       renderChecklist();
     }
