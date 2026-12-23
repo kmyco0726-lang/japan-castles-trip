@@ -1,0 +1,19 @@
+# Backup & temporary files
+*.bak
+*.bak_*
+*.pre_*.bak
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Scratch / debug scripts & binary dumps
+day12_block*.txt
+decompressed_output.bin
+extracted_block*.txt
+inspect_*.js
+inspect_*.py
+新文字文件.txt
+
+# Local Word exports
+*.docx

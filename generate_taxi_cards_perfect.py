@@ -89,24 +89,28 @@ def draw_taxi_card(data, output_path):
 
     draw.text((60, 970), "👉 運転手さんへ：こちらを指差してください（請司機先生手指回覆）", font=sec_label_font, fill=(21, 128, 61, 255))
 
-    opt_y = 1010
-    box_height = 92
-    box_gap = 14
+    opt_count = len(data['options_jp'])
+    opt_y = 1020 if opt_count == 2 else 1010
+    box_height = 135 if opt_count == 2 else 92
+    box_gap = 20 if opt_count == 2 else 14
 
-    for i in range(len(data['options_jp'])):
+    for i in range(opt_count):
         # Option Box (White)
         draw.rounded_rectangle([60, opt_y, 940, opt_y + box_height], radius=8, fill=(255, 255, 255, 255), outline=(187, 247, 208, 255), width=2)
 
         # Checkmark Box
-        draw.rounded_rectangle([80, opt_y + 24, 122, opt_y + 66], radius=6, fill=(240, 253, 244, 255), outline=(34, 197, 94, 255), width=3)
+        cb_y = opt_y + (box_height - 42) // 2
+        draw.rounded_rectangle([80, cb_y, 122, cb_y + 42], radius=6, fill=(240, 253, 244, 255), outline=(34, 197, 94, 255), width=3)
 
         # Option JP Text (max width 780: 920 - 140 = 780)
-        opt_jp_font, _ = get_fit_font(FONT_JP_BOLD, data['options_jp'][i], 20, 780, min_pt=15)
-        draw.text((140, opt_y + 14), data['options_jp'][i], font=opt_jp_font, fill=(15, 23, 42, 255))
+        jp_offset = 24 if opt_count == 2 else 14
+        zh_offset = 76 if opt_count == 2 else 54
+        opt_jp_font, _ = get_fit_font(FONT_JP_BOLD, data['options_jp'][i], 23 if opt_count == 2 else 20, 780, min_pt=15)
+        draw.text((140, opt_y + jp_offset), data['options_jp'][i], font=opt_jp_font, fill=(15, 23, 42, 255))
 
         # Option ZH Text
-        opt_zh_font, _ = get_fit_font(FONT_ZH_REG, data['options_zh'][i], 15, 780, min_pt=12)
-        draw.text((140, opt_y + 54), data['options_zh'][i], font=opt_zh_font, fill=(100, 116, 139, 255))
+        opt_zh_font, _ = get_fit_font(FONT_ZH_REG, data['options_zh'][i], 17 if opt_count == 2 else 15, 780, min_pt=12)
+        draw.text((140, opt_y + zh_offset), data['options_zh'][i], font=opt_zh_font, fill=(100, 116, 139, 255))
 
         opt_y += box_height + box_gap
 
@@ -135,12 +139,10 @@ cards = [
         'question_zh': '我們 10:30 在這個停車場等您來接，可以嗎？',
         'options_jp': [
             'はい、10:30にここへ迎えに来ます（予約了解）',
-            '別のタクシーを手配します（後ほど来ます）',
             '予約できません（下山時に電話で呼んでください）'
         ],
         'options_zh': [
             '好的，我會在 10:30 到這裡接您（預約確認）',
-            '我會幫您派另一輛車前來接您',
             '目前無法預約，下山時請致電叫車'
         ]
     },
@@ -159,12 +161,10 @@ cards = [
         'question_zh': '我們 11:35 在第1停車場等您來接，可以嗎？',
         'options_jp': [
             'はい、11:35に迎えに来ます（12:09列車に接続OK）',
-            '別の車を手配します（11:35に同僚が来ます）',
             '予約できません（電話連絡が必要です）'
         ],
         'options_zh': [
             '好的，我會在 11:35 來接您（可趕上 12:09 火車）',
-            '我會安排另一位同事於 11:35 來接您',
             '無法預約，回程時需電話聯絡叫車'
         ]
     },
@@ -207,12 +207,10 @@ cards = [
         'question_zh': '請問回程在此處（或指定地點）等您來接，可以嗎？',
         'options_jp': [
             'はい、指定の時間にここへ迎えに来ます（予約了解）',
-            'ここで待っていてください（同じ場所で乗車）',
             'すみません、予約できません（電話で呼んでください）'
         ],
         'options_zh': [
             '好的，會在指定時間來這裡接您（預約確認）',
-            '請在現在下車的這個地方等候即可',
             '抱歉目前無法預約，請回程時打電話叫車'
         ]
     }
