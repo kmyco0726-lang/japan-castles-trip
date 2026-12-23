@@ -1804,6 +1804,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d1_okayama_airport_to_chiyagyu_kuya_1.jpg",
               "caption": "岡山機場 ➔ 岡山站西口 利木津巴士時刻表"
+            },
+            {
+              "url": "timetables/platform_d1_s1.png",
+              "caption": "🚏 機場巴士月台"
             }
           ],
           "title": "岡山桃太郎機場 ➔ 岡山站西口 (機場利木津巴士)"
@@ -1949,6 +1953,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d2_okayama_hotel_to_kinojo_1.jpg",
               "caption": "岡山駅 ➔ 總社駅 (JR吉備線) 07:25 / 07:33 / 07:49 時刻表"
+            },
+            {
+              "url": "timetables/platform_d2_s0.png",
+              "caption": "🚏 岡山➔總社月台"
             }
           ],
           "title": "VIA INN 岡山 退房＆黑貓宅急便寄送大行李至新山口 ➔ 岡山駅搭車前往總社駅"
@@ -2000,6 +2008,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d2_soja_to_tsuyama_1132.jpg",
               "caption": "【備案】總社 11:32 ➔ 岡山 ➔ 津山 13:46"
+            },
+            {
+              "url": "timetables/platform_d2_s3.png",
+              "caption": "🚏 總社➔岡山月台"
             }
           ],
           "title": "鬼ノ城 ➔ 總社駅 ➔ 岡山駅 (預約計程車下山 ➔ JR 吉備線/伯備線普通車回岡山)"
@@ -2033,6 +2045,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d2_chiyagyu_bisai_to_tsuyama_1.jpg",
               "caption": "岡山駅 ➔ 津山駅 (JR津山線) 綜合時刻表"
+            },
+            {
+              "url": "timetables/platform_d2_s5.png",
+              "caption": "🚏 岡山➔津山月台"
             }
           ],
           "title": "岡山駅 ➔ 津山駅 (JR 津山線 快速ことぶき / 普通車 往津山城)"
@@ -2043,7 +2059,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "路線公車",
           "cost": "¥200\n(⚠️ 需自費)",
           "details": "津山市內公車單程 200 円 (亦可徒步約10分)",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d2_s6.png",
+              "caption": "🚏 津山城公車月台"
+            }
+          ],
           "title": "津山駅 ➔ 津山城 (鶴山公園 市內公車ごんごバス)"
         },
         {
@@ -2071,6 +2092,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d2_tsuyama_to_tottori_1630_list.jpg",
               "caption": "津山 ➔ 鳥取 時刻表班次清單 (16:38 / 17:28 / 18:06)"
+            },
+            {
+              "url": "timetables/platform_d2_s8.png",
+              "caption": "🚏 津山➔鳥取月台"
             }
           ],
           "title": "津山駅 ➔ 智頭駅 ➔ 鳥取駅 (JR 因美線 16:38發 ➔ 智頭急行普通車 19:07抵)"
@@ -2356,6 +2381,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d3_tottori_takumi_to_kinosaki_onsen_1.jpg",
               "caption": "JR 山陰本線 鳥取 ➔ 城崎溫泉 時刻表 (13:33 ➔ 15:28 直通/同台轉乘)"
+            },
+            {
+              "url": "timetables/platform_d3_s6.png",
+              "caption": "🚏 鳥取➔城崎月台"
             }
           ],
           "item": "鳥取駅 ➔ 城崎溫泉駅 (JR 山陰本線 普通車 轉乘經由)",
@@ -2494,24 +2523,32 @@ window.EXTERNAL_SPOTS_DATA = {
       "isPass": true,
       "steps": [
         {
-          "time": "07:06/07:13~08:45",
-          "item": "城崎溫泉駅 ➔ 豐岡駅 ➔ 天橋立駅 (JR山陰本線普通車 ➔ 京都丹後鐵道宮豐線)",
-          "mode": "電車/快速",
+          "time": "07:13~08:45",
+          "item": "城崎溫泉駅 ➔ 豐岡駅 ➔ 天橋立駅 (JR特急はまかぜ2號 ➔ 京都丹後鐵道宮豐線)",
+          "mode": "JR 特急 / 丹鐵",
           "cost": "Pass包含\n(🎫 JR Pass / 丹後伊根Free)",
-          "jrSeat": "🟢 免劃位（07:06→08:45 JR 山陰本線普通車＋京都丹後鐵道普通/快速車・全車自由入座）",
-          "jrSeatType": "free",
-          "details": "搭乘 07:06（普通車）或 07:13（JR 特急はまかぜ2號）自城崎溫泉發車 ➔ 07:22 抵豐岡站轉乘京都丹後鐵道宮豐線（07:29發）➔ 08:45 抵達天橋立駅，全段持 JR Pass 或丹後天橋立伊根周遊券均包含此段車程",
+          "jrSeat": "🔴 必須先劃位（Pass 免費）：07:13 城崎溫泉➔07:22 豐岡「特急はまかぜ 2 號」為全車指定席、無自由席，須先劃指定席！後續 07:29 豐岡➔08:45 天橋立丹鐵宮豐線為普通車免劃位（備案：07:06 普通車 07:19 抵豐岡免劃位）。",
+          "jrSeatType": "must",
+          "details": "持 JR Pass 免費劃位搭乘 07:13「JR 特急はまかぜ 2 號（全車指定席）」自城崎溫泉發車 ➔ 07:22 抵豐岡（轉乘 7 分鐘），轉乘 07:29 京都丹後鐵道宮豐線（当駅始発・西舞鶴行）➔ 08:45 抵達天橋立駅，全段 JR Pass 免費包含！（備案：若改搭 07:06 普通車則 07:19 抵豐岡、轉乘 10 分鐘、免劃位）",
           "images": [
-            {
-              "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_1.jpg",
-              "caption": "城崎溫泉 07:06 ➔ 天橋立 08:45 時刻表"
-            },
             {
               "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_0713.jpg",
               "caption": "城崎溫泉 07:13 (特急はまかぜ2號) ➔ 豐岡 ➔ 天橋立 08:45"
+            },
+            {
+              "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_0706.jpg",
+              "caption": "備案：城崎溫泉 07:06 (普通車) ➔ 豐岡 07:19/07:29 ➔ 天橋立 08:45"
+            },
+            {
+              "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_1.jpg",
+              "caption": "城崎溫泉 ➔ 天橋立 班次總覽 (2027/01/15)"
+            },
+            {
+              "url": "timetables/platform_d4_s0.png",
+              "caption": "🚏 城崎➔天橋立月台"
             }
           ],
-          "title": "城崎溫泉駅 ➔ 豐岡駅 ➔ 天橋立駅 (JR山陰本線普通車 ➔ 京都丹後鐵道宮豐線)"
+          "title": "城崎溫泉駅 ➔ 豐岡駅 ➔ 天橋立駅 (JR特急はまかぜ2號 ➔ 京都丹後鐵道宮豐線)"
         },
         {
           "time": "09:00~09:12",
@@ -2567,7 +2604,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "路線公車",
           "cost": "KKday電子票\n(🎫 丹後天橋立伊根フリー)",
           "details": "11:24 於元伊勢籠神社前站牌搭乘丹海巴士 ➔ 11:50 抵達「伊根湾めぐり・日出」站 (丹後天橋立伊根周遊券全額涵蓋，免另付費)\n🚌 丹後海陸交通 (丹海巴士) 時刻表網站：https://www.tankai.jp/tw/bus/tankai-bus/",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d4_s6.png",
+              "caption": "🚏 籠神社➔伊根巴士"
+            }
+          ],
           "title": "神社前 (籠神社前) ➔ 伊根灣巡游觀光船日出站 (丹海路線巴士 伊根線/蒲入線)",
           "link": "https://www.tankai.jp/tw/bus/tankai-bus/"
         },
@@ -2595,7 +2637,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "路線公車",
           "cost": "KKday電子票\n(🎫 丹後天橋立伊根フリー)",
           "details": "13:09 於伊根灣日出站搭乘丹海巴士回程 ➔ 14:02 準時抵達天橋立車站 (憑周遊券免費搭乘)\n🚌 丹後海陸交通 (丹海巴士) 時刻表網站：https://www.tankai.jp/tw/bus/tankai-bus/",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d4_s9.png",
+              "caption": "🚏 伊根➔天橋立巴士"
+            }
+          ],
           "title": "伊根灣日出站 ➔ 天橋立駅 (丹海路線巴士 返站)",
           "link": "https://www.tankai.jp/tw/bus/tankai-bus/"
         },
@@ -2620,6 +2667,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d4_amanohashidate_to_yonago_1521.jpg",
               "caption": "天橋立 15:21 ➔ 豐岡 ➔ 濱坂 ➔ 鳥取 ➔ 米子 21:54 乘車時刻表 (在豐岡可以從2F直通AITY超市，1樓超市買晚餐)"
+            },
+            {
+              "url": "timetables/platform_d4_s11.png",
+              "caption": "🚏 天橋立➔米子月台"
             }
           ],
           "title": "天橋立駅 ➔ 米子駅 (丹鐵宮豐線 ➔ 豐岡 ➔ JR山陰本線 ➔ 濱坂 ➔ 鳥取 ➔ JR特急スーパーまつかぜ13號)"
@@ -2638,6 +2689,10 @@ window.EXTERNAL_SPOTS_DATA = {
         "kinosaki_onsen_to_amanohashidate": {
           "notes": "7:06-8:45",
           "images": [
+            {
+              "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_0706.jpg",
+              "caption": "城崎溫泉 07:06 (普通車) ➔ 豐岡 07:19/07:29 ➔ 天橋立 08:45"
+            },
             {
               "name": "1791510298995.jpg",
               "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_1.jpg",
@@ -2713,6 +2768,10 @@ window.EXTERNAL_SPOTS_DATA = {
           "notes": "7:06-8:45",
           "images": [
             {
+              "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_0706.jpg",
+              "caption": "城崎溫泉 07:06 (普通車) ➔ 豐岡 07:19/07:29 ➔ 天橋立 08:45"
+            },
+            {
               "name": "1791510298995.jpg",
               "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_1.jpg",
               "type": "image/jpeg",
@@ -2729,6 +2788,10 @@ window.EXTERNAL_SPOTS_DATA = {
         "morning_origin_4": {
           "notes": "7:06-8:45",
           "images": [
+            {
+              "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_0706.jpg",
+              "caption": "城崎溫泉 07:06 (普通車) ➔ 豐岡 07:19/07:29 ➔ 天橋立 08:45"
+            },
             {
               "name": "1791510298995.jpg",
               "url": "timetables/d4_kinosaki_onsen_to_amanohashidate_1.jpg",
@@ -2782,6 +2845,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d5_yonago_to_yasugi_0828.jpg",
               "caption": "米子駅 08:28 ➔ 安來駅 08:36 (JR 山陰本線普通車・免劃位)"
+            },
+            {
+              "url": "timetables/platform_d5_s0.png",
+              "caption": "🚏 米子➔安來月台"
             }
           ],
           "title": "米子駅 ➔ 安來駅 (JR 山陰本線 普通/特急)",
@@ -2793,7 +2860,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "市營公車",
           "cost": "¥200\n(⚠️ 需自費)",
           "details": "非 JR 設施・安來站前搭乘安來市營黃色公車（廣瀨線）09:12 發車 ➔ 09:38 抵達「市立病院前（月山入口）」，單程僅 200 円",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d5_s1.png",
+              "caption": "🚏 安來➔月山公車"
+            }
+          ],
           "title": "安來駅 ➔ 月山富田城 (安來市營黃色巴士)",
           "link": "https://www.city.yasugi.shimane.jp/kurashi/sumai/yellow-bus/zikokusaisinn.data/3yonagohirose-0.pdf"
         },
@@ -2812,7 +2884,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "市營公車",
           "cost": "¥200\n(⚠️ 需自費)",
           "details": "非 JR 設施・於山麓「市立病院前」搭乘黃色公車（11:20~11:29）約 9 分鐘直達足立美術館前（鷺之湯溫泉）",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d5_s3.png",
+              "caption": "🚏 月山➔足立公車"
+            }
+          ],
           "title": "月山富田城 ➔ 足立美術館 (安來市營黃色巴士)",
           "link": "https://www.city.yasugi.shimane.jp/kurashi/sumai/yellow-bus/zikokusaisinn.html"
         },
@@ -2847,6 +2924,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d5_yasugi_to_matsue_1334.jpg",
               "caption": "安來駅 13:34 ➔ 松江駅 13:48 (JR 特急やくも9號・全車指定席)"
+            },
+            {
+              "url": "timetables/platform_d5_s6.png",
+              "caption": "🚏 安來➔松江月台"
             }
           ],
           "title": "安來駅 ➔ 松江駅 (JR 特急やくも 9號)",
@@ -2858,7 +2939,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "市營公車",
           "cost": "¥210\n(⚠️ 需自費)",
           "details": "非 JR 設施・於松江站 7 號乘車處搭乘「ぐるっと松江レイクライン」觀光循環巴士（14:00→14:13）直達國寶松江城大手前",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d5_s7.png",
+              "caption": "🚏 松江城公車月台"
+            }
+          ],
           "title": "松江駅 ➔ 松江城大手前 (松江市營レイクライン觀光巴士)",
           "link": "https://matsue-bus.jp/lakeline"
         },
@@ -2887,6 +2973,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d5_matsue_to_yonago_1618.jpg",
               "caption": "松江駅 ➔ 米子駅 JR時刻表 (16:21普通 / 16:46スーパーまつかぜ / 17:10やくも)"
+            },
+            {
+              "url": "timetables/platform_d5_s9.png",
+              "caption": "🚏 松江➔米子月台"
             }
           ],
           "title": "松江駅 ➔ 米子駅 (JR 特急スーパーおき4號 / 普通車 / 特急やくも)",
@@ -2898,7 +2988,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "路線公車",
           "cost": "¥300\n(⚠️ 需自費)",
           "details": "非 JR 設施・米子站前 3 號月台搭乘日之丸路線巴士（皆生線）17:18 ➔ 17:37 直達皆生溫泉觀光中心（皆生温泉観光センター）",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d5_s10.png",
+              "caption": "🚏 米子➔皆生巴士"
+            }
+          ],
           "title": "米子駅 ➔ 皆生溫泉 (日之丸巴士皆生線)",
           "link": "https://hinomarubus.co.jp/timetable_route/2956/?tab=3#up-bus"
         },
@@ -3002,7 +3097,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "路線公車",
           "cost": "¥300\n(⚠️ 需自費)",
           "details": "依 admin 最新修正：晨間於皆生溫泉（皆生觀光中心前）搭乘日之丸巴士（皆生線）09:42 發車 ➔ 10:01 準時抵達米子站前，從容進站轉乘 JR 特急列車",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d6_s0.png",
+              "caption": "🚏 皆生➔米子巴士"
+            }
+          ],
           "title": "皆生溫泉 ➔ 米子駅 (日之丸巴士皆生線)",
           "link": "https://hinomarubus.co.jp/timetable_route/2956/?tab=3#up-bus"
         },
@@ -3018,6 +3118,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/1793849982035.jpg",
               "caption": "米子駅 ➔ 出雲市駅 (JR 特急やくも 3號 10:25~11:12)"
+            },
+            {
+              "url": "timetables/platform_d6_s1.png",
+              "caption": "🚏 米子➔出雲月台"
             }
           ],
           "title": "米子駅 ➔ 出雲市駅 (JR 山陰本線 特急やくも 3號)",
@@ -3030,7 +3134,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "路線公車",
           "cost": "¥510\n(⚠️ 需自費)",
           "details": "依 admin 最新修正：出雲市站前 1 號乘車處搭乘一畑巴士（大社・日御碕線）11:40 發車 ➔ 12:17 直達出雲大社正門前（單程 510 円，可刷 IC 卡）\n🔗 時刻表 PDF：https://bus.ichibata.co.jp/media/41b388560b1ef8c2ff8bdac82ed7509c.pdf",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d6_s2.png",
+              "caption": "🚏 出雲➔大社巴士"
+            }
+          ],
           "title": "出雲市駅 ➔ 出雲大社正門 (一畑巴士 大社・日御碕線 直達正門)",
           "link": "https://www.ichibata.co.jp/bus/rosen/taisha.html"
         },
@@ -3067,7 +3176,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "路線公車",
           "cost": "¥510\n(⚠️ 需自費)",
           "details": "飽餐後漫步至出雲大社正門站牌，搭乘一畑巴士 15:00 ➔ 15:36 返抵 JR 出雲市站，準備搭乘特急前往津和野\n🔗 回程巴士時刻表 PDF：https://bus.ichibata.co.jp/media/b07b520813bcc98fef75e7927c466e5f.pdf",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d6_s5.png",
+              "caption": "🚏 大社➔出雲巴士"
+            }
+          ],
           "title": "出雲大社正門 ➔ 出雲市駅 (一畑巴士 回程)",
           "link": "https://www.ichibata.co.jp/bus/rosen/taisha.html"
         },
@@ -3087,6 +3201,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/1793858316998.jpg",
               "caption": "【備案】出雲市 17:16 特急スーパーまつかぜ7號 ➔ 益田 19:11 直達時刻"
+            },
+            {
+              "url": "timetables/platform_d6_s6.png",
+              "caption": "🚏 出雲➔益田月台"
             }
           ],
           "img": "timetables/1794179854311.jpg",
@@ -3267,6 +3385,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d7_masuda_to_tsuwano_0734.jpg",
               "caption": "益田 07:34 ➔ 津和野 08:14 (JR山口線普通・直達免轉車)"
+            },
+            {
+              "url": "timetables/platform_d7_s0.png",
+              "caption": "🚏 益田➔津和野月台"
             }
           ],
           "link": ""
@@ -3306,6 +3428,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d7_tsuwano_to_higashihagi_list.jpg",
               "caption": "津和野 ➔ 東萩 班次一覽 (10:03 / 12:29 / 16:55)"
+            },
+            {
+              "url": "timetables/platform_d7_s3.png",
+              "caption": "🚏 津和野➔東萩月台"
             }
           ],
           "title": "津和野駅 ➔ 益田駅 ➔ 東萩駅 (JR 山口線 轉 山陰本線普通車)",
@@ -3317,7 +3443,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "市營公車",
           "cost": "¥100\n(⚠️ 需自費)",
           "details": "抵達東萩站 (14:39) 後，銜接 14:42 萩循環公車「まぁーるバス（西回）」➔ 14:53 直達萩城跡。\n💡 備案：若沒趕上 14:42，改先徒步前往飯店寄放行李（約 20 分），再至飯店前「萩バスセンター（萩巴士中心）」搭乘 15:20 班次 ➔ 15:38 抵達萩城跡（單程均為 100 円）。",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d7_s4.png",
+              "caption": "🚏 東萩➔萩城巴士"
+            }
+          ],
           "title": "東萩駅 / 萩バスセンター ➔ 萩城跡指月公園 (萩循環巴士 まぁーるバス 西回線)",
           "link": "https://www.city.hagi.lg.jp/uploaded/attachment/28216.pdf"
         },
@@ -3336,7 +3467,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "市營公車",
           "cost": "¥100\n(⚠️ 需自費)",
           "details": "於「萩城跡・指月公園入口」搭乘萩循環公車「まぁーるバス（西回）」16:23 發車 ➔ 16:38 抵達「萩バスセンター（萩巴士中心）」站（票價 100 円，車程 15 分鐘），下車對面即達「萩の御厨 高大」割烹餐廳。",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d7_s6.png",
+              "caption": "🚏 萩城➔高大巴士"
+            }
+          ],
           "title": "萩城跡 ➔ 萩の御厨 高大 (萩循環巴士 まぁーるバス 西回線)",
           "link": "https://www.city.hagi.lg.jp/uploaded/attachment/28216.pdf"
         },
@@ -3510,6 +3646,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d8_higashihagi_to_nagatofuruichi_1.jpg",
               "caption": "東萩 ➔ 長門古市 班次總覽"
+            },
+            {
+              "url": "timetables/platform_d8_s0.png",
+              "caption": "🚏 東萩➔長門古市"
             }
           ],
           "title": "東萩駅 ➔ 長門市駅 ➔ 長門古市駅 (JR 山陰本線普通車)",
@@ -3566,6 +3706,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d8_nagatofuruichi_to_hofu_1209.jpg",
               "caption": "長門古市 12:09 ➔ 新下關 ➔ 新山口 14:39/14:55 ➔ 防府 15:11 完整轉乘明細"
+            },
+            {
+              "url": "timetables/platform_d8_s4.png",
+              "caption": "🚏 古市➔防府月台"
             }
           ],
           "title": "長門古市駅 ➔ 小串 ➔ 幡生 ➔ 新下關 ➔ 新山口 (14:39/14:55) ➔ 防府駅 (山陰本線 + 新幹線こだま956號 + 山陽本線)",
@@ -3593,6 +3737,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d8_hofu_to_shinyamaguchi_1719.jpg",
               "caption": "防府駅 ➔ 新山口駅 (JR山陽本線 330円) 17:19 / 17:56 / 18:26 時刻表 (免劃位)"
+            },
+            {
+              "url": "timetables/platform_d8_s6.png",
+              "caption": "🚏 防府➔新山口月台"
             }
           ],
           "title": "防府天滿宮 ➔ 防府駅 (防長巴士 16:55-17:00) ➔ 新山口駅 (JR山陽本線 17:19-17:35)"
@@ -3804,6 +3952,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d9_shin_yamaguchi_to_akiyoshido_1.jpg",
               "caption": "新山口駅 ➔ 秋芳洞 (防長巴士 7:35-8:10) 時刻表"
+            },
+            {
+              "url": "timetables/platform_d9_s0.png",
+              "caption": "🚏 秋芳洞巴士乘車處"
             }
           ],
           "title": "Comfort Hotel 新山口 退房＆黑貓宅急便寄回大行李至岡山 ➔ 新山口駅搭乘巴士前往秋芳洞",
@@ -3828,6 +3980,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d9_akiyoshido_to_yamaguchi_1044.jpg",
               "caption": "秋芳洞 10:44 ➔ 山口県庁前 11:38 (中國JR巴士秋吉線)"
+            },
+            {
+              "url": "timetables/platform_d9_s2.png",
+              "caption": "🚏 秋芳洞➔山口巴士"
             }
           ],
           "title": "秋芳洞 ➔ 山口県庁前 (中國JR巴士秋吉線・步行15分至香山公園)",
@@ -3853,6 +4009,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d9_rurikoji_to_yamaguchi_bus.jpg",
               "caption": "山口市社區巴士 大内ルート (香山公園五重塔 12:40 ➔ 山口駅 12:53)"
+            },
+            {
+              "url": "timetables/platform_d9_s4.png",
+              "caption": "🚏 五重塔➔山口巴士"
             }
           ],
           "title": "香山公園五重塔 ➔ 山口駅 (防長/山口市社區巴士 大內路線・往若宮病院方向)"
@@ -3879,6 +4039,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d9_yamaguchi_to_iwakuni_1333.jpg",
               "caption": "山口 13:33 ➔ 新山口 13:59/14:11 (のぞみ34號) ➔ 廣島 14:42/15:00 ➔ 岩國 15:49"
+            },
+            {
+              "url": "timetables/platform_d9_s6.png",
+              "caption": "🚏 山口➔岩國月台"
             }
           ],
           "title": "山口駅 ➔ 新山口 ➔ 廣島 ➔ 岩國駅 (JR山口線 + 新幹線のぞみ34號 + 山陽本線)"
@@ -3994,7 +4158,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "路線公車",
           "cost": "¥300\n(⚠️ 需自費)",
           "details": "岩國住宿退房（大行李可寄放飯店櫃檯或岩國站置物櫃），於 JR 岩國站前搭乘いわくにバス「岩国駅−由宇カープ練習場（由宇カープ練習場行）」，08:30 發車 ➔ 08:45 抵達錦帶橋（⚠️ 需確認時刻表）。",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d10_s0.png",
+              "caption": "🚏 岩國➔錦帶橋巴士"
+            }
+          ],
           "link": "",
           "title": "JR 岩國駅 ➔ 錦帶橋 (いわくにバス・岩国駅−由宇カープ練習場線)"
         },
@@ -4014,7 +4183,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "cost": "¥300\n(⚠️ 需自費)",
           "details": "於錦帶橋搭乘いわくにバス（岩国駅−新岩国駅線・岩国駅行）11:00 發車 ➔ 11:20 抵達 JR 岩國站，取回寄放行李並銜接 11:57 JR 山陽本線。",
           "link": "",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d10_s2.png",
+              "caption": "🚏 錦帶橋➔岩國巴士"
+            }
+          ],
           "title": "錦帶橋 ➔ JR 岩國駅 (いわくにバス・岩国駅−新岩国駅線 岩国駅行)"
         },
         {
@@ -4030,6 +4204,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d10_iwakuni_to_miyajimaguchi_1157.jpg",
               "caption": "岩國 11:57 ➔ 宮島口 12:19 (JR山陽本線普通・直達免轉車)"
+            },
+            {
+              "url": "timetables/platform_d10_s3.png",
+              "caption": "🚏 岩國➔宮島口月台"
             }
           ],
           "title": "JR 岩國駅 ➔ 宮島口駅 (JR 山陽本線普通車)"
@@ -4083,6 +4261,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d10_miyajimaguchi_to_hiroshima_1503.jpg",
               "caption": "宮島口駅 ➔ 廣島駅 (JR山陽本線 420円) 15:03 / 15:20 / 15:32 時刻表 (免劃位)"
+            },
+            {
+              "url": "timetables/platform_d10_s8.png",
+              "caption": "🚏 宮島口➔廣島月台"
             }
           ],
           "title": "宮島口駅 ➔ 廣島駅 (JR 山陽本線普通車 返廣島站連住)",
@@ -4230,6 +4412,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d11_hiroshima_meipurupu_route.jpg",
               "caption": "廣島觀光循環巴士 ひろしまめいぷる〜ぷ 停靠站路線圖"
+            },
+            {
+              "url": "timetables/platform_d11_s0.png",
+              "caption": "🚏 楓葉巴士乘車處"
             }
           ],
           "link": "https://www.hiroden.co.jp/"
@@ -4335,7 +4521,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "cost": "約¥1,600\n(⚠️ 需自費)",
           "details": "🚋 路面電車（建議 06:30 出發）：\n• 廣島電鐵 6 號線（当駅始発 江波行）06:38 ➔ 06:48「紙屋町西電停」下車（①番ホーム 紙屋町・市役所経由 宇品行き於「紙屋町東電停」下車；②番ホーム 宮島行き / ⑥番ホーム 江波行き於「紙屋町西電停」下車）。\n🚶 轉乘動線：由 SOGO 百貨與「紙屋町 Shareo（シャレオ）」地下街出入口，可直接走進建築物搭乘手扶梯或電梯直達 3 樓巴士總站，步行至巴士中心。\n🚌 廣電巴士：於 ⑧番ホーム搭乘「吉田営業所行き」路線巴士（07:15 ➔ 08:56 或 07:45 ➔ 09:26），於「安芸高田市役所前」下車步行約 5 分鐘即達吉田郡山城麓。",
           "link": "https://www.hiroden.co.jp/bus/route/n-72.html",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d12_s0.png",
+              "caption": "🚏 廣電＋巴士月台"
+            }
+          ],
           "title": "廣島駅 ➔ 紙屋町西 (廣電6號線 06:38-06:48) ➔ 廣島巴士中心 ➔ 安藝高田市役所前 (07:15-08:56)"
         },
         {
@@ -4353,7 +4544,12 @@ window.EXTERNAL_SPOTS_DATA = {
           "mode": "高速/路線巴士",
           "cost": "約¥1,380\n(⚠️ 需自費)",
           "details": "搭乘 10:42 發車巴士返回廣島市區 / 廣島站（12:16 抵達），銜接 13:18 山陽新幹線前往福山",
-          "images": [],
+          "images": [
+            {
+              "url": "timetables/platform_d12_s2.png",
+              "caption": "🚏 吉田➔廣島巴士"
+            }
+          ],
           "title": "安藝高田市役所前 ➔ 廣島駅 (廣電巴士返程)",
           "link": "https://www.hiroden.co.jp/bus/route/n-72.html"
         },
@@ -4369,6 +4565,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d12_hiroshima_to_fukuyama_1318.jpg",
               "caption": "廣島駅 13:18 ➔ 福山駅 13:41 (山陽新幹線のぞみ28號 自由席4,510円) 時刻表"
+            },
+            {
+              "url": "timetables/platform_d12_s3.png",
+              "caption": "🚏 廣島➔福山月台"
             }
           ],
           "title": "廣島駅 ➔ 福山駅 (JR 山陽新幹線 のぞみ 28 號)",
@@ -4502,6 +4702,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d13_fukuyama_to_bitchu_0941.jpg",
               "caption": "福山 09:41 ➔ 岡山 09:57 ➔ 備中高梁 10:47 (新幹線+特急やくも7號 4,390円) 時刻表"
+            },
+            {
+              "url": "timetables/platform_d13_s1.png",
+              "caption": "🚏 福山➔高梁月台"
             }
           ],
           "title": "福山駅 ➔ 岡山駅 ➔ 備中高梁駅 (JR山陽新幹線のぞみ12號 轉 特急やくも7號)",
@@ -4546,6 +4750,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d13_bitchu_to_okayama_1345.jpg",
               "caption": "備中高梁 13:45 ➔ 岡山 14:43 (JR伯備線普通車 860円 直達免換車) 時刻表"
+            },
+            {
+              "url": "timetables/platform_d13_s4.png",
+              "caption": "🚏 高梁➔岡山月台"
             }
           ],
           "title": "備中高梁駅 ➔ 岡山駅 (JR 伯備線 普通車直達・13:35後班次)",
@@ -4717,6 +4925,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d14_okayama_to_bizen_ichinomiya_0644.jpg",
               "caption": "岡山 06:44 ➔ 備前一宮 06:58 (JR桃太郎線 10番線・¥210)"
+            },
+            {
+              "url": "timetables/platform_d14_s0.png",
+              "caption": "🚏 岡山➔備前一宮"
             }
           ],
           "title": "VIA INN 岡山 退房・寄放行李 ➔ 岡山駅 ➔ 備前一宮駅 (JR 桃太郎線 06:44 發車)"
@@ -4744,6 +4956,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d14_bizen_ichinomiya_to_kibitsu_list.jpg",
               "caption": "備前一宮 ➔ 吉備津 時刻表班次清單 (07:45 / 08:23 / 08:50)"
+            },
+            {
+              "url": "timetables/platform_d14_s2.png",
+              "caption": "🚏 備前一宮➔吉備津"
             }
           ],
           "title": "備前一宮駅 ➔ 吉備津駅 (JR 桃太郎線 07:45 發車・3分鐘直達；附備用步行方案)"
@@ -4771,6 +4987,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d14_kibitsu_to_okayama_0956.jpg",
               "caption": "吉備津 09:56 ➔ 岡山 10:11 (JR桃太郎線 詳細路線圖)"
+            },
+            {
+              "url": "timetables/platform_d14_s4.png",
+              "caption": "🚏 吉備津➔岡山月台"
             }
           ],
           "title": "吉備津駅 ➔ 岡山駅 (JR 桃太郎線・搭乘 09:29 或 09:56 發車・返回岡山站領取行李)"
@@ -4794,6 +5014,10 @@ window.EXTERNAL_SPOTS_DATA = {
             {
               "url": "timetables/d13_okayama_to_airport_bus_2.jpg",
               "caption": "岡山站西口 21號乘車處 ➔ 岡山桃太郎機場 (利木津巴士時刻表)"
+            },
+            {
+              "url": "timetables/platform_d14_s6.png",
+              "caption": "🚏 岡山➔機場巴士"
             }
           ],
           "title": "岡山駅西口 ➔ 岡山桃太郎機場 (機場利木津巴士 直達機場)"
