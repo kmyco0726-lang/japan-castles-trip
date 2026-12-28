@@ -1,0 +1,24 @@
+{
+  "name": "山陰山陽 14天 鐵道名城溫泉之旅",
+  "short_name": "山陰山陽14日",
+  "description": "2027 山陰山陽 14天百名城・鐵道・溫泉行程手冊（支援離線瀏覽與時刻表快取）",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFCF6",
+  "theme_color": "#FFFCF6",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
