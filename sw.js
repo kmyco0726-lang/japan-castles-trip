@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'jp-trip-offline-v1';
+const CACHE_VERSION = 'jp-trip-offline-v2';
 const PRECACHE_ASSETS = [
   './',
   './index.html',

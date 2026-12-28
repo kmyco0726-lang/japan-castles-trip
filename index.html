@@ -2,7 +2,7 @@
 <html lang="zh-TW">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>山陰山陽 14天 鐵道名城溫泉之旅 ｜ 日系繪本行程手冊</title>
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#FFFCF6">
@@ -87,6 +87,8 @@
       font-size: 1.05rem;
       color: var(--ink);
       text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .nav-brand-icon {
@@ -1198,17 +1200,24 @@
 
     .check-item {
       display: flex;
-      align-items: flex-start;
-      gap: 10px;
+      flex-direction: column;
+      gap: 8px;
       background: var(--card-white);
       border: var(--border-thin);
       border-radius: var(--radius-md);
       padding: 10px 12px;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
       cursor: default;
       user-select: text;
       -webkit-user-select: text;
       transition: background 0.15s, border-color 0.15s;
+    }
+
+    .check-top-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      width: 100%;
     }
 
     .check-item:hover {
@@ -1693,17 +1702,18 @@
 
     .check-title-row {
       display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
     }
 
     .check-text {
-      font-size: 0.88rem;
+      font-size: 0.92rem;
       font-weight: 700;
       color: var(--ink);
-      line-height: 1.4;
-      flex: 1;
+      line-height: 1.5;
+      width: 100%;
+      word-break: break-word;
     }
 
     .check-badge {
@@ -1743,14 +1753,14 @@
     }
 
     .check-meta-box {
-      margin-top: 6px;
-      font-size: 0.79rem;
+      margin-top: 8px;
+      font-size: 0.83rem;
       background: #f8fafc;
       border: 1px dashed #cbd5e1;
-      border-radius: 6px;
-      padding: 7px 10px;
+      border-radius: 8px;
+      padding: 8px 10px;
       color: #475569;
-      line-height: 1.5;
+      line-height: 1.6;
       user-select: text;
       -webkit-user-select: text;
       cursor: text;
@@ -1758,24 +1768,60 @@
 
     .check-meta-line {
       display: flex;
-      margin-bottom: 3px;
-      gap: 6px;
+      flex-direction: column;
+      margin-bottom: 7px;
+      gap: 3px;
     }
 
     .check-meta-line:last-child {
       margin-bottom: 0;
     }
 
+    .check-meta-date {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 7px 9px;
+      margin-bottom: 7px;
+    }
+    .check-meta-date .check-meta-label { color: #1d4ed8; }
+    .check-meta-date .check-meta-val { color: #1e3a8a; font-weight: 800; }
+
+    .check-meta-pickup {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 8px;
+      padding: 7px 9px;
+      margin-bottom: 7px;
+    }
+    .check-meta-pickup .check-meta-label { color: #dc2626; }
+    .check-meta-pickup .check-meta-val { color: #991b1b; font-weight: 800; }
+
+    [data-theme="dark"] .check-meta-date {
+      background: #0c2744;
+      border-color: #1d4ed8;
+    }
+    [data-theme="dark"] .check-meta-date .check-meta-label { color: #93c5fd; }
+    [data-theme="dark"] .check-meta-date .check-meta-val { color: #dbeafe; }
+
+    [data-theme="dark"] .check-meta-pickup {
+      background: #3b1219;
+      border-color: #b91c1c;
+    }
+    [data-theme="dark"] .check-meta-pickup .check-meta-label { color: #fca5a5; }
+    [data-theme="dark"] .check-meta-pickup .check-meta-val { color: #fee2e2; }
+
     .check-meta-label {
       font-weight: 800;
       color: #334155;
-      white-space: nowrap;
-      flex-shrink: 0;
+      font-size: 0.8rem;
+      line-height: 1.4;
     }
 
     .check-meta-val {
-      color: #475569;
+      color: #334155;
       word-break: break-word;
+      line-height: 1.6;
     }
 
     .btn-add-todo {
@@ -1828,21 +1874,193 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 12px 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 10px 12px;
       border-bottom: var(--border-thick);
       background: var(--yamabuki-light);
     }
 
-    .modal-body {
-      padding: 14px;
-      overflow-y: auto;
-      text-align: center;
+    .modal-zoom-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-left: auto;
     }
 
-    .modal-body img {
-      max-width: 100%;
+    .btn-zoom {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1.5px solid #475569;
+      border-radius: 7px;
+      padding: 3px 8px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 900;
+      cursor: pointer;
+      min-width: 30px;
+      line-height: 1.3;
+    }
+
+    .btn-zoom:active {
+      transform: scale(0.95);
+    }
+
+    .zoom-pct-label {
+      font-size: 0.76rem;
+      font-weight: 900;
+      color: #334155;
+      min-width: 40px;
+      text-align: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .modal-body {
+      padding: 0;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .modal-zoom-stage {
+      flex: 1;
+      min-height: 0;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 10px;
+      text-align: center;
+      background: rgba(15, 23, 42, 0.05);
+      touch-action: pan-x pan-y;
+    }
+
+    .modal-zoom-stage img {
+      display: block;
+      margin: 0 auto;
+      width: 100%;
+      max-width: none;
+      height: auto;
       border-radius: var(--radius-md);
       border: var(--border-thin);
+      transition: width 0.14s ease-out;
+      cursor: zoom-in;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .modal-zoom-stage img.zoomed {
+      cursor: zoom-out;
+    }
+
+    .modal-caption-bar {
+      padding: 8px 12px;
+      border-top: 1px dashed #cbd5e1;
+      background: var(--bg-washi);
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    [data-theme="dark"] .btn-zoom {
+      background: #18181b;
+      color: #f4f4f5;
+      border-color: #71717a;
+    }
+
+    [data-theme="dark"] .zoom-pct-label {
+      color: #e4e4e7;
+    }
+
+    [data-theme="dark"] .modal-zoom-stage {
+      background: #09090b;
+    }
+
+    [data-theme="dark"] .modal-caption-bar {
+      background: #27272a;
+      border-top-color: #3f3f46;
+    }
+
+    /* 📱 手機小螢幕排版最佳化：避免文字被擠壓、最大化閱讀與看圖空間 */
+    @media (max-width: 640px) {
+      .navbar {
+        padding: 0 10px;
+        gap: 8px;
+      }
+      .nav-brand-text {
+        display: none;
+      }
+      .nav-links {
+        gap: 6px;
+        flex: 1;
+      }
+      .nav-link {
+        padding: 5px 9px;
+        font-size: 0.8rem;
+      }
+      .container {
+        padding: 0 8px;
+      }
+      .washi-card {
+        padding: 12px 10px;
+        border-radius: 16px;
+      }
+      .timeline-container {
+        padding-left: 16px;
+      }
+      .timeline-container::before {
+        left: 4px;
+        width: 3px;
+      }
+      .timeline-node::before {
+        left: -17px;
+        width: 11px;
+        height: 11px;
+        border-width: 2px;
+      }
+      .step-card {
+        padding: 11px 10px;
+        border-radius: 14px;
+      }
+      .step-title {
+        font-size: 0.96rem;
+        line-height: 1.45;
+      }
+      .step-desc {
+        font-size: 0.86rem;
+        line-height: 1.65;
+      }
+      .jr-seat-box {
+        padding: 8px 10px;
+        font-size: 0.82rem;
+        gap: 6px;
+      }
+      .checklist-category-title {
+        flex-wrap: wrap;
+        font-size: 0.94rem;
+      }
+      .check-item {
+        padding: 10px 9px;
+        gap: 8px;
+      }
+      .check-meta-box {
+        padding: 8px 9px;
+        font-size: 0.84rem;
+      }
+      /* 手機上看圖片彈窗改全螢幕滿版，放大檢視更清楚 */
+      .modal-overlay {
+        padding: 0;
+      }
+      .modal-content {
+        max-width: 100vw;
+        width: 100vw;
+        max-height: 100dvh;
+        height: 100dvh;
+        border-radius: 0;
+        border: none;
+      }
+      .modal-zoom-stage {
+        padding: 6px;
+      }
     }
 
     .btn-close {
@@ -2271,7 +2489,7 @@
           <path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h6M9 14h6M9 18h6"/>
         </svg>
       </span>
-      <span>山陰山陽 14天</span>
+      <span class="nav-brand-text">山陰山陽 14天</span>
     </a>
     <div class="nav-links">
       <a href="#itinerary" class="nav-link" data-tab="itinerary">🗓️ 行程</a>
@@ -2533,16 +2751,27 @@
     </div>
   </div>
 
-  <!-- 圖片 Lightbox 彈窗 -->
+  <!-- 圖片 Lightbox 彈窗（支援雙指縮放、雙擊放大與按鈕縮放） -->
   <div class="modal-overlay" id="photoModal">
     <div class="modal-content">
       <div class="modal-header">
-        <span style="font-weight:900; font-size:0.95rem; color:#1e3a8a;" id="modalTitle">時刻表圖片</span>
-        <button class="btn-close" onclick="closeModal()">✕</button>
+        <span style="font-weight:900; font-size:0.9rem; color:var(--ink);" id="modalTitle">時刻表圖片</span>
+        <div class="modal-zoom-controls">
+          <button type="button" class="btn-zoom" onclick="adjustModalZoom(-0.4)" title="縮小">－</button>
+          <span class="zoom-pct-label" id="modalZoomPct">100%</span>
+          <button type="button" class="btn-zoom" onclick="adjustModalZoom(0.4)" title="放大">＋</button>
+          <button type="button" class="btn-zoom" onclick="toggleModalZoomPreset()" title="快速切換放大/適應螢幕">🔍</button>
+          <button type="button" class="btn-close" onclick="closeModal()" aria-label="關閉">✕</button>
+        </div>
       </div>
       <div class="modal-body">
-        <img id="modalImg" src="" alt="時刻表縮圖">
-        <p style="font-size:0.8rem; color:#64748b; margin-top:8px;" id="modalCaption"></p>
+        <div class="modal-zoom-stage" id="modalZoomStage">
+          <img id="modalImg" src="" alt="時刻表縮圖">
+        </div>
+        <div class="modal-caption-bar">
+          <p style="font-size:0.8rem; color:var(--ink); font-weight:700; margin:0;" id="modalCaption"></p>
+          <p style="font-size:0.72rem; color:#64748b; margin:3px 0 0;">👆 雙擊圖片或按 ＋／－ 放大，支援雙指縮放與拖曳滑動</p>
+        </div>
       </div>
     </div>
   </div>
@@ -7015,6 +7244,7 @@ const HOTELS_DATA = [
       safe = safe.replace(/(🎫?【[^】]*KKday[^】]*】)([^\n<]*)/g, '<span class="ticket-src-kkday">$1</span><span class="ticket-src-kkday-text">$2</span>');
       safe = safe.replace(/(🎫?【[^】]*JR 山陽[^】]*】)([^\n<]*)/g, '<span class="ticket-src-jrwest">$1</span><span class="ticket-src-jrwest-text">$2</span>');
       safe = safe.replace(/(🎫?【[^】]*Klook[^】]*】)/g, '<span class="ticket-src-klook">$1</span>');
+      safe = safe.replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>');
       return safe.replace(/\n/g, '<br>');
     }
 
@@ -8265,6 +8495,13 @@ const HOTELS_DATA = [
       renderChecklist();
     }
 
+    function formatChecklistText(str) {
+      if (!str) return '';
+      return escapeHtml(str)
+        .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/\n/g, '<br>');
+    }
+
     function renderCheckItem(it, cIdx, iIdx) {
       const hasMeta = it.useDate || it.location || it.price || it.content || it.details || it.pickup || (it.enStations && it.enStations.length) || (it.buyLinks && it.buyLinks.length);
       let badgeClass = 'badge-info';
@@ -8274,27 +8511,29 @@ const HOTELS_DATA = [
 
       return `
       <div class="check-item ${it.checked ? 'done' : ''}" onclick="toggleTodo(${cIdx}, ${iIdx}, false)">
-        <div class="check-box-custom" onclick="event.stopPropagation(); toggleTodo(${cIdx}, ${iIdx}, true)" title="點擊切換完成狀態">
-          ${it.checked ? '✓' : ''}
-        </div>
-        <div class="check-content-wrap">
-          <div class="check-title-row">
-            ${it.badge ? `<span class="check-badge ${badgeClass}">${escapeHtml(it.badge)}</span>` : ''}
-            <span class="check-text">${escapeHtml(it.text)}</span>
+        <div class="check-top-row">
+          <div class="check-box-custom" onclick="event.stopPropagation(); toggleTodo(${cIdx}, ${iIdx}, true)" title="點擊切換完成狀態">
+            ${it.checked ? '✓' : ''}
           </div>
-          ${hasMeta ? `
-            <div class="check-meta-box" onclick="event.stopPropagation()">
-              ${it.useDate ? `<div class="check-meta-line" style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; padding:5px 8px; margin-bottom:5px;"><span class="check-meta-label" style="color:#1d4ed8;">🗓️ 使用日期：</span><span class="check-meta-val" style="color:#1e3a8a; font-weight:800;">${escapeHtml(it.useDate)}</span></div>` : ''}
-              ${it.pickup ? `<div class="check-meta-line" style="background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:6px 8px; margin-bottom:4px;"><span class="check-meta-label" style="color:#dc2626;">🎫 領票須知：</span><span class="check-meta-val" style="color:#991b1b; font-weight:800;">${escapeHtml(it.pickup)}</span></div>` : ''}
-              ${it.location ? `<div class="check-meta-line"><span class="check-meta-label">📍 購入地點：</span><span class="check-meta-val">${escapeHtml(it.location)}</span></div>` : ''}
-              ${it.price ? `<div class="check-meta-line"><span class="check-meta-label">💰 套票價錢：</span><span class="check-meta-val">${escapeHtml(it.price)}</span></div>` : ''}
-              ${it.content ? `<div class="check-meta-line"><span class="check-meta-label">📋 套票內容：</span><span class="check-meta-val">${escapeHtml(it.content)}</span></div>` : ''}
-              ${(it.buyLinks && it.buyLinks.length) ? `<div class="check-meta-line" style="flex-direction:column; gap:3px; margin-top:5px;"><span class="check-meta-label" style="color:#a16207;">🔗 官方／線上購票連結：</span><div class="ticket-link-wrap">${it.buyLinks.map(lk => `<a href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer" class="ticket-buy-link" onclick="event.stopPropagation()"><span>🛒</span><span>${escapeHtml(lk.label)}</span><span>↗</span></a>`).join('')}</div></div>` : ''}
-              ${(it.enStations && it.enStations.length) ? `<div class="check-meta-line" style="flex-direction:column; gap:3px; margin-bottom:6px;"><span class="check-meta-label" style="color:#1d4ed8;">🔤 官網英文站名（點一下直接複製）：</span><div class="en-station-wrap">${it.enStations.map(st => `<button type="button" class="en-station-chip" onclick="event.stopPropagation(); copyStationEn('${escapeHtml(st.en)}', this)" title="點擊複製英文：${escapeHtml(st.en)}"><span>📋</span><span>${escapeHtml(st.zh)}</span><strong>${escapeHtml(st.en)}</strong></button>`).join('')}</div></div>` : ''}
-              ${it.details ? `<div class="check-meta-line"><span class="check-meta-label">ℹ️ 劃位說明：</span><span class="check-meta-val">${escapeHtml(it.details)}</span></div>` : ''}
+          <div class="check-content-wrap">
+            <div class="check-title-row">
+              ${it.badge ? `<span class="check-badge ${badgeClass}">${escapeHtml(it.badge)}</span>` : ''}
+              <span class="check-text">${escapeHtml(it.text)}</span>
             </div>
-          ` : ''}
+          </div>
         </div>
+        ${hasMeta ? `
+          <div class="check-meta-box" onclick="event.stopPropagation()">
+            ${it.useDate ? `<div class="check-meta-line check-meta-date"><span class="check-meta-label">🗓️ 使用日期：</span><span class="check-meta-val">${formatChecklistText(it.useDate)}</span></div>` : ''}
+            ${it.pickup ? `<div class="check-meta-line check-meta-pickup"><span class="check-meta-label">🎫 領票須知：</span><span class="check-meta-val">${formatChecklistText(it.pickup)}</span></div>` : ''}
+            ${it.location ? `<div class="check-meta-line"><span class="check-meta-label">📍 購入地點：</span><span class="check-meta-val">${formatChecklistText(it.location)}</span></div>` : ''}
+            ${it.price ? `<div class="check-meta-line"><span class="check-meta-label">💰 套票價錢：</span><span class="check-meta-val">${formatChecklistText(it.price)}</span></div>` : ''}
+            ${it.content ? `<div class="check-meta-line"><span class="check-meta-label">📋 套票內容：</span><span class="check-meta-val">${formatChecklistText(it.content)}</span></div>` : ''}
+            ${(it.buyLinks && it.buyLinks.length) ? `<div class="check-meta-line" style="margin-top:5px;"><span class="check-meta-label" style="color:#a16207;">🔗 官方／線上購票連結：</span><div class="ticket-link-wrap">${it.buyLinks.map(lk => `<a href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer" class="ticket-buy-link" onclick="event.stopPropagation()"><span>🛒</span><span>${escapeHtml(lk.label)}</span><span>↗</span></a>`).join('')}</div></div>` : ''}
+            ${(it.enStations && it.enStations.length) ? `<div class="check-meta-line" style="margin-bottom:6px;"><span class="check-meta-label" style="color:#3b82f6;">🔤 官網英文站名（點一下直接複製）：</span><div class="en-station-wrap">${it.enStations.map(st => `<button type="button" class="en-station-chip" onclick="event.stopPropagation(); copyStationEn('${escapeHtml(st.en)}', this)" title="點擊複製英文：${escapeHtml(st.en)}"><span>📋</span><span>${escapeHtml(st.zh)}</span><strong>${escapeHtml(st.en)}</strong></button>`).join('')}</div></div>` : ''}
+            ${it.details ? `<div class="check-meta-line"><span class="check-meta-label">ℹ️ 劃位說明：</span><span class="check-meta-val">${formatChecklistText(it.details)}</span></div>` : ''}
+          </div>
+        ` : ''}
       </div>
       `;
     }
@@ -8755,7 +8994,32 @@ const HOTELS_DATA = [
       if (e.target.id === 'taxiCardModal') closeTaxiCard();
     });
 
-    // 5. 圖片 Lightbox 彈窗 (計程車指差卡自動升級開啟大字互動版)
+    // 5. 圖片 Lightbox 彈窗（計程車指差卡自動升級開啟大字互動版；一般圖片支援雙擊／雙指／按鈕縮放）
+    let modalZoomScale = 1;
+    let modalLastTapTime = 0;
+    let modalPinchStartDist = 0;
+    let modalPinchStartScale = 1;
+
+    function setModalZoom(scale) {
+      const clamped = Math.max(1, Math.min(4, Math.round(scale * 100) / 100));
+      modalZoomScale = clamped;
+      const imgEl = document.getElementById('modalImg');
+      const pctEl = document.getElementById('modalZoomPct');
+      if (imgEl) {
+        imgEl.style.width = (clamped * 100) + '%';
+        imgEl.classList.toggle('zoomed', clamped > 1.01);
+      }
+      if (pctEl) pctEl.textContent = Math.round(clamped * 100) + '%';
+    }
+
+    function adjustModalZoom(delta) {
+      setModalZoom(modalZoomScale + delta);
+    }
+
+    function toggleModalZoomPreset() {
+      setModalZoom(modalZoomScale > 1.2 ? 1 : 2.2);
+    }
+
     function openModal(rawUrl, caption) {
       const taxiId = detectTaxiCardId(rawUrl);
       if (taxiId) {
@@ -8764,6 +9028,9 @@ const HOTELS_DATA = [
       }
       const finalUrl = resolveImgUrl(rawUrl);
       const imgEl = document.getElementById('modalImg');
+      const stageEl = document.getElementById('modalZoomStage');
+      setModalZoom(1);
+      if (stageEl) { stageEl.scrollLeft = 0; stageEl.scrollTop = 0; }
       imgEl.src = finalUrl;
       imgEl.onerror = function() {
         const clean = (rawUrl || '').replace(/^.*[\/]/, '');
@@ -8778,7 +9045,58 @@ const HOTELS_DATA = [
     function closeModal() {
       document.getElementById('photoModal').classList.remove('active');
       document.getElementById('modalImg').src = '';
+      setModalZoom(1);
     }
+
+    // 雙擊放大、雙指捏合縮放與鍵盤 Esc 關閉
+    (function bindModalZoomGestures() {
+      const imgEl = document.getElementById('modalImg');
+      const stageEl = document.getElementById('modalZoomStage');
+      if (imgEl) {
+        imgEl.addEventListener('dblclick', (e) => {
+          e.preventDefault();
+          toggleModalZoomPreset();
+        });
+        imgEl.addEventListener('touchend', (e) => {
+          if (e.touches && e.touches.length > 0) return;
+          const now = Date.now();
+          if (now - modalLastTapTime < 280) {
+            e.preventDefault();
+            toggleModalZoomPreset();
+            modalLastTapTime = 0;
+          } else {
+            modalLastTapTime = now;
+          }
+        });
+      }
+      if (stageEl) {
+        stageEl.addEventListener('touchstart', (e) => {
+          if (e.touches && e.touches.length === 2) {
+            const dx = e.touches[0].clientX - e.touches[1].clientX;
+            const dy = e.touches[0].clientY - e.touches[1].clientY;
+            modalPinchStartDist = Math.hypot(dx, dy);
+            modalPinchStartScale = modalZoomScale;
+          }
+        }, { passive: true });
+        stageEl.addEventListener('touchmove', (e) => {
+          if (e.touches && e.touches.length === 2 && modalPinchStartDist > 0) {
+            e.preventDefault();
+            const dx = e.touches[0].clientX - e.touches[1].clientX;
+            const dy = e.touches[0].clientY - e.touches[1].clientY;
+            const dist = Math.hypot(dx, dy);
+            setModalZoom(modalPinchStartScale * (dist / modalPinchStartDist));
+          }
+        }, { passive: false });
+        stageEl.addEventListener('touchend', (e) => {
+          if (!e.touches || e.touches.length < 2) modalPinchStartDist = 0;
+        }, { passive: true });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && document.getElementById('photoModal').classList.contains('active')) {
+          closeModal();
+        }
+      });
+    })();
 
     // 關閉彈窗點擊空白處
     document.getElementById('photoModal').addEventListener('click', (e) => {
