@@ -1274,6 +1274,125 @@
       border-color: #a16207;
     }
 
+    .completed-section {
+      margin-top: 24px;
+      border: 2px solid #cbd5e1;
+      border-radius: var(--radius-md);
+      background: #f8fafc;
+      overflow: hidden;
+    }
+
+    .completed-section-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      background: #f1f5f9;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 900;
+      color: #334155;
+      text-align: left;
+      transition: background 0.15s;
+    }
+
+    .completed-section-toggle:hover {
+      background: #e2e8f0;
+    }
+
+    .completed-section-toggle-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .completed-section-arrow {
+      display: inline-block;
+      font-size: 0.85rem;
+      transition: transform 0.2s ease;
+    }
+
+    .completed-section.open .completed-section-arrow {
+      transform: rotate(90deg);
+    }
+
+    .completed-count-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+
+    .completed-section-hint {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #64748b;
+      flex-shrink: 0;
+    }
+
+    .completed-section-body {
+      padding: 12px 14px 14px;
+      border-top: 1px dashed #cbd5e1;
+    }
+
+    .completed-subcat-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #64748b;
+      margin: 12px 0 8px 0;
+      padding-bottom: 3px;
+      border-bottom: 1px dashed #cbd5e1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .completed-subcat-title:first-child {
+      margin-top: 0;
+    }
+
+    [data-theme="dark"] .completed-section {
+      border-color: #3f3f46;
+      background: #18181b;
+    }
+
+    [data-theme="dark"] .completed-section-toggle {
+      background: #27272a;
+      color: #e4e4e7;
+    }
+
+    [data-theme="dark"] .completed-section-toggle:hover {
+      background: #323236;
+    }
+
+    [data-theme="dark"] .completed-count-pill {
+      background: #14532d;
+      color: #bbf7d0;
+      border-color: #166534;
+    }
+
+    [data-theme="dark"] .completed-section-hint {
+      color: #a1a1aa;
+    }
+
+    [data-theme="dark"] .completed-section-body {
+      border-top-color: #3f3f46;
+    }
+
+    [data-theme="dark"] .completed-subcat-title {
+      color: #a1a1aa;
+      border-bottom-color: #3f3f46;
+    }
+
     /* 🚕 大字體互動計程車指差溝通卡彈窗 (高對比白底深字，給日本司機看最清楚) */
     .taxi-modal-box {
       background: #fffdf7;
@@ -5759,108 +5878,32 @@ const HOTELS_DATA = [
 
     const CHECKLIST_DEFAULT = [
   {
-    "category": "🎟️ 建議購入交通套票 (地點/價錢/內容)",
-    "icon": "ticket",
-    "items": [
-      {
-        "id": "t1",
-        "text": "JR 山陽&山陰地區 7 日鐵路周遊券 (JR Sanyo-San'in Area Pass)",
-        "checked": true,
-        "shared": true,
-        "badge": "✅ 已預訂・主力Pass",
-        "badgeType": "pass",
-        "location": "✅ 已完成預訂！於「JR 岡山站」綠色窗口（みどりの窓口）或綠色自動售票機（みどりの券売機）領取實體磁卡",
-        "price": "大人 ¥23,000 (海外優惠價 / 連續 7 日券)",
-        "content": "涵蓋 D3~D9 全程。包含山陽新幹線(新大阪~博多全線指定席/自由席)、智頭急行特急スーパーいなば、JR 特急列車(やくも、スーパーおき、スーパーまつかぜ、はまかぜ、きのさき等)、京都丹後鐵道全線、中國 JR 巴士(秋吉線、防長線)。享普通車指定席無限次免費劃位！",
-        "pickup": "領取車票必備：① 原「結帳信用卡」正本 ②「認證編號（4碼）」：生日 ③ 護照正本",
-        "buyLinks": [
-          {
-            "label": "JR-WEST 官網訂票＆線上劃位",
-            "url": "https://www.westjr.co.jp/global/tc/ticket/overview/"
-          },
-          {
-            "label": "山陽&山陰 7日券官方介紹",
-            "url": "https://www.westjr.co.jp/global/tc/ticket/pass/sanyo_sanin/"
-          }
-        ],
-        "useDate": "2027/01/14 (四) ～ 2027/01/20 (三)【Day 3 ～ Day 9・連續 7 日】（建議 1/12 Day 1 抵岡山站先領票並設定 1/14 啟用）"
-      },
-      {
-        "id": "t2",
-        "text": "丹後天橋立・伊根周遊券 2 日券 (Amanohashidate-Ine Free Pass)",
-        "checked": true,
-        "shared": true,
-        "badge": "✅ 已購入・KKday電子票",
-        "badgeType": "pass",
-        "location": "✅ 已於 KKday 完成購買！手機直接開啟 KKday 電子票出示使用（免窗口排隊換實體票）",
-        "price": "✅ 已於 KKday 購入 (NT$697 / 2日券・現省單買 ¥3,600)",
-        "content": "涵蓋 D4 伊根舟屋全行程：包含丹海路線巴士全線(天橋立駅⇄伊根舟屋來回公車)、伊根灣遊覽船(出海餵海鷗賞舟屋)、天橋立觀光船、傘松公園登山纜車/單人吊椅來回券。網路預先購買免現場排隊填單，且免逐次掏零錢！",
-        "buyLinks": [
-          {
-            "label": "KKday 訂單商品頁 (電子票說明)",
-            "url": "https://www.kkday.com/zh-tw/product/125463-amanohashidate-sandbar-ine-bay-tango-province-sightseeing-kyoto"
-          },
-          {
-            "label": "丹海巴士官網 (繁中)",
-            "url": "https://www.tankai.jp/tw/"
-          }
-        ],
-        "useDate": "2027/01/15 (五)【Day 4 天橋立＆伊根全天】（2日券效期 1/15～1/16，實搭 1/15 一天即回本）",
-        "pickup": "⚠️ 切勿在台灣提前點「開始使用」！務必等到 2027/01/15 (Day 4) 早上抵天橋立棧橋上船前再點選啟用（使用時手機須保持連網、不可用截圖）"
-      },
-      {
-        "id": "t4",
-        "text": "廣島觀光循環巴士 楓葉環線一日通票（ひろしまめいぷる〜ぷ 1日乘車券・提前購買有折扣）",
-        "checked": true,
-        "shared": true,
-        "badge": "✅ 已購入・提前購票折扣",
-        "badgeType": "pass",
-        "location": "✅ 已完成提前購買（享提前購買折扣）！當天搭乘出示一日通票即可無限次搭乘（免現場排隊購票）",
-        "price": "✅ 已購入（提前購買有折扣｜現場原價 1日券 ¥600 / 單程 ¥220）",
-        "content": "涵蓋 D11 廣島市內全天巡禮：串聯廣島站、廣島城(護國神社)、原爆圓頂、和平紀念公園與紙屋町本通商圈。",
-        "buyLinks": [
-          {
-            "label": "楓葉環線一日通票 購票／開啟電子票網站",
-            "url": "https://cs.chugoku-jrbus-ticket.com/tabs/home"
-          },
-          {
-            "label": "中國JR巴士 めいぷる〜ぷ 官網（路線／時刻表）",
-            "url": "https://www.chugoku-jrbus.co.jp/teikan/meipurupu/"
-          },
-          {
-            "label": "廣島電鐵官網（一日券參考）",
-            "url": "https://www.hiroden.co.jp/"
-          }
-        ],
-        "useDate": "2027/01/22 (五)【Day 11 廣島市區全天】"
-      },
-      {
-        "id": "t6",
-        "text": "交通 IC 卡 (iPhone Apple Wallet ICOCA / Suica 或 實體 ICOCA)",
-        "checked": false,
-        "badge": "基本交通配備",
-        "badgeType": "pass",
-        "location": "出發前直接在 iPhone「錢包」加入日本交通卡並綁定信用卡加值；或於 JR 岡山站自動售票機購買實體 ICOCA",
-        "price": "建議出發前加值 ¥5,000 ~ ¥8,000 (實體卡含押金 ¥500)",
-        "content": "涵蓋 D1~D2、D10~D14 非 Pass 天數：用於吉備線、津山線、山陽本線普通車、宮島渡輪、便利商店與市區投幣販賣機，感應進出站超極速。",
-        "buyLinks": [
-          {
-            "label": "JR西日本 ICOCA 官方指南",
-            "url": "https://www.westjr.co.jp/global/tc/howto/icoca/"
-          },
-          {
-            "label": "Apple Wallet 加入日本交通卡教學",
-            "url": "https://support.apple.com/zh-tw/108772"
-          }
-        ],
-        "useDate": "2027/01/12～01/13【D1～D2】＆ 2027/01/21～01/25【D10～D14】（非 Pass 天數與小額消費全程通用）"
-      }
-    ]
-  },
-  {
-    "category": "🚄 需先劃位的 JR 車票紀錄 (依乘車日期排序・乘車日前1個月開放)",
+    "category": "🚄 Day 1 岡山現場劃位與 JR 車票紀錄 (乘車日前1個月開放)",
     "icon": "train",
     "items": [
+      {
+        "id": "jr_d4_hamakaze2",
+        "text": "【🔴 1/12 Day 1 岡山站綠色窗口免費劃位 (全車指定席)】Day 4 (1/15) 特急はまかぜ 2 號 (城崎溫泉 07:13 ➔ 豐岡 07:22)",
+        "checked": false,
+        "badge": "🔴 Day1人工窗口免費劃位",
+        "badgeType": "must",
+        "enStations": [
+          {
+            "zh": "城崎溫泉",
+            "en": "Kinosakionsen"
+          },
+          {
+            "zh": "豐岡",
+            "en": "Toyooka"
+          },
+          {
+            "zh": "列車",
+            "en": "HAMAKAZE 2"
+          }
+        ],
+        "details": "⚠️ 因 Pass 官網線上 6 次劃位額度已用滿，第 7 班須於日本現場人工綠色窗口（みどりの窓口）免費劃位！\n• 辦理時機：已備註在 **Day 1（1/12）JR 岡山站領 Pass 時當場一併免費劃位**。\n• 主行程：07:13 城崎溫泉（4番）➔ 07:22 豐岡（JR 1番，同月台轉 07:29 丹鐵宮豐線 ➔ 08:45 天橋立）；全車指定席、無自由席。\n• 備案：07:06 JR 山陰本線普通車 ➔ 07:19 豐岡（免劃位）。",
+        "pickup": "Day 1 (1/12) 抵 JR 岡山站綠色窗口一併辦理：① 領 JR Pass（備原結帳信用卡正本＋護照＋4碼生日）② 領已網購 1/23、1/24 實體車票 ③ 現場免費劃此班 1/15 はまかぜ 2 號（Pass 第 7 次指定席）"
+      },
       {
         "id": "jr_d2_tsuyama_tottori",
         "text": "【🟢 免劃位 (普通車・現場購票)｜僅備案特急須劃位】Day 2 (1/13) 岡山 ➔ 津山 ➔ 智頭 ➔ 鳥取",
@@ -5886,28 +5929,6 @@ const HOTELS_DATA = [
           }
         ],
         "details": "依實際 Day 2 行程（非 Pass 天數）：\n• 岡山 13:05 ➔ 津山 14:14（JR 津山線快速ことぶき，¥1,170）：🟢 全車自由席免劃位。\n• 津山 16:38 ➔ 智頭 ➔ 鳥取 19:07（或 15:13➔18:12 JR 因美線普通車，¥1,520）：🟢 全車自由席免劃位！\n※ 僅若提早搭 15:13 並於【智頭站 (Chizu)】改轉「特急スーパーいなば (SUPER INABA)」（¥3,010）才屬全車指定席須先購票劃位。"
-      },
-      {
-        "id": "jr_d4_hamakaze2",
-        "text": "【🔴 1/12 Day 1 岡山站綠色窗口免費劃位 (全車指定席)】Day 4 (1/15) 特急はまかぜ 2 號 (城崎溫泉 07:13 ➔ 豐岡 07:22)",
-        "checked": false,
-        "badge": "🔴 Day1人工窗口免費劃位",
-        "badgeType": "must",
-        "enStations": [
-          {
-            "zh": "城崎溫泉",
-            "en": "Kinosakionsen"
-          },
-          {
-            "zh": "豐岡",
-            "en": "Toyooka"
-          },
-          {
-            "zh": "列車",
-            "en": "HAMAKAZE 2"
-          }
-        ],
-        "details": "⚠️ 因 Pass 官網線上 6 次劃位額度已用滿，第 7 班須於日本現場人工綠色窗口（みどりの窓口）免費劃位！\n• 辦理時機：已備註在 **Day 1（1/12）JR 岡山站領 Pass 時當場一併免費劃位**。\n• 主行程：07:13 城崎溫泉（4番）➔ 07:22 豐岡（JR 1番，同月台轉 07:29 丹鐵宮豐線 ➔ 08:45 天橋立）；全車指定席、無自由席。\n• 備案：07:06 JR 山陰本線普通車 ➔ 07:19 豐岡（免劃位）。"
       },
       {
         "id": "jr_d4_matsukaze13",
@@ -6154,6 +6175,105 @@ const HOTELS_DATA = [
           }
         ],
         "details": "以下皆為 JR 普通或快速列車（無指定席車廂），刷 IC 卡或持 JR Pass 直接進站自由入座，完全不必劃位：\n• D2：岡山⇄總社（吉備線/伯備線普通）、岡山➔津山（津山線快速）、津山➔智頭➔鳥取（因美線普通）\n• D3：13:33 鳥取➔14:19 濱坂➔15:28 城崎溫泉（山陰本線普通，Pass免費）\n• D4：07:06 城崎溫泉➔豐岡➔天橋立（普通車）、15:21 天橋立➔豐岡➔濱坂➔鳥取（普通車）\n• D5：米子⇄安來、松江➔米子（普通車/特急スーパーおき自由席）\n• D7：07:34 益田➔津和野、12:29 津和野➔益田➔東萩（山口線＋山陰本線普通）\n• D8：07:55 東萩➔長門市➔長門古市、長門古市➔新下關、新山口⇄防府（普通車）\n• D10：岩國⇄宮島口➔廣島（山陽本線普通）\n• D13：13:45 備中高梁➔14:43 岡山（伯備線普通）\n• D14：06:44 岡山➔備前一宮、07:45 備前一宮➔吉備津、09:29/09:56 吉備津➔岡山（桃太郎線普通）"
+      }
+    ]
+  },
+  {
+    "category": "🎟️ 建議購入交通套票 (地點/價錢/內容)",
+    "icon": "ticket",
+    "items": [
+      {
+        "id": "t1",
+        "text": "JR 山陽&山陰地區 7 日鐵路周遊券 (JR Sanyo-San'in Area Pass)",
+        "checked": true,
+        "shared": true,
+        "badge": "✅ 已預訂・主力Pass",
+        "badgeType": "pass",
+        "location": "✅ 已完成預訂！於「JR 岡山站」綠色窗口（みどりの窓口）或綠色自動售票機（みどりの券売機）領取實體磁卡",
+        "price": "大人 ¥23,000 (海外優惠價 / 連續 7 日券)",
+        "content": "涵蓋 D3~D9 全程。包含山陽新幹線(新大阪~博多全線指定席/自由席)、智頭急行特急スーパーいなば、JR 特急列車(やくも、スーパーおき、スーパーまつかぜ、はまかぜ、きのさき等)、京都丹後鐵道全線、中國 JR 巴士(秋吉線、防長線)。享普通車指定席無限次免費劃位！",
+        "pickup": "領取車票必備：① 原「結帳信用卡」正本 ②「認證編號（4碼）」：生日 ③ 護照正本",
+        "buyLinks": [
+          {
+            "label": "JR-WEST 官網訂票＆線上劃位",
+            "url": "https://www.westjr.co.jp/global/tc/ticket/overview/"
+          },
+          {
+            "label": "山陽&山陰 7日券官方介紹",
+            "url": "https://www.westjr.co.jp/global/tc/ticket/pass/sanyo_sanin/"
+          }
+        ],
+        "useDate": "2027/01/14 (四) ～ 2027/01/20 (三)【Day 3 ～ Day 9・連續 7 日】（建議 1/12 Day 1 抵岡山站先領票並設定 1/14 啟用）"
+      },
+      {
+        "id": "t2",
+        "text": "丹後天橋立・伊根周遊券 2 日券 (Amanohashidate-Ine Free Pass)",
+        "checked": true,
+        "shared": true,
+        "badge": "✅ 已購入・KKday電子票",
+        "badgeType": "pass",
+        "location": "✅ 已於 KKday 完成購買！手機直接開啟 KKday 電子票出示使用（免窗口排隊換實體票）",
+        "price": "✅ 已於 KKday 購入 (NT$697 / 2日券・現省單買 ¥3,600)",
+        "content": "涵蓋 D4 伊根舟屋全行程：包含丹海路線巴士全線(天橋立駅⇄伊根舟屋來回公車)、伊根灣遊覽船(出海餵海鷗賞舟屋)、天橋立觀光船、傘松公園登山纜車/單人吊椅來回券。網路預先購買免現場排隊填單，且免逐次掏零錢！",
+        "buyLinks": [
+          {
+            "label": "KKday 訂單商品頁 (電子票說明)",
+            "url": "https://www.kkday.com/zh-tw/product/125463-amanohashidate-sandbar-ine-bay-tango-province-sightseeing-kyoto"
+          },
+          {
+            "label": "丹海巴士官網 (繁中)",
+            "url": "https://www.tankai.jp/tw/"
+          }
+        ],
+        "useDate": "2027/01/15 (五)【Day 4 天橋立＆伊根全天】（2日券效期 1/15～1/16，實搭 1/15 一天即回本）",
+        "pickup": "⚠️ 切勿在台灣提前點「開始使用」！務必等到 2027/01/15 (Day 4) 早上抵天橋立棧橋上船前再點選啟用（使用時手機須保持連網、不可用截圖）"
+      },
+      {
+        "id": "t4",
+        "text": "廣島觀光循環巴士 楓葉環線一日通票（ひろしまめいぷる〜ぷ 1日乘車券・提前購買有折扣）",
+        "checked": true,
+        "shared": true,
+        "badge": "✅ 已購入・提前購票折扣",
+        "badgeType": "pass",
+        "location": "✅ 已完成提前購買（享提前購買折扣）！當天搭乘出示一日通票即可無限次搭乘（免現場排隊購票）",
+        "price": "✅ 已購入（提前購買有折扣｜現場原價 1日券 ¥600 / 單程 ¥220）",
+        "content": "涵蓋 D11 廣島市內全天巡禮：串聯廣島站、廣島城(護國神社)、原爆圓頂、和平紀念公園與紙屋町本通商圈。",
+        "buyLinks": [
+          {
+            "label": "楓葉環線一日通票 購票／開啟電子票網站",
+            "url": "https://cs.chugoku-jrbus-ticket.com/tabs/home"
+          },
+          {
+            "label": "中國JR巴士 めいぷる〜ぷ 官網（路線／時刻表）",
+            "url": "https://www.chugoku-jrbus.co.jp/teikan/meipurupu/"
+          },
+          {
+            "label": "廣島電鐵官網（一日券參考）",
+            "url": "https://www.hiroden.co.jp/"
+          }
+        ],
+        "useDate": "2027/01/22 (五)【Day 11 廣島市區全天】"
+      },
+      {
+        "id": "t6",
+        "text": "交通 IC 卡 (iPhone Apple Wallet ICOCA / Suica 或 實體 ICOCA)",
+        "checked": false,
+        "badge": "基本交通配備",
+        "badgeType": "pass",
+        "location": "出發前直接在 iPhone「錢包」加入日本交通卡並綁定信用卡加值；或於 JR 岡山站自動售票機購買實體 ICOCA",
+        "price": "建議出發前加值 ¥5,000 ~ ¥8,000 (實體卡含押金 ¥500)",
+        "content": "涵蓋 D1~D2、D10~D14 非 Pass 天數：用於吉備線、津山線、山陽本線普通車、宮島渡輪、便利商店與市區投幣販賣機，感應進出站超極速。",
+        "buyLinks": [
+          {
+            "label": "JR西日本 ICOCA 官方指南",
+            "url": "https://www.westjr.co.jp/global/tc/howto/icoca/"
+          },
+          {
+            "label": "Apple Wallet 加入日本交通卡教學",
+            "url": "https://support.apple.com/zh-tw/108772"
+          }
+        ],
+        "useDate": "2027/01/12～01/13【D1～D2】＆ 2027/01/21～01/25【D10～D14】（非 Pass 天數與小額消費全程通用）"
       }
     ]
   },
@@ -7944,53 +8064,120 @@ const HOTELS_DATA = [
       renderChecklist();
     }
 
+    let checklistCompletedOpen = false;
+
+    function toggleCompletedSection() {
+      checklistCompletedOpen = !checklistCompletedOpen;
+      renderChecklist();
+    }
+
+    function renderCheckItem(it, cIdx, iIdx) {
+      const hasMeta = it.useDate || it.location || it.price || it.content || it.details || it.pickup || (it.enStations && it.enStations.length) || (it.buyLinks && it.buyLinks.length);
+      let badgeClass = 'badge-info';
+      if (it.badgeType === 'must' || it.badgeType === 'danger' || (it.badge && (it.badge.includes('必須') || it.badge.includes('🔴')))) badgeClass = 'badge-must';
+      else if (it.badgeType === 'suggest' || (it.badge && (it.badge.includes('建議') || it.badge.includes('🟡')))) badgeClass = 'badge-suggest';
+      else if (it.badgeType === 'pass' || (it.badge && (it.badge.includes('Pass') || it.badge.includes('必備') || it.badge.includes('推薦')))) badgeClass = 'badge-pass';
+
+      return `
+      <div class="check-item ${it.checked ? 'done' : ''}" onclick="toggleTodo(${cIdx}, ${iIdx}, false)">
+        <div class="check-box-custom" onclick="event.stopPropagation(); toggleTodo(${cIdx}, ${iIdx}, true)" title="點擊切換完成狀態">
+          ${it.checked ? '✓' : ''}
+        </div>
+        <div class="check-content-wrap">
+          <div class="check-title-row">
+            ${it.badge ? `<span class="check-badge ${badgeClass}">${escapeHtml(it.badge)}</span>` : ''}
+            <span class="check-text">${escapeHtml(it.text)}</span>
+          </div>
+          ${hasMeta ? `
+            <div class="check-meta-box" onclick="event.stopPropagation()">
+              ${it.useDate ? `<div class="check-meta-line" style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; padding:5px 8px; margin-bottom:5px;"><span class="check-meta-label" style="color:#1d4ed8;">🗓️ 使用日期：</span><span class="check-meta-val" style="color:#1e3a8a; font-weight:800;">${escapeHtml(it.useDate)}</span></div>` : ''}
+              ${it.pickup ? `<div class="check-meta-line" style="background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:6px 8px; margin-bottom:4px;"><span class="check-meta-label" style="color:#dc2626;">🎫 領票須知：</span><span class="check-meta-val" style="color:#991b1b; font-weight:800;">${escapeHtml(it.pickup)}</span></div>` : ''}
+              ${it.location ? `<div class="check-meta-line"><span class="check-meta-label">📍 購入地點：</span><span class="check-meta-val">${escapeHtml(it.location)}</span></div>` : ''}
+              ${it.price ? `<div class="check-meta-line"><span class="check-meta-label">💰 套票價錢：</span><span class="check-meta-val">${escapeHtml(it.price)}</span></div>` : ''}
+              ${it.content ? `<div class="check-meta-line"><span class="check-meta-label">📋 套票內容：</span><span class="check-meta-val">${escapeHtml(it.content)}</span></div>` : ''}
+              ${(it.buyLinks && it.buyLinks.length) ? `<div class="check-meta-line" style="flex-direction:column; gap:3px; margin-top:5px;"><span class="check-meta-label" style="color:#a16207;">🔗 官方／線上購票連結：</span><div class="ticket-link-wrap">${it.buyLinks.map(lk => `<a href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer" class="ticket-buy-link" onclick="event.stopPropagation()"><span>🛒</span><span>${escapeHtml(lk.label)}</span><span>↗</span></a>`).join('')}</div></div>` : ''}
+              ${(it.enStations && it.enStations.length) ? `<div class="check-meta-line" style="flex-direction:column; gap:3px; margin-bottom:6px;"><span class="check-meta-label" style="color:#1d4ed8;">🔤 官網英文站名（點一下直接複製）：</span><div class="en-station-wrap">${it.enStations.map(st => `<button type="button" class="en-station-chip" onclick="event.stopPropagation(); copyStationEn('${escapeHtml(st.en)}', this)" title="點擊複製英文：${escapeHtml(st.en)}"><span>📋</span><span>${escapeHtml(st.zh)}</span><strong>${escapeHtml(st.en)}</strong></button>`).join('')}</div></div>` : ''}
+              ${it.details ? `<div class="check-meta-line"><span class="check-meta-label">ℹ️ 劃位說明：</span><span class="check-meta-val">${escapeHtml(it.details)}</span></div>` : ''}
+            </div>
+          ` : ''}
+        </div>
+      </div>
+      `;
+    }
+
     function renderChecklist() {
       const container = document.getElementById('checklistContainer');
       if (!container) return;
-      container.innerHTML = userTodos.map((cat, cIdx) => {
-        const doneCount = cat.items.filter(it => it.checked).length;
-        return `
-        <div class="checklist-category-title">
-          <span>${escapeHtml(cat.category)}</span>
-          <span style="font-size:0.75rem; color:#64748b; font-weight:normal;">(${doneCount}/${cat.items.length})</span>
-        </div>
-        <div>
-          ${cat.items.map((it, iIdx) => {
-            const hasMeta = it.useDate || it.location || it.price || it.content || it.details || it.pickup || (it.enStations && it.enStations.length) || (it.buyLinks && it.buyLinks.length);
-            let badgeClass = 'badge-info';
-            if (it.badgeType === 'must' || it.badgeType === 'danger' || (it.badge && (it.badge.includes('必須') || it.badge.includes('🔴')))) badgeClass = 'badge-must';
-            else if (it.badgeType === 'suggest' || (it.badge && (it.badge.includes('建議') || it.badge.includes('🟡')))) badgeClass = 'badge-suggest';
-            else if (it.badgeType === 'pass' || (it.badge && (it.badge.includes('Pass') || it.badge.includes('必備') || it.badge.includes('推薦')))) badgeClass = 'badge-pass';
 
-            return `
-            <div class="check-item ${it.checked ? 'done' : ''}" onclick="toggleTodo(${cIdx}, ${iIdx}, false)">
-              <div class="check-box-custom" onclick="event.stopPropagation(); toggleTodo(${cIdx}, ${iIdx}, true)" title="點擊切換完成狀態">
-                ${it.checked ? '✓' : ''}
-              </div>
-              <div class="check-content-wrap">
-                <div class="check-title-row">
-                  ${it.badge ? `<span class="check-badge ${badgeClass}">${escapeHtml(it.badge)}</span>` : ''}
-                  <span class="check-text">${escapeHtml(it.text)}</span>
-                </div>
-                ${hasMeta ? `
-                  <div class="check-meta-box" onclick="event.stopPropagation()">
-                    ${it.useDate ? `<div class="check-meta-line" style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; padding:5px 8px; margin-bottom:5px;"><span class="check-meta-label" style="color:#1d4ed8;">🗓️ 使用日期：</span><span class="check-meta-val" style="color:#1e3a8a; font-weight:800;">${escapeHtml(it.useDate)}</span></div>` : ''}
-                    ${it.pickup ? `<div class="check-meta-line" style="background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:6px 8px; margin-bottom:4px;"><span class="check-meta-label" style="color:#dc2626;">🎫 領票須知：</span><span class="check-meta-val" style="color:#991b1b; font-weight:800;">${escapeHtml(it.pickup)}</span></div>` : ''}
-                    ${it.location ? `<div class="check-meta-line"><span class="check-meta-label">📍 購入地點：</span><span class="check-meta-val">${escapeHtml(it.location)}</span></div>` : ''}
-                    ${it.price ? `<div class="check-meta-line"><span class="check-meta-label">💰 套票價錢：</span><span class="check-meta-val">${escapeHtml(it.price)}</span></div>` : ''}
-                    ${it.content ? `<div class="check-meta-line"><span class="check-meta-label">📋 套票內容：</span><span class="check-meta-val">${escapeHtml(it.content)}</span></div>` : ''}
-                    ${(it.buyLinks && it.buyLinks.length) ? `<div class="check-meta-line" style="flex-direction:column; gap:3px; margin-top:5px;"><span class="check-meta-label" style="color:#a16207;">🔗 官方／線上購票連結：</span><div class="ticket-link-wrap">${it.buyLinks.map(lk => `<a href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer" class="ticket-buy-link" onclick="event.stopPropagation()"><span>🛒</span><span>${escapeHtml(lk.label)}</span><span>↗</span></a>`).join('')}</div></div>` : ''}
-                    ${(it.enStations && it.enStations.length) ? `<div class="check-meta-line" style="flex-direction:column; gap:3px; margin-bottom:6px;"><span class="check-meta-label" style="color:#1d4ed8;">🔤 官網英文站名（點一下直接複製）：</span><div class="en-station-wrap">${it.enStations.map(st => `<button type="button" class="en-station-chip" onclick="event.stopPropagation(); copyStationEn('${escapeHtml(st.en)}', this)" title="點擊複製英文：${escapeHtml(st.en)}"><span>📋</span><span>${escapeHtml(st.zh)}</span><strong>${escapeHtml(st.en)}</strong></button>`).join('')}</div></div>` : ''}
-                    ${it.details ? `<div class="check-meta-line"><span class="check-meta-label">ℹ️ 劃位說明：</span><span class="check-meta-val">${escapeHtml(it.details)}</span></div>` : ''}
-                  </div>
-                ` : ''}
-              </div>
+      const activeHtmlParts = [];
+      const completedGroups = [];
+      let totalCompleted = 0;
+
+      userTodos.forEach((cat, cIdx) => {
+        const pendingEntries = [];
+        const doneEntries = [];
+        (cat.items || []).forEach((it, iIdx) => {
+          if (it.checked) {
+            doneEntries.push({ it, cIdx, iIdx });
+            totalCompleted++;
+          } else {
+            pendingEntries.push({ it, cIdx, iIdx });
+          }
+        });
+
+        if (pendingEntries.length > 0) {
+          activeHtmlParts.push(`
+            <div class="checklist-category-title">
+              <span>${escapeHtml(cat.category)}</span>
+              <span style="font-size:0.75rem; color:#64748b; font-weight:normal;">(待辦 ${pendingEntries.length} / 共 ${cat.items.length})</span>
             </div>
-            `;
-          }).join('')}
-        </div>
+            <div>
+              ${pendingEntries.map(e => renderCheckItem(e.it, e.cIdx, e.iIdx)).join('')}
+            </div>
+          `);
+        }
+
+        if (doneEntries.length > 0) {
+          completedGroups.push({
+            category: cat.category,
+            entries: doneEntries
+          });
+        }
+      });
+
+      let html = activeHtmlParts.length > 0
+        ? activeHtmlParts.join('')
+        : `<div style="text-align:center; padding:18px 12px; color:#15803d; font-weight:800; font-size:0.95rem;">🎉 所有待辦事項都已完成！</div>`;
+
+      if (totalCompleted > 0) {
+        html += `
+          <div class="completed-section ${checklistCompletedOpen ? 'open' : ''}">
+            <button type="button" class="completed-section-toggle" onclick="toggleCompletedSection()" aria-expanded="${checklistCompletedOpen ? 'true' : 'false'}">
+              <span class="completed-section-toggle-left">
+                <span class="completed-section-arrow">▶</span>
+                <span>✅ 已完成項目</span>
+                <span class="completed-count-pill">${totalCompleted} 項</span>
+              </span>
+              <span class="completed-section-hint">${checklistCompletedOpen ? '點擊收起' : '點擊展開查看'}</span>
+            </button>
+            ${checklistCompletedOpen ? `
+              <div class="completed-section-body">
+                ${completedGroups.map(g => `
+                  <div class="completed-subcat-title">
+                    <span>${escapeHtml(g.category)}</span>
+                    <span>(${g.entries.length})</span>
+                  </div>
+                  <div>
+                    ${g.entries.map(e => renderCheckItem(e.it, e.cIdx, e.iIdx)).join('')}
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
         `;
-      }).join('');
+      }
+
+      container.innerHTML = html;
       updateChecklistProgress();
     }
 
