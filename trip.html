@@ -2466,6 +2466,221 @@
       background-color: var(--card-white);
       color: var(--ink);
     }
+
+    /* 🏯 日本百名城集章＆拍攝位置分頁 */
+    .stamp-filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .stamp-filter-btn {
+      background: var(--card-white);
+      color: var(--ink);
+      border: var(--border-thin);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .stamp-filter-btn.active {
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    [data-theme="dark"] .stamp-filter-btn.active {
+      background: var(--yamabuki);
+      color: #18181b;
+    }
+
+    .castle-stamp-card {
+      background: var(--card-white);
+      border: var(--border-thick);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-flat-sm);
+      padding: 13px 14px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .castle-stamp-card.stamped {
+      opacity: 0.85;
+      border-color: #16a34a;
+    }
+
+    .castle-stamp-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .castle-stamp-title-wrap {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .castle-stamp-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .castle-no-pill {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1.5px solid #f59e0b;
+      border-radius: 6px;
+      padding: 1px 7px;
+      font-size: 0.74rem;
+      font-weight: 900;
+    }
+
+    .castle-day-pill {
+      background: #3E3A39;
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+
+    .castle-name-row {
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .castle-pref-sub {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #64748b;
+      margin-left: 6px;
+    }
+
+    .castle-info-box {
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 0.84rem;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .castle-loc-box {
+      background: #fffbeb;
+      border: 1.5px solid #fcd34d;
+      color: #451a03;
+    }
+
+    .castle-photo-box {
+      background: #eff6ff;
+      border: 1.5px solid #93c5fd;
+      color: #1e3a8a;
+    }
+
+    .castle-box-label {
+      font-weight: 900;
+      font-size: 0.8rem;
+      letter-spacing: 0.01em;
+    }
+
+    .castle-loc-box .castle-box-label { color: #b45309; }
+    .castle-photo-box .castle-box-label { color: #1d4ed8; }
+
+    .castle-motif-title {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1e40af;
+      border: 1px solid #60a5fa;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-weight: 900;
+      font-size: 0.84rem;
+      align-self: flex-start;
+      margin: 2px 0;
+    }
+
+    .castle-alert-line {
+      margin-top: 3px;
+      padding: 5px 8px;
+      border-radius: 7px;
+      background: #fee2e2;
+      border: 1px solid #fca5a5;
+      color: #991b1b;
+      font-weight: 800;
+      font-size: 0.79rem;
+    }
+
+    .castle-stamp-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    [data-theme="dark"] .castle-no-pill {
+      background: #451a03;
+      color: #fde68a;
+      border-color: #d97706;
+    }
+
+    [data-theme="dark"] .castle-day-pill {
+      background: #3f3f46;
+      color: #f4f4f5;
+    }
+
+    [data-theme="dark"] .castle-pref-sub {
+      color: #a1a1aa;
+    }
+
+    [data-theme="dark"] .castle-loc-box {
+      background: #2e2412;
+      border-color: #b45309;
+      color: #fef3c7;
+    }
+
+    [data-theme="dark"] .castle-loc-box .castle-box-label { color: #fbbf24; }
+
+    [data-theme="dark"] .castle-photo-box {
+      background: #0f2540;
+      border-color: #1d4ed8;
+      color: #dbeafe;
+    }
+
+    [data-theme="dark"] .castle-photo-box .castle-box-label { color: #93c5fd; }
+
+    [data-theme="dark"] .castle-motif-title {
+      background: #1e3a5f;
+      color: #bfdbfe;
+      border-color: #3b82f6;
+    }
+
+    [data-theme="dark"] .castle-alert-line {
+      background: #450a0a;
+      border-color: #dc2626;
+      color: #fecaca;
+    }
+
+    @media (max-width: 640px) {
+      .castle-stamp-card {
+        padding: 11px 10px;
+      }
+      .castle-info-box {
+        padding: 8px 9px;
+        font-size: 0.84rem;
+      }
+    }
 </style>
   <script>
     (function() {
@@ -2496,6 +2711,7 @@
       <a href="#flight" class="nav-link" data-tab="flight">✈️ 航班</a>
       <a href="#hotels" class="nav-link" data-tab="hotels">🏨 住宿</a>
       <a href="#bookings" class="nav-link" data-tab="bookings">🍽️ 餐廳/計程車</a>
+      <a href="#stamps" class="nav-link" data-tab="stamps">🏯 集章</a>
       <a href="#checklist" class="nav-link" data-tab="checklist">✅ 待辦</a>
       <a href="admin.html" class="nav-link" style="background:var(--yamabuki-light);">⚙️ 管理</a>
       <button id="themeToggleBtn" class="nav-link theme-toggle-btn" aria-label="切換亮暗模式" title="切換亮/暗模式"><span id="themeToggleIcon">🌙</span></button>
@@ -2691,6 +2907,31 @@
           <input type="text" id="customBookingTips" placeholder="備註/訂位代號/注意事項" style="width:100%; border:var(--border-thin); border-radius:var(--radius-md); padding:8px 10px; font-size:0.8rem; background:var(--card-white); color:var(--ink);">
         </div>
         <button type="button" class="btn-add-todo" style="width:100%;" onclick="addCustomBooking()">加入預約清單</button>
+      </div>
+    </section>
+
+    <!-- 日本百名城印章位置＆圖案拍攝位置分頁 -->
+    <section id="stamps" class="tab-content">
+      <div class="section-title-wrap">
+        <span class="section-tag tag-yamabuki">🏯 百名城印章位置 ＆ 印章圖案拍攝攻略</span>
+      </div>
+
+      <div class="washi-card">
+        <div style="display:flex; justify-content:space-between; font-size:0.84rem; font-weight:800; margin-bottom:6px;">
+          <span>🏆 本趟 12 座日本百名城集章進度</span>
+          <span id="stampsProgressText">0 / 12 (0%)</span>
+        </div>
+        <div class="checklist-progress-bar">
+          <div class="checklist-progress-fill" id="stampsProgressFill"></div>
+        </div>
+
+        <div class="stamp-filter-row" id="stampFilterRow">
+          <button type="button" class="stamp-filter-btn active" data-filter="all" onclick="setStampFilter('all')">全部 12 座</button>
+          <button type="button" class="stamp-filter-btn" data-filter="todo" onclick="setStampFilter('todo')">尚未蓋章</button>
+          <button type="button" class="stamp-filter-btn" data-filter="done" onclick="setStampFilter('done')">✅ 已蓋章</button>
+        </div>
+
+        <div id="stampsContainer"></div>
       </div>
     </section>
 
@@ -9473,11 +9714,289 @@ const HOTELS_DATA = [
     }
 
     // ==========================================
+    // 🏯 日本百名城印章放置位置 ＆ 印章圖案拍攝位置
+    // ==========================================
+    const STAMPS_STORAGE_KEY = 'japan_2027_trip_castle_stamps_v1';
+    let collectedStampIds = new Set();
+    let currentStampFilter = 'all';
+
+    const CASTLE_STAMPS_DATA = [
+      {
+        id: 'stamp_69_kinojo',
+        no: 'No. 69',
+        name: '鬼ノ城',
+        pref: '岡山縣總社市',
+        dayNumber: 2,
+        dayLabel: 'Day 2・1/13 (三)',
+        stampLocation: '鬼城山ビジターセンター（鬼城山遊客中心・入口櫃檯內）',
+        hours: '09:00 ～ 17:00｜週一公休（1/13 週三正常開館；若休館改至「総社市埋蔵文化財学習の館」9:00～16:00）',
+        motifTitle: '屏風折石垣、西門',
+        photoSpot: '① 西門前展望台／外郭石垣側：拍攝復元古代木造「西門」與懸崖上的版築土壘。② 沿城壁步道續行南側（距西門步行約 10～15 分）：拍攝呈鋸齒狀轉折的「屏風折れ石垣」，兩處即為百名城印章核心構圖！',
+        mapQuery: '鬼城山ビジターセンター 岡山県総社市奥坂'
+      },
+      {
+        id: 'stamp_67_tsuyama',
+        no: 'No. 67',
+        name: '津山城（鶴山公園）',
+        pref: '岡山縣津山市',
+        dayNumber: 2,
+        dayLabel: 'Day 2・1/13 (三)',
+        stampLocation: '津山城 備中櫓 受付窓口（需購買鶴山公園入園券 ¥310）',
+        hours: '08:40 ～ 17:00（10～3月冬季）｜全年無休（僅 12/29～31 休）',
+        motifTitle: '天守台與備中櫓空攝',
+        photoSpot: '印章原圖為鳥瞰「天守台＋木造復元備中櫓＋層疊高石垣」的空拍角度；徒步最接近的兩大絕佳拍攝點：① 二之丸廣場仰拍「多層高石垣＋備中櫓」經典角度 ② 登上本丸天守台東側平視備中櫓全景。',
+        mapQuery: '津山城 備中櫓 岡山県津山市山下135'
+      },
+      {
+        id: 'stamp_63_tottori',
+        no: 'No. 63',
+        name: '鳥取城跡',
+        pref: '鳥取縣鳥取市',
+        dayNumber: 3,
+        dayLabel: 'Day 3・1/14 (四)',
+        stampLocation: '鳥取城跡・仁風閣 展示館（或緊鄰之「鳥取県立博物館」服務台）',
+        hours: '09:00 ～ 17:00｜週一公休（1/14 週四正常開館；休館時備案為鳥取市役所本廳舍 1F 窗口）',
+        alert: '⚠️ 仁風閣本館整修長期休館中，請直接前往前庭「仁風閣展示館」或旁邊「鳥取県立博物館」蓋章！',
+        motifTitle: '久松山山城・二之丸高石垣與天守台遠景（含天球丸巻石垣）',
+        photoSpot: '① 大手登城路「擬寶珠橋」前：遠拍久松山山容與二之丸高石垣、復元中ノ御門全景。② 進城後繞至二之丸上方：由下往上仰拍全國唯一球面石垣「天球丸・巻石垣」。',
+        mapQuery: '鳥取県立博物館 鳥取県鳥取市東町2-124'
+      },
+      {
+        id: 'stamp_65_gassantoda',
+        no: 'No. 65',
+        name: '月山富田城',
+        pref: '島根縣安來市',
+        dayNumber: 5,
+        dayLabel: 'Day 5・1/16 (六)',
+        stampLocation: '広瀬絣センター（玄關右手邊）',
+        hours: '09:30 ～ 17:00（1/16 週六正常開放；鄰近資料館週二公休）',
+        alert: '⚠️ 2026 最新移設：原「安来市立歴史資料館」休館中，百名城印章已移至緊鄰的「広瀬絣センター」玄關右手邊！',
+        motifTitle: '從「花の壇／山中御殿」仰望月山山頂城跡',
+        photoSpot: '自御子守口步行經「太鼓壇（山中鹿介銅像）」登上中腹「花の壇」與「山中御殿」廣場，由下往上仰拍險峻的月山山頂本丸與七曲り登城山容，即為印章原構圖視角！',
+        mapQuery: '広瀬絣センター 島根県安来市広瀬町町帳758'
+      },
+      {
+        id: 'stamp_64_matsue',
+        no: 'No. 64',
+        name: '松江城（國寶現存天守）',
+        pref: '島根縣松江市',
+        dayNumber: 5,
+        dayLabel: 'Day 5・1/16 (六)',
+        stampLocation: '松江城 天守內 受付カウンター（需購登閣門票）',
+        hours: '08:30 ～ 17:00（10～3月冬季）｜全年無休',
+        motifTitle: '國寶松江城天守 正面外觀',
+        photoSpot: '進入本丸廣場後，站在天守正面「右斜前方（南東側）」仰拍黑色下見板張外牆、千鳥破風與入母屋破風，即可拍出與印章幾乎完全一致的正面標準像！',
+        mapQuery: '松江城天守 島根県松江市殿町1-5'
+      },
+      {
+        id: 'stamp_66_tsuwano',
+        no: 'No. 66',
+        name: '津和野城跡',
+        pref: '島根縣津和野町',
+        dayNumber: 7,
+        dayLabel: 'Day 7・1/18 (一)',
+        stampLocation: '津和野城跡觀光纜車（リフト）山麓乘車處 售票窗口旁',
+        hours: '09:00 ～ 16:30（纜車營運時間；若冬季平日纜車運休，現場乘車處旁仍常設印章或洽津和野站前觀光協會）',
+        alert: '⚠️ 印章放在「山下纜車乘車處」，不在山頂本丸！建議先在山下蓋完章再上山。',
+        motifTitle: '山頂「三十間台」層疊高石垣群',
+        photoSpot: '登頂後走到「本丸（三十間台）」與「出丸」交界稜線回望，可拍到凌空架於山脊的壯觀階梯狀高石垣（印章同款角度）；另於太皷谷稻成神社境內亦可遠眺山頂石垣剪影。',
+        mapQuery: '津和野城跡観光リフト乗り場 島根県鹿足郡津和野町後田'
+      },
+      {
+        id: 'stamp_75_hagi',
+        no: 'No. 75',
+        name: '萩城跡（指月公園）',
+        pref: '山口縣萩市',
+        dayNumber: 7,
+        dayLabel: 'Day 7・1/18 (一)',
+        stampLocation: '萩城跡指月公園 本丸入口料金所（售票受付窗口｜入園料 ¥220）',
+        hours: '08:30 ～ 16:30（11～2月冬季時間）｜全年無休',
+        alert: '⚠️ 冬季 16:30 準時關門！14:53 抵達後請第一時間先去料金所蓋章。',
+        motifTitle: '天守台高石垣、內堀水面倒影與指月山',
+        photoSpot: '站在本丸入口橋側／潮入門跡一帶的「內堀對岸」，隔著護城河水面將宏偉的天守台石垣、水面倒影與背後的翠綠指月山一併入鏡，完美重現印章構圖！',
+        mapQuery: '萩城跡指月公園 料金所 山口県萩市堀内1-1'
+      },
+      {
+        id: 'stamp_74_iwakuni',
+        no: 'No. 74',
+        name: '岩國城',
+        pref: '山口縣岩國市',
+        dayNumber: 10,
+        dayLabel: 'Day 10・1/21 (四)',
+        stampLocation: '岩國城 天守閣 1F 受付窓口（搭空中纜車上山，含於 3 合 1 套票 ¥1,550 內）',
+        hours: '09:00 ～ 16:45（空中纜車 09:00～17:00）｜全年無休（若遇纜車運休移至山麓纜車站）',
+        motifTitle: '南蠻造（唐造）四重六階天守外觀',
+        photoSpot: '① 天守閣前本丸廣場（南西側仰拍）：完整呈現上層向外突出的獨特「南蠻造」桃山風天守（印章本體角度）。② 錦帶橋河原：拍「錦帶橋＋山頂岩國城」雙絕景。',
+        mapQuery: '岩国城 山口県岩国市横山3丁目'
+      },
+      {
+        id: 'stamp_73_hiroshima',
+        no: 'No. 73',
+        name: '廣島城（鯉城）',
+        pref: '廣島縣廣島市',
+        dayNumber: 11,
+        dayLabel: 'Day 11・1/22 (五)',
+        stampLocation: '廣島城 天守閣入口前屋外走廊（有屋頂區域・免費免門票可蓋）',
+        hours: '09:00 ～ 16:30（12～2月冬季）｜僅 12/29～31 休',
+        alert: '⚠️ 2026/3/22 起天守閣因整修閉城禁止入內，但百名城印章仍固定設於「天守入口前屋外走廊」，照常可免費蓋章與拍天守外觀！',
+        motifTitle: '五重五階 廣島城天守閣外觀',
+        photoSpot: '① 本丸天守前廣場（南側正面）：近距離仰拍黑色木板五重天守與石垣。② 內堀對岸／表御門側：隔著護城河水面倒影拍攝天守全景。',
+        mapQuery: '広島城天守閣 広島県広島市中区基町21-1'
+      },
+      {
+        id: 'stamp_72_koriyama',
+        no: 'No. 72',
+        name: '吉田郡山城',
+        pref: '廣島縣安藝高田市',
+        dayNumber: 12,
+        dayLabel: 'Day 12・1/23 (六)',
+        stampLocation: '安芸高田市歴史民俗博物館 受付窓口（位在山麓博物館內，不在山頂）',
+        hours: '09:00 ～ 17:00｜週一公休（1/23 週六正常開館）',
+        motifTitle: '毛利元就「百萬一心」石碑與郡山城山容',
+        photoSpot: '① 自博物館步行上山至中腹「毛利元就墓所」旁（御里屋敷跡一帶）：拍攝經典的「百萬一心」石碑。② 山麓清神社／博物館周邊空地：遠眺整個郡山巨大中世山城山容。',
+        mapQuery: '安芸高田市歴史民俗博物館 広島県安芸高田市吉田町吉田278-1'
+      },
+      {
+        id: 'stamp_71_fukuyama',
+        no: 'No. 71',
+        name: '福山城',
+        pref: '廣島縣福山市',
+        dayNumber: 12,
+        dayLabel: 'Day 12・1/23 (六)',
+        stampLocation: '① 福山城博物館（天守）內 1F 博物館商店（09:00～17:00，須購票）｜② 管理事務所外售票機旁（06:00～22:00，免門票皆可蓋）',
+        hours: '天守 09:00 ～ 17:00｜週一公休（1/23 週六正常開館；管理事務所外處全年 06:00～22:00 可蓋）',
+        motifTitle: '福山城天守（全國唯一北側鐵板張外觀）',
+        photoSpot: '① 天守南側本丸廣場：拍攝純白優美的層塔型五重天守正面。② 繞至天守北側（靠新幹線月台方向）：必拍全國唯一為防砲擊而包覆的黑色「北側鐵板張」外牆！',
+        mapQuery: '福山城博物館 広島県福山市丸之内1-8'
+      },
+      {
+        id: 'stamp_68_bitchu',
+        no: 'No. 68',
+        name: '備中松山城（日本唯一現存山城天守）',
+        pref: '岡山縣高梁市',
+        dayNumber: 13,
+        dayLabel: 'Day 13・1/24 (日)',
+        stampLocation: '備中松山城 入場券賣場（ふいご峠下車步行登城後，本丸前收費受付口｜門票 ¥500）',
+        hours: '09:00 ～ 16:30（10～3月冬季）｜僅 12/29～1/3 休（1/24 正常開放）',
+        motifTitle: '天然巨岩高石垣上佇立的現存二重天守與二重櫓',
+        photoSpot: '走過大手門天然岩盤與高石垣交融的絕壁後，於「本丸南御門跡／天守正面廣場」仰拍二重二階現存天守與重要文化財二重櫓（即印章本體構圖）！',
+        mapQuery: '備中松山城 岡山県高梁市内山下1'
+      }
+    ];
+
+    function initCastleStamps() {
+      try {
+        const saved = localStorage.getItem(STAMPS_STORAGE_KEY);
+        if (saved) {
+          const arr = JSON.parse(saved);
+          if (Array.isArray(arr)) collectedStampIds = new Set(arr);
+        }
+      } catch (e) {}
+      renderStampsTab();
+    }
+
+    function toggleCastleStamp(stampId) {
+      if (collectedStampIds.has(stampId)) collectedStampIds.delete(stampId);
+      else collectedStampIds.add(stampId);
+      try {
+        localStorage.setItem(STAMPS_STORAGE_KEY, JSON.stringify([...collectedStampIds]));
+      } catch (e) {}
+      renderStampsTab();
+    }
+
+    function setStampFilter(filter) {
+      currentStampFilter = filter;
+      document.querySelectorAll('#stampFilterRow .stamp-filter-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-filter') === filter);
+      });
+      renderStampsTab();
+    }
+
+    function jumpToCastleDay(dayNumber) {
+      const idx = DAYS_DATA.findIndex(d => d.dayNumber === dayNumber);
+      switchPageTab('itinerary', true);
+      if (idx !== -1 && typeof selectDay === 'function') {
+        setTimeout(() => selectDay(idx), 60);
+      }
+    }
+
+    function renderStampsTab() {
+      const container = document.getElementById('stampsContainer');
+      if (!container) return;
+
+      const total = CASTLE_STAMPS_DATA.length;
+      const done = CASTLE_STAMPS_DATA.filter(c => collectedStampIds.has(c.id)).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      const textEl = document.getElementById('stampsProgressText');
+      const fillEl = document.getElementById('stampsProgressFill');
+      if (textEl) textEl.textContent = `${done} / ${total} 座 (${pct}%)`;
+      if (fillEl) fillEl.style.width = pct + '%';
+
+      const filtered = CASTLE_STAMPS_DATA.filter(c => {
+        const isDone = collectedStampIds.has(c.id);
+        if (currentStampFilter === 'todo') return !isDone;
+        if (currentStampFilter === 'done') return isDone;
+        return true;
+      });
+
+      if (!filtered.length) {
+        container.innerHTML = `<div style="text-align:center; padding:24px 12px; color:#64748b; font-weight:800;">${currentStampFilter === 'done' ? '尚無已蓋章的城池，出發後蓋完章再來打勾吧！' : '🎉 太厲害了！全部 12 座百名城都已集章完成！'}</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(c => {
+        const isDone = collectedStampIds.has(c.id);
+        const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(c.mapQuery);
+        return `
+          <div class="castle-stamp-card ${isDone ? 'stamped' : ''}">
+            <div class="castle-stamp-head">
+              <div class="check-box-custom" onclick="toggleCastleStamp('${c.id}')" title="點擊切換已蓋章狀態" style="${isDone ? 'background:var(--wakatake); color:#fff;' : ''}">
+                ${isDone ? '✓' : ''}
+              </div>
+              <div class="castle-stamp-title-wrap">
+                <div class="castle-stamp-badges">
+                  <span class="castle-day-pill">${escapeHtml(c.dayLabel)}</span>
+                  <span class="castle-no-pill">🏯 ${escapeHtml(c.no)}</span>
+                  ${isDone ? '<span class="meal-pill meal-pill-ok" style="margin-left:0;">✅ 已蓋章</span>' : ''}
+                </div>
+                <div class="castle-name-row">
+                  ${escapeHtml(c.name)}<span class="castle-pref-sub">${escapeHtml(c.pref)}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="castle-info-box castle-loc-box">
+              <span class="castle-box-label">📍 印章放置位置</span>
+              <div style="font-weight:900;">${escapeHtml(c.stampLocation)}</div>
+              <div style="font-size:0.79rem; opacity:0.9;">⏰ ${escapeHtml(c.hours)}</div>
+              ${c.alert ? `<div class="castle-alert-line">${escapeHtml(c.alert)}</div>` : ''}
+            </div>
+
+            <div class="castle-info-box castle-photo-box">
+              <span class="castle-box-label">📸 印章圖案拍攝位置</span>
+              <span class="castle-motif-title">🖼️ ${escapeHtml(c.motifTitle)}</span>
+              <div>${escapeHtml(c.photoSpot)}</div>
+            </div>
+
+            <div class="castle-stamp-actions">
+              <a href="${mapUrl}" target="_blank" rel="noopener noreferrer" class="btn-map" style="background:#e0f2fe; color:#0369a1; border-color:#7dd3fc;">
+                <span>🗺️</span><span>蓋章處地圖導航</span>
+              </a>
+              <button type="button" class="btn-map" style="background:var(--yamabuki-light); color:#78350f; border-color:#f59e0b; cursor:pointer;" onclick="jumpToCastleDay(${c.dayNumber})">
+                <span>🗓️</span><span>查看 Day ${c.dayNumber} 行程</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ==========================================
     // 分頁切換模組 (Tab Navigation)
-    // 支援行程、航班、住宿、待辦切換，並自動記憶 Hash
+    // 支援行程、航班、住宿、預約、集章、待辦切換，並自動記憶 Hash
     // ==========================================
     function switchPageTab(tabId, updateHash = true) {
-      const validTabs = ['itinerary', 'flight', 'hotels', 'bookings', 'checklist'];
+      const validTabs = ['itinerary', 'flight', 'hotels', 'bookings', 'stamps', 'checklist'];
       if (!validTabs.includes(tabId)) tabId = 'itinerary';
 
       // 1. 切換各區塊顯示狀態
@@ -9539,14 +10058,14 @@ const HOTELS_DATA = [
       // 監聽網址列 hash 變更（支援瀏覽器上一頁/下一頁）
       window.addEventListener('hashchange', () => {
         const h = window.location.hash.replace('#', '');
-        if (['itinerary', 'flight', 'hotels', 'bookings', 'checklist'].includes(h)) {
+        if (['itinerary', 'flight', 'hotels', 'bookings', 'stamps', 'checklist'].includes(h)) {
           switchPageTab(h, false);
         }
       });
 
       // 初次載入：依據目前 hash 或預設為 itinerary (每日行程)
       const initialHash = window.location.hash.replace('#', '');
-      if (['itinerary', 'flight', 'hotels', 'bookings', 'checklist'].includes(initialHash)) {
+      if (['itinerary', 'flight', 'hotels', 'bookings', 'stamps', 'checklist'].includes(initialHash)) {
         switchPageTab(initialHash, false);
       } else {
         switchPageTab('itinerary', false);
@@ -9559,6 +10078,7 @@ const HOTELS_DATA = [
       initItinerary();
       initHotels();
       initBookings();
+      initCastleStamps();
       initChecklist();
       initThemeToggle();
       initPageTabs();
