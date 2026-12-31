@@ -2607,9 +2607,42 @@
       border-radius: 6px;
       padding: 2px 8px;
       font-weight: 900;
-      font-size: 0.84rem;
+      font-size: 0.86rem;
       align-self: flex-start;
       margin: 2px 0;
+    }
+
+    .castle-stamp-photo-wrap {
+      margin-top: 6px;
+      background: #ffffff;
+      border: 1.5px solid #93c5fd;
+      border-radius: 8px;
+      padding: 5px;
+      cursor: zoom-in;
+      text-align: center;
+    }
+
+    .castle-stamp-photo-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .castle-stamp-photo-hint {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #2563eb;
+      margin-top: 4px;
+    }
+
+    [data-theme="dark"] .castle-stamp-photo-wrap {
+      background: #18181b;
+      border-color: #3b82f6;
+    }
+
+    [data-theme="dark"] .castle-stamp-photo-hint {
+      color: #93c5fd;
     }
 
     .castle-alert-line {
@@ -9728,10 +9761,9 @@ const HOTELS_DATA = [
         pref: '岡山縣總社市',
         dayNumber: 2,
         dayLabel: 'Day 2・1/13 (三)',
-        stampLocation: '鬼城山ビジターセンター（鬼城山遊客中心・入口櫃檯內）',
-        hours: '09:00 ～ 17:00｜週一公休（1/13 週三正常開館；若休館改至「総社市埋蔵文化財学習の館」9:00～16:00）',
+        stampLocation: '鬼城山ビジターセンター（鬼城山遊客中心）',
+        hours: '09:00 ～ 17:00｜週一公休（1/13 週三正常開館）',
         motifTitle: '屏風折石垣、西門',
-        photoSpot: '① 西門前展望台／外郭石垣側：拍攝復元古代木造「西門」與懸崖上的版築土壘。② 沿城壁步道續行南側（距西門步行約 10～15 分）：拍攝呈鋸齒狀轉折的「屏風折れ石垣」，兩處即為百名城印章核心構圖！',
         mapQuery: '鬼城山ビジターセンター 岡山県総社市奥坂'
       },
       {
@@ -9741,10 +9773,9 @@ const HOTELS_DATA = [
         pref: '岡山縣津山市',
         dayNumber: 2,
         dayLabel: 'Day 2・1/13 (三)',
-        stampLocation: '津山城 備中櫓 受付窓口（需購買鶴山公園入園券 ¥310）',
-        hours: '08:40 ～ 17:00（10～3月冬季）｜全年無休（僅 12/29～31 休）',
+        stampLocation: '津山城 備中櫓 受付窓口（入園券 ¥310）',
+        hours: '08:40 ～ 17:00（冬季）｜全年無休',
         motifTitle: '天守台與備中櫓空攝',
-        photoSpot: '印章原圖為鳥瞰「天守台＋木造復元備中櫓＋層疊高石垣」的空拍角度；徒步最接近的兩大絕佳拍攝點：① 二之丸廣場仰拍「多層高石垣＋備中櫓」經典角度 ② 登上本丸天守台東側平視備中櫓全景。',
         mapQuery: '津山城 備中櫓 岡山県津山市山下135'
       },
       {
@@ -9754,11 +9785,11 @@ const HOTELS_DATA = [
         pref: '鳥取縣鳥取市',
         dayNumber: 3,
         dayLabel: 'Day 3・1/14 (四)',
-        stampLocation: '鳥取城跡・仁風閣 展示館（或緊鄰之「鳥取県立博物館」服務台）',
-        hours: '09:00 ～ 17:00｜週一公休（1/14 週四正常開館；休館時備案為鳥取市役所本廳舍 1F 窗口）',
-        alert: '⚠️ 仁風閣本館整修長期休館中，請直接前往前庭「仁風閣展示館」或旁邊「鳥取県立博物館」蓋章！',
-        motifTitle: '久松山山城・二之丸高石垣與天守台遠景（含天球丸巻石垣）',
-        photoSpot: '① 大手登城路「擬寶珠橋」前：遠拍久松山山容與二之丸高石垣、復元中ノ御門全景。② 進城後繞至二之丸上方：由下往上仰拍全國唯一球面石垣「天球丸・巻石垣」。',
+        stampLocation: '鳥取城跡・仁風閣 展示館（或「鳥取県立博物館」服務台）',
+        hours: '09:00 ～ 17:00｜週一公休（1/14 週四正常開館）',
+        alert: '⚠️ 仁風閣本館整修休館中，請至前庭「仁風閣展示館」或旁邊「鳥取県立博物館」蓋章！',
+        motifTitle: '三階櫓跡石垣',
+        photoImg: 'timetables/stamp_63_tottori.jpg',
         mapQuery: '鳥取県立博物館 鳥取県鳥取市東町2-124'
       },
       {
@@ -9769,10 +9800,9 @@ const HOTELS_DATA = [
         dayNumber: 5,
         dayLabel: 'Day 5・1/16 (六)',
         stampLocation: '広瀬絣センター（玄關右手邊）',
-        hours: '09:30 ～ 17:00（1/16 週六正常開放；鄰近資料館週二公休）',
-        alert: '⚠️ 2026 最新移設：原「安来市立歴史資料館」休館中，百名城印章已移至緊鄰的「広瀬絣センター」玄關右手邊！',
-        motifTitle: '從「花の壇／山中御殿」仰望月山山頂城跡',
-        photoSpot: '自御子守口步行經「太鼓壇（山中鹿介銅像）」登上中腹「花の壇」與「山中御殿」廣場，由下往上仰拍險峻的月山山頂本丸與七曲り登城山容，即為印章原構圖視角！',
+        hours: '09:30 ～ 17:00（1/16 週六正常開放）',
+        alert: '⚠️ 2026 最新移設：原「安来市立歴史資料館」休館中，印章移至旁邊「広瀬絣センター」玄關右手邊！',
+        motifTitle: '花の壇／山中御殿 仰望月山山頂',
         mapQuery: '広瀬絣センター 島根県安来市広瀬町町帳758'
       },
       {
@@ -9783,9 +9813,8 @@ const HOTELS_DATA = [
         dayNumber: 5,
         dayLabel: 'Day 5・1/16 (六)',
         stampLocation: '松江城 天守內 受付カウンター（需購登閣門票）',
-        hours: '08:30 ～ 17:00（10～3月冬季）｜全年無休',
-        motifTitle: '國寶松江城天守 正面外觀',
-        photoSpot: '進入本丸廣場後，站在天守正面「右斜前方（南東側）」仰拍黑色下見板張外牆、千鳥破風與入母屋破風，即可拍出與印章幾乎完全一致的正面標準像！',
+        hours: '08:30 ～ 17:00（冬季）｜全年無休',
+        motifTitle: '本丸廣場 天守正面',
         mapQuery: '松江城天守 島根県松江市殿町1-5'
       },
       {
@@ -9796,10 +9825,9 @@ const HOTELS_DATA = [
         dayNumber: 7,
         dayLabel: 'Day 7・1/18 (一)',
         stampLocation: '津和野城跡觀光纜車（リフト）山麓乘車處 售票窗口旁',
-        hours: '09:00 ～ 16:30（纜車營運時間；若冬季平日纜車運休，現場乘車處旁仍常設印章或洽津和野站前觀光協會）',
-        alert: '⚠️ 印章放在「山下纜車乘車處」，不在山頂本丸！建議先在山下蓋完章再上山。',
-        motifTitle: '山頂「三十間台」層疊高石垣群',
-        photoSpot: '登頂後走到「本丸（三十間台）」與「出丸」交界稜線回望，可拍到凌空架於山脊的壯觀階梯狀高石垣（印章同款角度）；另於太皷谷稻成神社境內亦可遠眺山頂石垣剪影。',
+        hours: '09:00 ～ 16:30（若冬季平日運休可洽津和野站前觀光協會）',
+        alert: '⚠️ 印章在山下纜車乘車處，不在山頂本丸！',
+        motifTitle: '本丸・三十間台石垣',
         mapQuery: '津和野城跡観光リフト乗り場 島根県鹿足郡津和野町後田'
       },
       {
@@ -9809,11 +9837,10 @@ const HOTELS_DATA = [
         pref: '山口縣萩市',
         dayNumber: 7,
         dayLabel: 'Day 7・1/18 (一)',
-        stampLocation: '萩城跡指月公園 本丸入口料金所（售票受付窗口｜入園料 ¥220）',
-        hours: '08:30 ～ 16:30（11～2月冬季時間）｜全年無休',
-        alert: '⚠️ 冬季 16:30 準時關門！14:53 抵達後請第一時間先去料金所蓋章。',
-        motifTitle: '天守台高石垣、內堀水面倒影與指月山',
-        photoSpot: '站在本丸入口橋側／潮入門跡一帶的「內堀對岸」，隔著護城河水面將宏偉的天守台石垣、水面倒影與背後的翠綠指月山一併入鏡，完美重現印章構圖！',
+        stampLocation: '萩城跡指月公園 本丸入口料金所（門票 ¥220）',
+        hours: '08:30 ～ 16:30（冬季）｜全年無休',
+        alert: '⚠️ 冬季 16:30 準時關門，抵達先衝去蓋章！',
+        motifTitle: '內堀對岸 天守台與指月山',
         mapQuery: '萩城跡指月公園 料金所 山口県萩市堀内1-1'
       },
       {
@@ -9823,10 +9850,9 @@ const HOTELS_DATA = [
         pref: '山口縣岩國市',
         dayNumber: 10,
         dayLabel: 'Day 10・1/21 (四)',
-        stampLocation: '岩國城 天守閣 1F 受付窓口（搭空中纜車上山，含於 3 合 1 套票 ¥1,550 內）',
-        hours: '09:00 ～ 16:45（空中纜車 09:00～17:00）｜全年無休（若遇纜車運休移至山麓纜車站）',
-        motifTitle: '南蠻造（唐造）四重六階天守外觀',
-        photoSpot: '① 天守閣前本丸廣場（南西側仰拍）：完整呈現上層向外突出的獨特「南蠻造」桃山風天守（印章本體角度）。② 錦帶橋河原：拍「錦帶橋＋山頂岩國城」雙絕景。',
+        stampLocation: '岩國城 天守閣 1F 受付窓口（含於 3 合 1 套票 ¥1,550）',
+        hours: '09:00 ～ 16:45｜全年無休',
+        motifTitle: '本丸廣場 天守外觀',
         mapQuery: '岩国城 山口県岩国市横山3丁目'
       },
       {
@@ -9836,11 +9862,10 @@ const HOTELS_DATA = [
         pref: '廣島縣廣島市',
         dayNumber: 11,
         dayLabel: 'Day 11・1/22 (五)',
-        stampLocation: '廣島城 天守閣入口前屋外走廊（有屋頂區域・免費免門票可蓋）',
-        hours: '09:00 ～ 16:30（12～2月冬季）｜僅 12/29～31 休',
-        alert: '⚠️ 2026/3/22 起天守閣因整修閉城禁止入內，但百名城印章仍固定設於「天守入口前屋外走廊」，照常可免費蓋章與拍天守外觀！',
-        motifTitle: '五重五階 廣島城天守閣外觀',
-        photoSpot: '① 本丸天守前廣場（南側正面）：近距離仰拍黑色木板五重天守與石垣。② 內堀對岸／表御門側：隔著護城河水面倒影拍攝天守全景。',
+        stampLocation: '廣島城 天守閣入口前屋外走廊（免費免門票可蓋）',
+        hours: '09:00 ～ 16:30（冬季）',
+        alert: '⚠️ 2026/3/22 起天守已閉城禁入，百名城印章仍設於「天守入口前屋外走廊」免費可蓋！',
+        motifTitle: '本丸廣場 天守外觀',
         mapQuery: '広島城天守閣 広島県広島市中区基町21-1'
       },
       {
@@ -9850,10 +9875,9 @@ const HOTELS_DATA = [
         pref: '廣島縣安藝高田市',
         dayNumber: 12,
         dayLabel: 'Day 12・1/23 (六)',
-        stampLocation: '安芸高田市歴史民俗博物館 受付窓口（位在山麓博物館內，不在山頂）',
+        stampLocation: '安芸高田市歴史民俗博物館 受付窓口（山麓博物館）',
         hours: '09:00 ～ 17:00｜週一公休（1/23 週六正常開館）',
-        motifTitle: '毛利元就「百萬一心」石碑與郡山城山容',
-        photoSpot: '① 自博物館步行上山至中腹「毛利元就墓所」旁（御里屋敷跡一帶）：拍攝經典的「百萬一心」石碑。② 山麓清神社／博物館周邊空地：遠眺整個郡山巨大中世山城山容。',
+        motifTitle: '毛利元就墓所「百萬一心」石碑／郡山城遠景',
         mapQuery: '安芸高田市歴史民俗博物館 広島県安芸高田市吉田町吉田278-1'
       },
       {
@@ -9863,10 +9887,9 @@ const HOTELS_DATA = [
         pref: '廣島縣福山市',
         dayNumber: 12,
         dayLabel: 'Day 12・1/23 (六)',
-        stampLocation: '① 福山城博物館（天守）內 1F 博物館商店（09:00～17:00，須購票）｜② 管理事務所外售票機旁（06:00～22:00，免門票皆可蓋）',
-        hours: '天守 09:00 ～ 17:00｜週一公休（1/23 週六正常開館；管理事務所外處全年 06:00～22:00 可蓋）',
-        motifTitle: '福山城天守（全國唯一北側鐵板張外觀）',
-        photoSpot: '① 天守南側本丸廣場：拍攝純白優美的層塔型五重天守正面。② 繞至天守北側（靠新幹線月台方向）：必拍全國唯一為防砲擊而包覆的黑色「北側鐵板張」外牆！',
+        stampLocation: '① 天守 1F 博物館商店（09:00～17:00）｜② 管理事務所外售票機旁（06:00～22:00 免票）',
+        hours: '天守 09:00 ～ 17:00｜週一公休（1/23 週六正常開館）',
+        motifTitle: '本丸天守外觀（北側鐵板張）',
         mapQuery: '福山城博物館 広島県福山市丸之内1-8'
       },
       {
@@ -9876,10 +9899,9 @@ const HOTELS_DATA = [
         pref: '岡山縣高梁市',
         dayNumber: 13,
         dayLabel: 'Day 13・1/24 (日)',
-        stampLocation: '備中松山城 入場券賣場（ふいご峠下車步行登城後，本丸前收費受付口｜門票 ¥500）',
-        hours: '09:00 ～ 16:30（10～3月冬季）｜僅 12/29～1/3 休（1/24 正常開放）',
-        motifTitle: '天然巨岩高石垣上佇立的現存二重天守與二重櫓',
-        photoSpot: '走過大手門天然岩盤與高石垣交融的絕壁後，於「本丸南御門跡／天守正面廣場」仰拍二重二階現存天守與重要文化財二重櫓（即印章本體構圖）！',
+        stampLocation: '備中松山城 入場券賣場（本丸前收費受付口｜門票 ¥500）',
+        hours: '09:00 ～ 16:30（冬季）｜1/24 正常開放',
+        motifTitle: '本丸天守與二重櫓',
         mapQuery: '備中松山城 岡山県高梁市内山下1'
       }
     ];
@@ -9973,9 +9995,14 @@ const HOTELS_DATA = [
             </div>
 
             <div class="castle-info-box castle-photo-box">
-              <span class="castle-box-label">📸 印章圖案拍攝位置</span>
-              <span class="castle-motif-title">🖼️ ${escapeHtml(c.motifTitle)}</span>
-              <div>${escapeHtml(c.photoSpot)}</div>
+              <span class="castle-box-label">📸 &lt;印章圖案拍攝位置&gt;</span>
+              <span class="castle-motif-title">${escapeHtml(c.motifTitle)}</span>
+              ${c.photoImg ? `
+                <div class="castle-stamp-photo-wrap" onclick="openModal('${escapeHtml(c.photoImg)}', '${escapeHtml(c.no + ' ' + c.name + '｜' + c.motifTitle)}')" title="點擊放大檢視對照圖">
+                  <img src="${resolveImgUrl(c.photoImg)}" alt="${escapeHtml(c.name + ' 印章圖案對照')}">
+                  <div class="castle-stamp-photo-hint">🔍 點擊放大檢視實景與印章對照</div>
+                </div>
+              ` : ''}
             </div>
 
             <div class="castle-stamp-actions">
